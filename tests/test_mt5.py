@@ -77,3 +77,28 @@ def test_feed_and_engine_end_to_end(mt5):
     orders = eng.step(bars, datetime.now(timezone.utc))
     assert {o.symbol for o in orders} == {"EURUSD", "US500"}
     assert all(o.side is Side.BUY and o.status == "filled" for o in orders)
+
+
+def test_history_and_csv_roundtrip(mt5, tmp_path, monkeypatch):
+    from trader.broker.mt5 import save_csv
+    from trader.data import load_csv
+    monkeypatch.setattr("trader.broker.mt5.time.sleep", lambda s: None)
+    conn = MT5Connection(mt5_module=mt5)
+    data = MT5Feed(conn, "15Min").history(["EURUSD", "US500"], 300)
+    assert {len(v) for v in data.values()} == {300}
+    save_csv(data["EURUSD"], tmp_path / "EURUSD.csv")
+    back = load_csv(tmp_path / "EURUSD.csv")
+    assert back[-1].close == pytest.approx(data["EURUSD"][-1].close) and back[0].time == data["EURUSD"][0].time
+
+
+def test_cli_backtest_mt5(mt5, monkeypatch, capsys, tmp_path):
+    import trader.broker.mt5 as m
+    from trader.__main__ import main
+    monkeypatch.setattr(m, "_import_mt5", lambda: mt5)
+    monkeypatch.setattr("trader.broker.mt5.time.sleep", lambda s: None)
+    cfg = tmp_path / "c.toml"
+    cfg.write_text('mode = "mt5"\nsymbols = ["EURUSD", "US500"]\ntimeframe = "15Min"\n')
+    assert main(["-c", str(cfg), "backtest", "--mt5", "--bars", "400", "--compare", "--save-csv", str(tmp_path / "d")]) == 0
+    out = capsys.readouterr().out
+    assert "EURUSD: 400 gyertya" in out and "=== rsi_reversion ===" in out and "=== sma_cross ===" in out
+    assert (tmp_path / "d" / "US500.csv").exists()

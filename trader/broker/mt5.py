@@ -203,3 +203,35 @@ class MT5Feed(DataFeed):
                             float(r["high"]), float(r["low"]), float(r["close"]), float(r["tick_volume"]))
                         for r in rates]
         return out
+
+    def history(self, symbols: list[str], count: int, wait_s: float = 30.0, poll_s: float = 2.0) -> dict[str, list[Bar]]:
+        """Backtesthez: a legutóbbi `count` lezárt gyertya szimbólumonként.
+
+        Friss terminálindítás után az MT5 még tölti az előzményt, és régi/hiányos adatot ad.
+        Ezért addig kérdezzük újra, amíg két egymást követő lekérés utolsó gyertyája egyezik
+        (vagy lejár a `wait_s`)."""
+        out: dict[str, list[Bar]] = {}
+        for sym in symbols:
+            self.conn.ensure_symbol(sym)
+            deadline, prev, bars = time.monotonic() + wait_s, None, []
+            while True:
+                bars = self.latest_bars([sym], count)[sym]
+                last = (bars[-1].time, len(bars)) if bars else None
+                if last is not None and last == prev or time.monotonic() >= deadline:
+                    break
+                prev = last
+                time.sleep(poll_s)
+            if not bars:
+                log.warning("Nincs előzményadat: %s", sym)
+            out[sym] = bars
+        return out
+
+
+def save_csv(bars: list[Bar], path) -> None:
+    """Gyertyák mentése a csv_feed által olvasható formátumban."""
+    import csv
+    with open(path, "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["time", "open", "high", "low", "close", "volume"])
+        for b in bars:
+            w.writerow([b.time.isoformat(), b.open, b.high, b.low, b.close, b.volume])

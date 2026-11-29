@@ -39,6 +39,13 @@ python -m trader run                      # folyamatos szimulált kereskedés (C
    pontosan az, ami a Piacfigyelőben látszik.
 4. Indítás: `start_mt5.bat`. Leállítás: Ctrl+C, vagy hozz létre egy `STOP` nevű fájlt a mappában.
 
+Backtest a brókered valódi adatain (a terminálnak futnia kell, bejelentkezve):
+```bat
+.venv\Scripts\python -m trader -c config.toml backtest --mt5 --bars 5000 --compare --save-csv adat
+```
+A `symbols` és `timeframe` a configból jön; `--compare` minden stratégiát lefuttat, `--save-csv` elmenti
+az adatot, így később `--csv adat\EURUSD.csv` módon MT5 nélkül is újrafuttatható.
+
 Tudnivalók:
 - A rendszer csak a saját, `magic` számmal jelölt pozícióihoz nyúl; a kézi kötéseidet nem zárja.
 - A méretezés lotban történik (a bróker min. lotja és lépésköze szerint); ha a keret
