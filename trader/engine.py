@@ -60,7 +60,7 @@ class Engine:
         executed: list[Order] = []
         for sym, tgt, reason in sells + buys:  # előbb eladás, hogy legyen készpénz
             account = self.broker.account()
-            order = self.risk.plan_order(sym, tgt, account, prices[sym], reason)
+            order = self.risk.plan_order(sym, tgt, account, prices[sym], reason, sizer=self.broker.size)
             if not order:
                 continue
             order = self.broker.submit(order)

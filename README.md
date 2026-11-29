@@ -31,6 +31,23 @@ python -m trader run                      # folyamatos szimulált kereskedés (C
 **Éles (valódi pénzes) mód** csak kettős megerősítéssel indul: `mode = "alpaca-live"` **és**
 `TRADER_ALLOW_LIVE=yes`. Előtte hetekig futtasd paper módban.
 
+## MetaTrader 5 (Windows)
+
+1. Telepítsd a Pythont (3.10+, „Add Python to PATH” bepipálva) és az MT5 terminált a brókeredtől.
+2. Az MT5-ben nyiss **demó számlát**, jelentkezz be, és kapcsold be az **Algo Trading** gombot.
+3. Futtasd a `telepitsd.bat`-ot (egyszer), majd szerkeszd a `config.toml`-t: a `symbols` legyen
+   pontosan az, ami a Piacfigyelőben látszik.
+4. Indítás: `start_mt5.bat`. Leállítás: Ctrl+C, vagy hozz létre egy `STOP` nevű fájlt a mappában.
+
+Tudnivalók:
+- A rendszer csak a saját, `magic` számmal jelölt pozícióihoz nyúl; a kézi kötéseidet nem zárja.
+- A méretezés lotban történik (a bróker min. lotja és lépésköze szerint); ha a keret
+  kisebb a minimális lotnál, nem köt.
+- Éles számlán csak `TRADER_ALLOW_LIVE=yes` mellett indul (a számla típusát az MT5-től kérdezi le).
+- Piacnyitás: akkor kereskedik, ha a figyelt szimbólumok jegyzése friss (az elmúlt 3 percben változott).
+- CFD-nél a tőkeáttétet a bróker adja – a `max_position_pct` a névértékre vonatkozik, így
+  a rendszer szándékosan nem használja ki a tőkeáttétet.
+
 ## Biztonsági korlátok (`[risk]`)
 
 | Beállítás | Jelentés |
@@ -57,7 +74,7 @@ trader/
   engine.py         fő ciklus (Engine.step) + LiveRunner (végtelen ciklus, jelkezelés, hibatűrés)
   risk.py           kockázatkezelő – minden megbízás itt megy át
   strategies/       sma_cross (trendkövető), rsi_reversion (átlaghoz visszatérés)
-  broker/           sim (szimulált), alpaca (paper / éles)
+  broker/           sim (szimulált), alpaca (paper / éles), mt5 (MetaTrader 5)
   data/             szintetikus, CSV, (Alpaca a broker/alpaca.py-ban)
   backtest.py       ugyanaz az Engine, múltbeli adaton; jelzés t-1 záróáron, teljesülés t nyitóáron
   journal.py        SQLite napló (orders, equity, events)

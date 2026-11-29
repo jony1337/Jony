@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import logging
 import math
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date
 
@@ -57,7 +58,7 @@ class RiskManager:
 
     # ---- célállapotból megbízás ----
     def plan_order(self, symbol: str, target: Target, account: Account, price: float,
-                   reason: str = "") -> Order | None:
+                   reason: str = "", sizer: Callable[[str, float, float], float] | None = None) -> Order | None:
         if price <= 0 or not math.isfinite(price):
             return None
         pos = account.positions.get(symbol)
@@ -81,8 +82,10 @@ class RiskManager:
 
         reserve = account.equity * self.cfg.min_cash_reserve_pct
         budget = min(account.equity * self.cfg.max_position_pct, account.cash - reserve)
-        qty = math.floor(budget / price)
-        if qty < 1:
+        if budget <= 0:
+            return None
+        qty = sizer(symbol, budget, price) if sizer else math.floor(budget / price)
+        if qty <= 0:
             return None
         return self._count(Order(symbol, Side.BUY, qty, reason or "long"))
 

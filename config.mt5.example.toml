@@ -1,0 +1,33 @@
+# MetaTrader 5 beállítás. Másold config.toml néven.
+# A jelszót NE ide írd: vagy jelentkezz be előre a terminálban (ajánlott),
+# vagy add meg az MT5_PASSWORD környezeti változóban.
+
+mode = "mt5"
+# A szimbólumneveket pontosan úgy add meg, ahogy a brókered Piacfigyelőjében látszanak
+# (pl. "EURUSD", "US500", "AAPL.US", "#AAPL" – brókerenként eltér).
+symbols = ["EURUSD", "US500"]
+timeframe = "15Min"        # 1Min | 5Min | 15Min | 30Min | 1Hour | 4Hour | 1Day
+lookback_bars = 200
+poll_seconds = 60
+db_path = "trader.db"
+kill_switch_file = "STOP"
+
+[mt5]
+# login = 12345678         # üresen: a terminálban bejelentkezett számlát használja
+# server = "Broker-Demo"
+# path = "C:\\Program Files\\MetaTrader 5\\terminal64.exe"
+magic = 260001             # ezzel jelöli a saját kötéseit; a kézi kötéseidhez nem nyúl
+deviation = 20
+
+[strategy]
+name = "sma_cross"
+params = { fast = 20, slow = 50 }
+
+[risk]
+max_position_pct = 0.10    # egy pozíció NÉVÉRTÉKE max. a tőke 10%-a (tőkeáttét nélkül számolva)
+max_open_positions = 3
+max_daily_loss_pct = 0.03
+stop_loss_pct = 0.03
+take_profit_pct = 0.06
+min_cash_reserve_pct = 0.20
+max_orders_per_day = 30

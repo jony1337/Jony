@@ -25,8 +25,17 @@ class StrategyConfig:
 
 
 @dataclass
+class MT5Config:
+    login: int | None = None           # üresen: a terminálban már bejelentkezett számlát használja
+    server: str | None = None
+    path: str | None = None            # terminal64.exe útvonala, ha nem az alapértelmezett
+    magic: int = 260001                # ezzel jelöli a saját kötéseit
+    deviation: int = 20                # max. csúszás pontban
+
+
+@dataclass
 class Config:
-    mode: str = "sim"                  # sim | alpaca-paper | alpaca-live
+    mode: str = "sim"                  # sim | alpaca-paper | alpaca-live | mt5
     symbols: list[str] = field(default_factory=lambda: ["AAPL", "MSFT", "SPY"])
     timeframe: str = "1Min"
     lookback_bars: int = 200
@@ -38,6 +47,7 @@ class Config:
     kill_switch_file: str = "STOP"
     strategy: StrategyConfig = field(default_factory=StrategyConfig)
     risk: RiskConfig = field(default_factory=RiskConfig)
+    mt5: MT5Config = field(default_factory=MT5Config)
 
     # titkok csak környezeti változóból jönnek, sosem fájlból
     @property
@@ -64,10 +74,11 @@ def load_config(path: str | Path | None = None) -> Config:
             data = tomllib.load(fh)
     risk = _build(RiskConfig, data.pop("risk", {}))
     strategy = _build(StrategyConfig, data.pop("strategy", {}))
+    mt5 = _build(MT5Config, data.pop("mt5", {}))
     cfg = _build(Config, data)
-    cfg.risk, cfg.strategy = risk, strategy
+    cfg.risk, cfg.strategy, cfg.mt5 = risk, strategy, mt5
     if env_mode := os.environ.get("TRADER_MODE"):
         cfg.mode = env_mode
-    if cfg.mode not in {"sim", "alpaca-paper", "alpaca-live"}:
+    if cfg.mode not in {"sim", "alpaca-paper", "alpaca-live", "mt5"}:
         raise ValueError(f"Érvénytelen mode: {cfg.mode}")
     return cfg

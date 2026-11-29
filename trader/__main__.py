@@ -20,6 +20,12 @@ from .strategies import build_strategy
 def _build_live(cfg: Config, journal: Journal):
     if cfg.mode == "sim":
         broker, feed = SimBroker(cfg.starting_cash, cfg.commission, cfg.slippage_bps), SyntheticFeed(cfg.symbols)
+    elif cfg.mode == "mt5":
+        from .broker.mt5 import MT5Broker, MT5Connection, MT5Feed
+        conn = MT5Connection(cfg.mt5.login, cfg.mt5.server, cfg.mt5.path)
+        broker = MT5Broker(conn, magic=cfg.mt5.magic, deviation=cfg.mt5.deviation)
+        broker.symbols = list(cfg.symbols)
+        feed = MT5Feed(conn, cfg.timeframe)
     else:
         from .broker.alpaca import AlpacaBroker, AlpacaFeed
         broker = AlpacaBroker(cfg.alpaca_key, cfg.alpaca_secret, live=cfg.mode == "alpaca-live")
@@ -65,11 +71,18 @@ def main(argv: list[str] | None = None) -> int:
     if cfg.mode == "alpaca-live":
         logging.warning("*** ÉLES MÓD – VALÓDI PÉNZZEL KERESKEDIK ***")
     journal = Journal(cfg.db_path)
+    engine = None
     try:
-        engine, feed = _build_live(cfg, journal)
+        try:
+            engine, feed = _build_live(cfg, journal)
+        except RuntimeError as e:  # MT5Error / AlpacaError: érthető üzenet traceback helyett
+            logging.error("%s", e)
+            return 1
         LiveRunner(engine, feed, cfg.symbols, cfg.lookback_bars, args.poll if args.poll is not None else cfg.poll_seconds,
                    cfg.kill_switch_file, journal).run(max_cycles=args.cycles)
     finally:
+        if engine:
+            engine.broker.close()
         journal.close()
     return 0
 
