@@ -1,0 +1,16 @@
+# systemd szolgáltatás: folyamatos futás, újraindítás hiba vagy újraindítás után.
+# Telepítés: sudo cp deploy/trader.service /etc/systemd/system/ && sudo systemctl enable --now trader
+[Unit]
+Description=Automata reszvenykereskedo
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/trader
+EnvironmentFile=/opt/trader/.env
+ExecStart=/opt/trader/.venv/bin/python -m trader -c config.toml run
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

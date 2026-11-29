@@ -1,0 +1,26 @@
+# Másold config.toml néven és állítsd be.
+# Az API kulcsokat NE ide írd, hanem környezeti változóba:
+#   export APCA_API_KEY_ID=...  APCA_API_SECRET_KEY=...
+
+mode = "sim"               # sim | alpaca-paper | alpaca-live
+symbols = ["AAPL", "MSFT", "NVDA", "SPY"]
+timeframe = "1Min"         # 1Min | 5Min | 15Min | 1Hour | 1Day
+lookback_bars = 200
+poll_seconds = 60
+starting_cash = 100000
+slippage_bps = 2.0
+db_path = "trader.db"
+kill_switch_file = "STOP"  # ha ez a fájl létezik, a rendszer azonnal leáll
+
+[strategy]
+name = "sma_cross"         # sma_cross | rsi_reversion
+params = { fast = 20, slow = 50 }
+
+[risk]
+max_position_pct = 0.10
+max_open_positions = 5
+max_daily_loss_pct = 0.03
+stop_loss_pct = 0.05
+take_profit_pct = 0.15
+min_cash_reserve_pct = 0.05
+max_orders_per_day = 50
