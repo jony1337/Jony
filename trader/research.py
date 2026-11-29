@@ -259,6 +259,16 @@ def swap_rates(spec: dict | None, price: float) -> tuple[float, float]:
 
 
 # ---------------------------------------------------------------- értékelés: tanuló + ellenőrző szakasz
+def split_time(series: list[Series], split: float) -> float:
+    """Közös határidőpont minden szimbólumnak: a teljes időtáv `split` aránya."""
+    t0, t1 = min(x.t[0] for x in series), max(x.t[-1] for x in series)
+    return t0 + split * (t1 - t0)
+
+
+def cut(s: Series, tc: float) -> int:
+    return int(np.searchsorted(s.t, tc))
+
+
 def grid(params: dict[str, list]):
     keys = list(params)
     for vals in product(*(params[k] for k in keys)):
@@ -268,10 +278,14 @@ def grid(params: dict[str, list]):
 def evaluate(series: list[Series], name: str, fn, params: dict, specs: dict, split: float = 0.6,
              **sim_kw) -> dict:
     """Paraméterválasztás a tanuló szakaszon (a portfólió Sharpe-ja alapján), mérés az ellenőrzőn."""
+    tc = split_time(series, split)
+
     def portfolio(part: str, p: dict) -> Result:
         res = []
         for s in series:
-            k = int(len(s.c) * split)
+            k = cut(s, tc)
+            if (part == "train" and k < 2) or (part == "test" and k > len(s.c) - 2):
+                continue  # ebben a szakaszban nincs adata
             # a jelzéshez a teljes múlt látható, de csak az adott szakasz hozamát mérjük
             a, b = (0, k) if part == "train" else (k, None)
             res.append(simulate(s, fn(s, **p), swap=swap_rates(specs.get(s.symbol), float(np.median(s.c))),
@@ -284,11 +298,11 @@ def evaluate(series: list[Series], name: str, fn, params: dict, specs: dict, spl
     test_all = [(p, portfolio("test", p)) for _, p in scored]
     return {"name": name, "best": best, "train": portfolio("train", best), "test": portfolio("test", best),
             "test_all": test_all,
-            "per_symbol": {s.symbol: _single_test(s, fn, best, specs, split, **sim_kw) for s in series}}
+            "per_symbol": {s.symbol: _single_test(s, fn, best, specs, cut(s, tc), **sim_kw)
+                           for s in series if cut(s, tc) < len(s.c) - 2}}
 
 
-def _single_test(s: Series, fn, p, specs, split, **kw) -> Result:
-    k = int(len(s.c) * split)
+def _single_test(s: Series, fn, p, specs, k, **kw) -> Result:
     return simulate(s, fn(s, **p), swap=swap_rates(specs.get(s.symbol), float(np.median(s.c))), a=k, **kw)
 
 
@@ -316,14 +330,14 @@ def fmt(r: Result) -> str:
 
 
 def report(ev: dict, series: list[Series], split: float) -> str:
-    s0 = series[0]
-    k = int(len(s0.c) * split)
+    tc = split_time(series, split)
+    t0, t1 = min(x.t[0] for x in series), max(x.t[-1] for x in series)
     from datetime import datetime, timezone
     d = lambda x: datetime.fromtimestamp(x, timezone.utc).strftime("%Y-%m-%d")  # noqa: E731
     pos_oos = sum(1 for _, r in ev["test_all"] if r.sharpe > 0)
     lines = [f"\n=== {ev['name']} | legjobb paraméter a tanuló szakaszon: {ev['best']} ===",
-             f"  tanuló   ({d(s0.t[0])} – {d(s0.t[k - 1])}): {fmt(ev['train'])}",
-             f"  ELLENŐRZŐ({d(s0.t[k])} – {d(s0.t[-1])}): {fmt(ev['test'])}",
+             f"  tanuló   ({d(t0)} – {d(tc)}): {fmt(ev['train'])}",
+             f"  ELLENŐRZŐ({d(tc)} – {d(t1)}): {fmt(ev['test'])}",
              f"  az összes paraméterből {pos_oos}/{len(ev['test_all'])} pozitív az ellenőrző szakaszon"]
     for sym, r in ev["per_symbol"].items():
         lines.append(f"    {sym:10s} {fmt(r)}")
@@ -332,8 +346,11 @@ def report(ev: dict, series: list[Series], split: float) -> str:
 
 def buy_hold(series: list[Series], split: float) -> str:
     out = ["\n=== összehasonlítás: sima tartás (long, 1x, az ellenőrző szakaszon) ==="]
+    tc = split_time(series, split)
     for s in series:
-        k = int(len(s.c) * split)
+        k = cut(s, tc)
+        if k > len(s.c) - 2:
+            continue
         r = simulate(s, np.ones(len(s.c)), vol_sizing=False, a=k)
         out.append(f"    {s.symbol:10s} {fmt(r)}")
     return "\n".join(out)
@@ -387,7 +404,8 @@ def main(argv: list[str] | None = None) -> int:
                              ("trendszűrő, volatilitáshoz méretezve", dict(target_vol=args.target_vol, max_lev=1.0))):
             print(report(evaluate(series, f"{label}", fn, params, specs, args.split,
                                   commission_bps=args.commission_bps, **extra), series, args.split))
-        bh = combine([simulate(s, np.ones(len(s.c)), vol_sizing=False, a=int(len(s.c) * args.split)) for s in series])
+        bh = combine([simulate(s, np.ones(len(s.c)), vol_sizing=False, a=cut(s, split_time(series, args.split))) for s in series
+                      if cut(s, split_time(series, args.split)) < len(s.c) - 2])
         print(f"\n=== sima tartás, egyenlő súlyú portfólió (ellenőrző szakasz) ===\n  {fmt(bh)}")
         print(buy_hold(series, args.split))
     elif args.scalp:
