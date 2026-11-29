@@ -46,6 +46,13 @@ Backtest a brókered valódi adatain (a terminálnak futnia kell, bejelentkezve)
 A `symbols` és `timeframe` a configból jön; `--compare` minden stratégiát lefuttat, `--save-csv` elmenti
 az adatot, így később `--csv adat\EURUSD.csv` módon MT5 nélkül is újrafuttatható.
 
+Stratégiakutatás (long + short, valódi spread + swap, tanuló/ellenőrző szakasz, nem köt):
+```bat
+.venv\Scripts\python -m trader -c config.toml backtest --mt5 --bars 100000 --save-csv adat\H1 --download-only
+.venv\Scripts\python -m trader.research adat\H1
+.venv\Scripts\python -m trader.research adat\M1 --scalp
+```
+
 Tudnivalók:
 - A rendszer csak a saját, `magic` számmal jelölt pozícióihoz nyúl; a kézi kötéseidet nem zárja.
 - A méretezés lotban történik (a bróker min. lotja és lépésköze szerint); ha a keret

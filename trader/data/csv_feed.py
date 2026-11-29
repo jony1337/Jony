@@ -26,7 +26,8 @@ def load_csv(path: str | Path, symbol: str | None = None) -> list[Bar]:
             if not t:
                 raise ValueError(f"{path}: hiányzik az idő oszlop")
             bars.append(Bar(symbol, _parse_time(t), float(r["open"]), float(r["high"]),
-                            float(r["low"]), float(r["close"]), float(r.get("volume") or 0)))
+                            float(r["low"]), float(r["close"]), float(r.get("volume") or 0),
+                            float(r.get("spread") or 0)))
     bars.sort(key=lambda b: b.time)
     return bars
 

@@ -192,15 +192,18 @@ class MT5Feed(DataFeed):
     def latest_bars(self, symbols: list[str], limit: int) -> dict[str, list[Bar]]:
         out: dict[str, list[Bar]] = {}
         for sym in symbols:
-            self.conn.ensure_symbol(sym)
+            info = self.conn.ensure_symbol(sym)
+            point = float(getattr(info, "point", 0.0) or 0.0)
             # 1-es pozíciótól: csak lezárt gyertyák (a 0. a még formálódó)
             rates = self.mt5.copy_rates_from_pos(sym, self.tf, 1, limit)
             if rates is None:
                 log.warning("Nincs adat: %s (%s)", sym, self.mt5.last_error())
                 out[sym] = []
                 continue
+            has_spread = "spread" in (rates.dtype.names or ())
             out[sym] = [Bar(sym, datetime.fromtimestamp(int(r["time"]), tz=timezone.utc), float(r["open"]),
-                            float(r["high"]), float(r["low"]), float(r["close"]), float(r["tick_volume"]))
+                            float(r["high"]), float(r["low"]), float(r["close"]), float(r["tick_volume"]),
+                            float(r["spread"]) * point if has_spread else 0.0)
                         for r in rates]
         return out
 
@@ -232,6 +235,17 @@ def save_csv(bars: list[Bar], path) -> None:
     import csv
     with open(path, "w", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(["time", "open", "high", "low", "close", "volume"])
+        w.writerow(["time", "open", "high", "low", "close", "volume", "spread"])
         for b in bars:
-            w.writerow([b.time.isoformat(), b.open, b.high, b.low, b.close, b.volume])
+            w.writerow([b.time.isoformat(), b.open, b.high, b.low, b.close, b.volume, b.spread])
+
+
+def symbol_specs(conn: MT5Connection, symbols: list[str]) -> dict[str, dict]:
+    """A költségmodellhez szükséges szimbólumadatok (swap, pont, kontraktusméret)."""
+    keys = ("point", "digits", "trade_contract_size", "volume_min", "volume_step", "swap_mode",
+            "swap_long", "swap_short", "currency_base", "currency_profit", "spread")
+    out = {}
+    for s in symbols:
+        info = conn.ensure_symbol(s)
+        out[s] = {k: getattr(info, k) for k in keys if hasattr(info, k)}
+    return out

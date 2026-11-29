@@ -16,6 +16,7 @@ class Bar:
     low: float
     close: float
     volume: float = 0.0
+    spread: float = 0.0   # bid-ask különbség árban (MT5 adatból), 0 ha ismeretlen
 
 
 class Side(str, Enum):

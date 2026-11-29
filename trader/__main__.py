@@ -50,6 +50,7 @@ def main(argv: list[str] | None = None) -> int:
     bt.add_argument("--mt5", action="store_true", help="előzményadat a bejelentkezett MT5 terminálból (config: symbols, timeframe)")
     bt.add_argument("--bars", type=int, default=5000, help="ennyi lezárt gyertya szimbólumonként (--mt5 esetén)")
     bt.add_argument("--save-csv", metavar="MAPPA", help="a letöltött MT5 adatot CSV-be menti ide (--mt5 esetén)")
+    bt.add_argument("--download-only", action="store_true", help="csak letölti és menti az adatot (--mt5 --save-csv)")
     bt.add_argument("--compare", action="store_true", help="minden regisztrált stratégia lefuttatása alapparaméterekkel")
 
     args = ap.parse_args(argv)
@@ -64,11 +65,12 @@ def main(argv: list[str] | None = None) -> int:
         if args.mt5:
             from pathlib import Path
 
-            from .broker.mt5 import MT5Connection, MT5Error, MT5Feed, save_csv
+            from .broker.mt5 import MT5Connection, MT5Error, MT5Feed, save_csv, symbol_specs
             try:
                 conn = MT5Connection(cfg.mt5.login, cfg.mt5.server, cfg.mt5.path)
                 try:
                     data = MT5Feed(conn, cfg.timeframe).history(list(cfg.symbols), args.bars)
+                    specs = symbol_specs(conn, list(cfg.symbols)) if args.save_csv else {}
                 finally:
                     conn.mt5.shutdown()
             except MT5Error as e:
@@ -84,6 +86,10 @@ def main(argv: list[str] | None = None) -> int:
                 Path(args.save_csv).mkdir(parents=True, exist_ok=True)
                 for s, b in data.items():
                     save_csv(b, Path(args.save_csv) / f"{s}.csv")
+                import json
+                (Path(args.save_csv) / "specs.json").write_text(json.dumps(specs, indent=2, default=str))
+            if args.download_only:
+                return 0
         elif args.csv:
             data = {}
             for path in args.csv:
