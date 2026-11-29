@@ -49,3 +49,17 @@ def test_evaluate_runs_and_combines_by_time():
     assert set(ev["per_symbol"]) == {"A", "B"} and ev["test"].trades > 0
     c = combine([simulate(s, np.ones(len(s.c)), vol_sizing=False) for s in series])
     assert len(c.ret) == 5999
+
+
+def test_portfolio_mode_runs(tmp_path, capsys):
+    import csv
+    from trader.research import main
+    for sym, seed in (("AAA", 1), ("BBB", 2)):
+        s = rw(n=1500, seed=seed)
+        with open(tmp_path / f"{sym}.csv", "w", newline="") as fh:
+            w = csv.writer(fh)
+            w.writerow(["time", "open", "high", "low", "close", "volume", "spread"])
+            for i in range(len(s.c)):
+                w.writerow([__import__("datetime").datetime.fromtimestamp(s.t[i], __import__("datetime").timezone.utc).isoformat(), s.o[i], s.h[i], s.l[i], s.c[i], 0, s.spread[i]])
+    assert main([str(tmp_path), "--portfolio"]) == 0
+    assert "egyenlő súlyú portfólió" in capsys.readouterr().out

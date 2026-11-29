@@ -141,6 +141,19 @@ def sig_scalp(s: Series, lookback: int, z: float, hold: int, fade: bool) -> np.n
     return d
 
 
+def sig_trend_filter_long(s: Series, n: int) -> np.ndarray:
+    """Csak long: tartja, amíg a záróár az n-gyertyás mozgóátlag fölött van, alatta kiszáll."""
+    c = s.c
+    ma = np.full_like(c, np.nan)
+    if len(c) >= n:
+        ma[n - 1:] = np.convolve(c, np.ones(n) / n, mode="valid")
+    d = np.where(c > ma, 1.0, 0.0)
+    d[:n] = 0
+    return d
+
+
+PORTFOLIO = (sig_trend_filter_long, {"n": [50, 100, 200]})
+
 STRATEGIES = {
     "ema_trend": (sig_ema_trend, {"fast": [10, 20, 50], "slow": [50, 100, 200]}),
     "breakout": (sig_breakout, {"entry": [20, 55, 100], "exit_": [10, 20, 50]}),
@@ -344,6 +357,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("inputs", nargs="+", help="CSV fájlok vagy mappák (a mappában minden *.csv)")
     ap.add_argument("--specs", help="specs.json (swaphoz); alapból a mappában keresi")
     ap.add_argument("--scalp", action="store_true", help="skalpoló próba (perces adathoz)")
+    ap.add_argument("--portfolio", action="store_true",
+                    help="csak long portfólió trendszűrővel (mozgóátlag fölött tart), napi adathoz")
+    ap.add_argument("--symbols", help="vesszővel elválasztott szimbólumlista szűréshez")
     ap.add_argument("--split", type=float, default=0.6, help="a tanuló szakasz aránya (alap: 0.6)")
     ap.add_argument("--target-vol", type=float, default=0.10, help="cél éves volatilitás szimbólumonként")
     ap.add_argument("--commission-bps", type=float, default=0.0, help="jutalék oldalanként, bázispontban")
@@ -353,6 +369,9 @@ def main(argv: list[str] | None = None) -> int:
     for x in map(Path, args.inputs):
         files += sorted(x.glob("*.csv")) if x.is_dir() else [x]
     series = [load_series(f) for f in files]
+    if args.symbols:
+        keep = {x.strip().upper() for x in args.symbols.split(",")}
+        series = [s for s in series if s.symbol.upper() in keep]
     specs_path = Path(args.specs) if args.specs else next(
         (p / "specs.json" for p in map(Path, args.inputs) if p.is_dir() and (p / "specs.json").exists()), None)
     specs = json.loads(specs_path.read_text()) if specs_path else {}
@@ -362,7 +381,16 @@ def main(argv: list[str] | None = None) -> int:
           f"{f' + jutalék {args.commission_bps} bp' if args.commission_bps else ''}")
     kw = dict(target_vol=args.target_vol, commission_bps=args.commission_bps)
 
-    if args.scalp:
+    if args.portfolio:
+        fn, params = PORTFOLIO
+        for label, extra in (("trendszűrő, 1x névérték", dict(vol_sizing=False)),
+                             ("trendszűrő, volatilitáshoz méretezve", dict(target_vol=args.target_vol, max_lev=1.0))):
+            print(report(evaluate(series, f"{label}", fn, params, specs, args.split,
+                                  commission_bps=args.commission_bps, **extra), series, args.split))
+        bh = combine([simulate(s, np.ones(len(s.c)), vol_sizing=False, a=int(len(s.c) * args.split)) for s in series])
+        print(f"\n=== sima tartás, egyenlő súlyú portfólió (ellenőrző szakasz) ===\n  {fmt(bh)}")
+        print(buy_hold(series, args.split))
+    elif args.scalp:
         print(scalp_diagnostic(series))
         fn, params = SCALP
         print(report(evaluate(series, "skalpolás", fn, params, specs, args.split, vol_sizing=False,
