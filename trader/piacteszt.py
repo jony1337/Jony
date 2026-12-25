@@ -31,7 +31,7 @@ H1_CORE = ("XAUUSD XAGUSD EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF EURJPY GBPJP
 # legkisebb elfogadott teljes spread, bázispontban (0,01%)
 FLOOR_BP = {"deviza-fo": 1.0, "deviza-egzotikus": 5.0, "index": 1.5, "nemesfem": 2.0, "nyersanyag": 5.0, "reszveny": 3.0}
 
-INDUSTRIAL = ("XALUSD", "XCUUSD", "XPBUSD", "XNIUSD")      # ipari fémek
+INDUSTRIAL = ("XALUSD", "XCUUSD", "XPBUSD", "XNIUSD", "ALUMINIUM", "COPPER", "LEAD", "NICKEL")      # ipari fémek
 ROLLOVER_X = 5      # napváltás körüli spread a szokásos minimum hányszorosa
 
 
@@ -80,7 +80,7 @@ def download(out: Path, h1_bars: int = 50_000) -> None:
         spec_file = out / "specs.json"
         specs: dict[str, dict] = json.loads(spec_file.read_text()) if spec_file.exists() else {}
         for s in mt5.symbols_get():
-            cls = "nyersanyag" if s.name.upper()[:6] in INDUSTRIAL else classify(s.name, s.path, s.trade_calc_mode)
+            cls = "nyersanyag" if s.path.startswith("Metals") and s.name.upper() in INDUSTRIAL else classify(s.name, s.path, s.trade_calc_mode)
             # a letiltott indexek előzménye kutatáshoz jó; az eredmény külön jelzi, hogy most nem kereskedhetők
             if cls is None or (s.trade_mode == 0 and cls != "index"):
                 continue
