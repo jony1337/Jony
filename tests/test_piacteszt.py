@@ -143,3 +143,35 @@ def test_rollover_spread_is_wider(tmp_path):
     x = load(tmp_path, "H1")[0][0]
     hr = x.t % 86400 // 3600
     assert x.half[hr == 1][0] == pytest.approx(5 * x.half[hr == 12][0])
+
+
+def test_download_adds_closed_indices_and_resumes(tmp_path, monkeypatch):
+    import sys
+    from types import SimpleNamespace as NS
+
+    from trader import piacteszt
+
+    b = mk(600)
+    rates = {"time": b.t, "open": b.o, "high": b.h, "low": b.l, "close": b.c, "spread": np.ones(600)}
+    asked = []
+
+    class Rates(dict):
+        def __len__(self):
+            return 600
+
+    def sym(name, path, mode):
+        return NS(name=name, path=path, trade_calc_mode=-1, trade_mode=mode, visible=True, point=0.01,
+                  trade_contract_size=1, swap_mode=0, swap_long=0, swap_short=0, currency_profit="USD",
+                  currency_base="USD", volume_min=0.1)
+    syms = [sym("US500", "Indexes\\US500", 0), sym("XCUUSD", "Metals\\XCUUSD", 3), sym("AAPL", "Nasdaq\\AAPL", 0)]
+    fake = NS(initialize=lambda: True, shutdown=lambda: None, last_error=lambda: 0, symbols_get=lambda: syms,
+              symbol_info=lambda n: next(s for s in syms if s.name == n), TIMEFRAME_D1=1, TIMEFRAME_H1=2,
+              copy_rates_from_pos=lambda n, *a: asked.append(n) or Rates(rates))
+    monkeypatch.setitem(sys.modules, "MetaTrader5", fake)
+    monkeypatch.setattr(piacteszt.time, "sleep", lambda s: None)
+    piacteszt.download(tmp_path)
+    specs = json.loads((tmp_path / "specs.json").read_text())
+    assert {k: v["cls"] for k, v in specs.items()} == {"US500": "index", "XCUUSD": "nyersanyag"}
+    asked.clear()
+    piacteszt.download(tmp_path)
+    assert not asked
