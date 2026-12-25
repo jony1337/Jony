@@ -1,0 +1,104 @@
+import json
+
+import numpy as np
+import pytest
+
+from trader.piacteszt import (DAILY, HOURLY, Bars, classify, e_window, load, pnl, run, shapes, stats, swap_fraction,
+                              trades)
+
+
+def mk(n=3000, step=86400, seed=0, sym="X", cls="index", sd=0.01, half=0.0, swap=(0.0, 0.0), drift=0.0):
+    rng = np.random.default_rng(seed)
+    t = 1_199_145_600 + step * np.arange(int(n * 1.5), dtype=np.int64)
+    t = t[(t // 86400 + 3) % 7 < 5][:n]
+    c = 100 * np.exp(np.cumsum(rng.normal(drift, sd, n)))
+    o = np.r_[100.0, c[:-1]]
+    h, l = np.maximum(o, c) * (1 + sd / 4), np.minimum(o, c) * (1 - sd / 4)
+    return Bars(sym, cls, t, o, h, l, c, np.full(n, half), swap)
+
+
+@pytest.mark.parametrize("name", DAILY)
+def test_daily_signals_do_not_see_the_future(name):
+    b = mk(1500)
+    k = 1100
+    cutb = Bars(b.sym, b.cls, *(x[:k] for x in (b.t, b.o, b.h, b.l, b.c, b.half)), b.swap)
+    full, part = DAILY[name](b), DAILY[name](cutb)
+    # a hónapforduló a naptárat használja, ezért a levágott sor legvégét kihagyjuk
+    np.testing.assert_allclose(full[:k - 3], part[:k - 3])
+
+
+def test_shapes_do_not_see_the_future():
+    b = mk(1500)
+    cutb = Bars(b.sym, b.cls, *(x[:1100] for x in (b.t, b.o, b.h, b.l, b.c, b.half)), b.swap)
+    for name, (cond, _) in shapes(cutb).items():
+        assert (shapes(b)[name][0][:1100] == cond).all(), name
+
+
+def test_pnl_costs_and_swap():
+    b = mk(500, half=0.0005, swap=(-0.0001, 0.00005))
+    free = mk(500)
+    w = np.ones(500)
+    d = pnl(free, w) - pnl(b, w)
+    nights = (b.t[-1] - b.t[1]) / 86400
+    assert d.sum() == pytest.approx(0.0005 + 0.0001 * nights)
+    assert (pnl(b, -w) - pnl(free, -w)).sum() == pytest.approx(-0.0005 + 0.00005 * nights)
+
+
+@pytest.mark.parametrize("name", list(HOURLY)[:3])
+def test_hourly_entries_do_not_see_the_future(name):
+    """Bármely pillanatban ugyanazok a belépők látszanak, mint utólag: se több, se kevesebb."""
+    b = mk(1200, 3600, 3, sd=0.002)
+    full = HOURLY[name](b)
+    for k in range(200, 1200, 7):
+        cutb = Bars(b.sym, b.cls, *(x[:k] for x in (b.t, b.o, b.h, b.l, b.c, b.half)), b.swap)
+        lim = k - 1 if name != "ázsiai sáv kitörése" else k - 24  # ott a kilépés órája a nap végén derül ki
+        assert [e for e in HOURLY[name](cutb) if e[0] < lim] == [e for e in full if e[0] < lim]
+
+
+def test_random_walk_has_no_edge_hourly():
+    for name, fn in HOURLY.items():
+        g = [x[1] for b in (mk(12000, 3600, s, sd=0.002) for s in range(4)) for x in trades(b, fn(b))]
+        assert abs(np.mean(g)) < 4 * np.std(g) / np.sqrt(len(g)), name
+
+
+def test_window_charges_swap_only_overnight():
+    b = mk(3000, 3600, swap=(-0.001, 0))
+    over, intra = trades(b, e_window(b, 23, 9)), trades(b, e_window(b, 1, 9))
+    assert all(n < g - 9 for _, g, n in over)
+    assert all(n == pytest.approx(g) for _, g, n in intra)
+
+
+def test_classify_and_swap():
+    assert classify("XAUUSD", "Metals\\XAUUSD", 0) == "nemesfem"
+    assert classify("EURUSD", "Forex\\Majors\\EURUSD", 0) == "deviza-fo"
+    assert classify("USDTRY", "Forex\\Exotic\\USDTRY", 0) == "deviza-egzotikus"
+    assert classify("US500", "Indexes\\US500", 3) == "index"
+    assert classify("ZZZZ", "Nasdaq\\ZZZZ", 32) is None
+    assert swap_fraction({"swap_mode": 1, "point": 0.01, "swap_long": -50, "swap_short": 20}, 1000) == pytest.approx((-5e-4, 2e-4))
+    assert swap_fraction({"swap_mode": 5, "swap_long": -3.6, "swap_short": 0}, 1)[0] == pytest.approx(-1e-4)
+
+
+def test_split_and_end_to_end(tmp_path):
+    specs = {}
+    for i, (sym, cls) in enumerate([("AAPL", "reszveny"), ("US500", "index"), ("XAUUSD", "nemesfem")]):
+        for tf, step, n in (("D1", 86400, 2500), ("H1", 3600, 9000)):
+            b = mk(n, step, i, sym, cls, 0.01 if tf == "D1" else 0.002)
+            px = {"o": b.o.copy(), "h": b.h.copy(), "l": b.l.copy(), "c": b.c.copy()}
+            if sym == "AAPL" and tf == "D1":
+                for x in px.values():
+                    x[1000:] /= 4
+            np.savez(tmp_path / f"{sym}.{tf}.npz", t=b.t, spread=np.zeros(n), **px)
+        specs[sym] = {"cls": cls, "swap_mode": 0}
+    (tmp_path / "specs.json").write_text(json.dumps(specs))
+    bars, bad = load(tmp_path, "D1")
+    aapl = next(b for b in bars if b.sym == "AAPL")
+    assert not bad and len(aapl.c) == 2500 and np.abs(np.diff(np.log(aapl.c))).max() < 0.1
+    res = run(tmp_path)
+    assert res["D1"]["index"]["trendkövetés 1/3/12 hó (long+short)"]["evek"] > 5
+    assert (tmp_path / "eredmeny.txt").exists()
+
+
+def test_stats_scaling():
+    r = np.random.default_rng(1).normal(0.0005, 0.01, 2520)
+    s = stats(np.arange(2520) * 365 // 252, r)
+    assert s["sharpe"] == pytest.approx(r.mean() / r.std() * np.sqrt(252), abs=0.02)
