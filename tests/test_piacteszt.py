@@ -3,7 +3,7 @@ import json
 import numpy as np
 import pytest
 
-from trader.piacteszt import (DAILY, HOURLY, Bars, classify, e_window, load, pnl, run, shapes, stats, swap_fraction,
+from trader.piacteszt import (DAILY, HOURLY, Bars, classify, e_window, import_csv, load, pnl, run, shapes, stats, swap_fraction,
                               trades)
 
 
@@ -102,3 +102,20 @@ def test_stats_scaling():
     r = np.random.default_rng(1).normal(0.0005, 0.01, 2520)
     s = stats(np.arange(2520) * 365 // 252, r)
     assert s["sharpe"] == pytest.approx(r.mean() / r.std() * np.sqrt(252), abs=0.02)
+
+
+def test_import_csv(tmp_path):
+    for tf, step, n in (("D1", 86400, 2000), ("H1", 3600, 9000)):
+        d = tmp_path / "regi" / tf
+        d.mkdir(parents=True)
+        for sym in ("EURUSD", "US500", "XAUUSD"):
+            b = mk(n, step, sd=0.002)
+            rows = [f"{np.datetime64(int(t), 's')}+00:00,{o},{h},{l},{c},0,0.0"
+                    for t, o, h, l, c in zip(b.t, b.o, b.h, b.l, b.c)]
+            (d / f"{sym}.csv").write_text("time,open,high,low,close,volume,spread\n" + "\n".join(rows))
+        (d / "specs.json").write_text(json.dumps({"US500": {"swap_mode": 5, "swap_long": -6, "swap_short": 1}}))
+    import_csv(tmp_path / "regi", tmp_path / "uj")
+    bars, bad = load(tmp_path / "uj", "D1")
+    assert not bad and {b.sym: b.cls for b in bars} == {"EURUSD": "deviza-fo", "US500": "index", "XAUUSD": "nemesfem"}
+    assert next(b for b in bars if b.sym == "US500").swap[0] == pytest.approx(-6 / 36000)
+    run(tmp_path / "uj")

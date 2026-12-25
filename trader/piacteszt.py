@@ -1,6 +1,7 @@
 """Széles piacteszt: a szakirodalomból ismert intézményi módszerek ellenőrzése az MT5 összes érdemi piacán.
 
     python -m trader.piacteszt letolt adat\\piac        # adat az MT5-ből (csak olvas, nem köt)
+    python -m trader.piacteszt atvesz adat\\regi --honnan adat   # vagy a korábban mentett CSV-kből, MT5 nélkül
     python -m trader.piacteszt teszt  adat\\piac        # tesztek, a végén eredmeny.txt és eredmeny.json
 
 Elvek:
@@ -98,6 +99,31 @@ def download(out: Path, h1_bars: int = 50_000) -> None:
         (out / "specs.json").write_text(json.dumps(specs, indent=1))
     finally:
         mt5.shutdown()
+
+
+def import_csv(src: Path, out: Path) -> None:
+    """A `trader backtest --mt5 --save-csv` által korábban mentett D1/ és H1/ mappák átvétele, MT5 nélkül."""
+    from .data.csv_feed import load_csv
+
+    out.mkdir(parents=True, exist_ok=True)
+    specs: dict[str, dict] = {}
+    for tf in ("D1", "H1"):
+        sp_file = src / tf / "specs.json"
+        old = json.loads(sp_file.read_text()) if sp_file.exists() else {}
+        for f in sorted((src / tf).glob("*.csv")):
+            bars = load_csv(f)
+            sym = f.stem.upper()
+            path = "Indexes" if sym in H1_CORE and not (len(sym) == 6 and sym[3:] in G10) else ""
+            cls = classify(sym, path, 0)
+            if cls is None or len(bars) < 500:
+                continue
+            np.savez_compressed(out / f"{sym}.{tf}.npz", t=np.array([int(b.time.timestamp()) for b in bars]),
+                                o=[b.open for b in bars], h=[b.high for b in bars], l=[b.low for b in bars],
+                                c=[b.close for b in bars], spread=[b.spread for b in bars])
+            sp = old.get(sym, {})
+            specs[sym] = {**sp, "cls": cls, "contract": sp.get("trade_contract_size")}
+            print(f"{sym:12s} {tf} {cls} {len(bars)} gyertya", flush=True)
+    (out / "specs.json").write_text(json.dumps(specs, indent=1))
 
 
 # ------------------------------------------------------------------ adat
@@ -580,13 +606,19 @@ def run(folder: Path) -> dict:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="python -m trader.piacteszt", description=__doc__.split("\n")[0])
-    ap.add_argument("mit", choices=["letolt", "teszt"])
+    ap.add_argument("mit", choices=["letolt", "atvesz", "teszt"])
     ap.add_argument("mappa", type=Path)
+    ap.add_argument("--honnan", type=Path, default=Path("adat"), help="atvesz: a korábbi CSV-k mappája (benne D1, H1)")
     ap.add_argument("--h1-bars", type=int, default=50_000)
     a = ap.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-    download(a.mappa, a.h1_bars) if a.mit == "letolt" else run(a.mappa)
+    if a.mit == "letolt":
+        download(a.mappa, a.h1_bars)
+    elif a.mit == "atvesz":
+        import_csv(a.honnan, a.mappa)
+    else:
+        run(a.mappa)
     return 0
 
 
