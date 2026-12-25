@@ -31,6 +31,8 @@ H1_CORE = ("XAUUSD XAGUSD EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF EURJPY GBPJP
 # legkisebb elfogadott teljes spread, bázispontban (0,01%)
 FLOOR_BP = {"deviza-fo": 1.0, "deviza-egzotikus": 5.0, "index": 1.5, "nemesfem": 2.0, "nyersanyag": 5.0, "reszveny": 3.0}
 
+ROLLOVER_X = 5      # napváltás körüli spread a szokásos minimum hányszorosa
+
 
 # ------------------------------------------------------------------ letöltés
 def classify(name: str, path: str, calc_mode: int) -> str | None:
@@ -141,12 +143,18 @@ class Bars:
 
 
 def swap_fraction(sp: dict, price: float) -> tuple[float, float]:
-    """MT5 swap módok: 1 = pont, 3 = az alapdevizában lotonként, 5/6 = éves %. Mást nullának veszünk."""
+    """MT5 swap módok: 0 = nincs, 1 = pont, 2 = a szimbólum alapdevizája/lot, 3 = letéti deviza/lot,
+    4 = a számla devizája/lot, 5/6 = éves %. A 3-as és 4-es mód devizáját az instrumentum elszámoló
+    devizájával közelítjük (CFD-nél ez a szokásos), mert a nagyságrend számít."""
     mode, lo, sh = sp.get("swap_mode"), sp.get("swap_long", 0.0), sp.get("swap_short", 0.0)
+    contract = sp.get("contract")
+    is_fx = str(sp.get("cls", "")).startswith("deviza")
     if mode == 1:
         k = sp["point"] / price
-    elif mode == 3 and sp.get("contract"):
-        k = 1 / sp["contract"]
+    elif mode in (2, 3) and contract and is_fx:
+        k = 1 / contract                      # az alapdevizában a névérték = kontraktusméret
+    elif mode in (2, 3, 4) and contract:
+        k = 1 / (contract * price)
     elif mode in (5, 6):
         k = 1 / 100 / 360
     else:
@@ -176,17 +184,25 @@ def load(folder: Path, tf: str) -> tuple[list[Bars], list[str]]:
         cls = sp["cls"]
         if cls == "reszveny":
             _adjust_splits(o, h, l, c)
-        # az utolsó nagy lyuk vagy lehetetlen ugrás utáni rész a használható
+        # nagy lyuk vagy lehetetlen ugrás két oldalát nem kötjük össze: a leghosszabb ép szakasz számít
         jump = {"reszveny": 0.6, "nyersanyag": 0.5, "nemesfem": 0.35}.get(cls, 0.2)
         brk = np.flatnonzero((np.diff(t) > 15 * DAY) | (np.abs(np.diff(np.log(c))) > jump)) + 1
-        a = int(brk[-1]) if len(brk) else 0
+        edges = np.r_[0, brk, len(t)]
+        k = int(np.argmax(np.diff(edges)))
+        a, z_ = int(edges[k]), int(edges[k + 1])
+        t, o, h, l, c, spread = (x[:z_] for x in (t, o, h, l, c, spread))
         need = 1500 if tf == "D1" else 8000
         flat = float(np.mean(h[a:] == l[a:])) if len(t) > a else 1.0
         if len(t) - a < need or flat > 0.05:
             bad.append(f"{sym} ({len(t) - a} jó gyertya, {flat:.0%} mozdulatlan)")
             continue
         t, o, h, l, c, spread = (x[a:] for x in (t, o, h, l, c, spread))
-        half = np.maximum(spread / c, FLOOR_BP[cls] / 1e4) / 2
+        floor = np.full(len(c), FLOOR_BP[cls] / 1e4)
+        if tf == "H1":
+            # napváltás körül (23-02 óra) a valódi spread kitágul, a gyertya viszont bid ár és a legkisebb spreadet
+            # tárolja: e nélkül a hajnali long minden devizapárban ál-nyereséget mutat, az ellentétes párokban is
+            floor[np.isin(t % DAY // 3600, (23, 0, 1))] *= ROLLOVER_X
+        half = np.maximum(spread / c, floor) / 2
         good.append(Bars(sym, cls, t, o, h, l, c, half, swap_fraction(sp, c[-1])))
     return good, bad
 
@@ -417,9 +433,9 @@ def summarize(tr) -> dict:
     u, inv = np.unique(day, return_inverse=True)
     dm = np.bincount(inv, n) / np.bincount(inv)
     half = np.median(u)
-    return {"kotes": len(n), "brutto_bp": round(g.mean(), 2), "netto_bp": round(n.mean(), 2),
+    return {"kotes": len(n), "brutto_bp": round(float(g.mean()), 2), "netto_bp": round(float(n.mean()), 2),
             "t_netto": round(float(dm.mean() / dm.std() * np.sqrt(len(u))), 1), "nyero%": round((n > 0).mean() * 100),
-            "netto_1fele": round(n[day <= half].mean(), 2), "netto_2fele": round(n[day > half].mean(), 2)}
+            "netto_1fele": round(float(n[day <= half].mean()), 2), "netto_2fele": round(float(n[day > half].mean()), 2)}
 
 
 def _days(b):

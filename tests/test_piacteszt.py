@@ -119,3 +119,27 @@ def test_import_csv(tmp_path):
     assert not bad and {b.sym: b.cls for b in bars} == {"EURUSD": "deviza-fo", "US500": "index", "XAUUSD": "nemesfem"}
     assert next(b for b in bars if b.sym == "US500").swap[0] == pytest.approx(-6 / 36000)
     run(tmp_path / "uj")
+
+
+def test_swap_modes_and_longest_segment(tmp_path):
+    ix = {"cls": "index", "contract": 1, "swap_long": -1.0, "swap_short": 0.5}
+    for mode in (2, 3, 4):
+        assert swap_fraction({**ix, "swap_mode": mode}, 5000)[0] == pytest.approx(-1 / 5000)
+    fx = {"cls": "deviza-fo", "contract": 100_000, "swap_mode": 2, "swap_long": -5.0, "swap_short": 1}
+    assert swap_fraction(fx, 1.1)[0] == pytest.approx(-5e-5)
+    b = mk(2500)
+    t = b.t.copy()
+    t[2000:] += 60 * 86400                      # kéthónapos lyuk a végén
+    np.savez(tmp_path / "US500.D1.npz", t=t, o=b.o, h=b.h, l=b.l, c=b.c, spread=np.zeros(2500))
+    (tmp_path / "specs.json").write_text(json.dumps({"US500": {"cls": "index", "swap_mode": 0}}))
+    bars, bad = load(tmp_path, "D1")
+    assert not bad and len(bars[0].c) == 2000
+
+
+def test_rollover_spread_is_wider(tmp_path):
+    b = mk(9000, 3600)
+    np.savez(tmp_path / "EURUSD.H1.npz", t=b.t, o=b.o, h=b.h, l=b.l, c=b.c, spread=np.zeros(9000))
+    (tmp_path / "specs.json").write_text(json.dumps({"EURUSD": {"cls": "deviza-fo", "swap_mode": 0}}))
+    x = load(tmp_path, "H1")[0][0]
+    hr = x.t % 86400 // 3600
+    assert x.half[hr == 1][0] == pytest.approx(5 * x.half[hr == 12][0])
