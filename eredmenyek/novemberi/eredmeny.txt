@@ -1,7 +1,7 @@
 deviza-fo: 4 piac, 1988-05-25-tól: AUDUSD EURUSD GBPUSD USDCHF
-index: 2 piac, 2019-04-29-tól: EUSTX50 JPN225
+index: 3 piac, 2012-08-06-tól: EUSTX50 JPN225 US500
 nemesfem: 1 piac, 2004-06-11-tól: XAUUSD
-Kihagyva (hibás/kevés adat): UK100 (47 jó gyertya, 0% mozdulatlan), US500 (316 jó gyertya, 0% mozdulatlan), UK100 (939 jó gyertya, 0% mozdulatlan), US500 (7163 jó gyertya, 0% mozdulatlan)
+Kihagyva (hibás/kevés adat): UK100 (568 jó gyertya, 1% mozdulatlan)
 
 === NAPI, deviza-fo (4 piac) | 10%-os éves szórásra skálázva ===
 sima tartás (long)                     Sharpe  0.06 (t  0.4; felek 0.35 / -0.22; swap nélkül -0.08) hozam   0.1%/év, DD 61.4%, 37.5 év
@@ -13,15 +13,15 @@ visszaesés vétele emelkedő trendben    Sharpe  0.08 (t  0.5; felek 0.28 / -0.
 felpattanás shortolása eső trendben    Sharpe  0.15 (t  0.9; felek 0.21 / 0.08; swap nélkül 0.25) hozam   1.0%/év, DD 37.8%, 37.4 év
 hónapforduló (long)                    Sharpe  0.04 (t  0.3; felek 0.1 / -0.01; swap nélkül -0.02) hozam  -0.1%/év, DD 46.1%, 37.5 év
 
-=== NAPI, index (2 piac) | 10%-os éves szórásra skálázva ===
-sima tartás (long)                     Sharpe  0.87 (t  2.2; felek 0.84 / 0.9; swap nélkül 0.87) hozam   8.5%/év, DD 12.6%, 6.6 év
-200 napos szűrő (long)                 Sharpe  0.67 (t  1.7; felek 0.88 / 0.48; swap nélkül 0.67) hozam   6.4%/év, DD 15.6%, 6.5 év
-trendkövetés 1/3/12 hó (long+short)    Sharpe  0.21 (t  0.5; felek -0.38 / 0.76; swap nélkül 0.21) hozam   1.6%/év, DD 27.8%, 6.6 év
-  ebből csak a long oldal              Sharpe  0.61 (t  1.6; felek 0.8 / 0.44; swap nélkül 0.61) hozam   5.8%/év, DD 15.1%, 6.5 év
-  ebből csak a short oldal             Sharpe -0.73 (t -1.9; felek -0.74 / -0.72; swap nélkül -0.73) hozam  -7.5%/év, DD 44.6%, 6.6 év
-visszaesés vétele emelkedő trendben    Sharpe  0.62 (t  1.6; felek 0.55 / 0.71; swap nélkül 0.62) hozam   5.9%/év, DD 13.5%, 6.3 év
-felpattanás shortolása eső trendben    Sharpe -0.54 (t -1.4; felek -1.19 / -0.1; swap nélkül -0.54) hozam  -5.8%/év, DD 37.0%, 6.6 év
-hónapforduló (long)                    Sharpe  0.43 (t  1.1; felek 0.44 / 0.42; swap nélkül 0.43) hozam   3.9%/év, DD 21.2%, 6.6 év
+=== NAPI, index (3 piac) | 10%-os éves szórásra skálázva ===
+sima tartás (long)                     Sharpe  0.71 (t  2.6; felek 0.59 / 0.84; swap nélkül 0.8) hozam   6.8%/év, DD 17.9%, 13.3 év
+200 napos szűrő (long)                 Sharpe  0.58 (t  2.1; felek 0.47 / 0.72; swap nélkül 0.67) hozam   5.4%/év, DD 21.9%, 13.3 év
+trendkövetés 1/3/12 hó (long+short)    Sharpe  0.13 (t  0.5; felek 0.06 / 0.22; swap nélkül 0.22) hozam   0.8%/év, DD 31.0%, 13.3 év
+  ebből csak a long oldal              Sharpe  0.41 (t  1.5; felek 0.37 / 0.49; swap nélkül 0.5) hozam   3.7%/év, DD 23.8%, 13.3 év
+  ebből csak a short oldal             Sharpe -0.82 (t -2.8; felek -1.14 / -0.48; swap nélkül -0.79) hozam  -8.3%/év, DD 68.9%, 12.2 év
+visszaesés vétele emelkedő trendben    Sharpe  0.59 (t  2.1; felek 0.41 / 0.9; swap nélkül 0.61) hozam   5.5%/év, DD 27.0%, 13.3 év
+felpattanás shortolása eső trendben    Sharpe -0.16 (t -0.5; felek -0.17 / -0.16; swap nélkül -0.15) hozam  -2.1%/év, DD 31.5%, 11.2 év
+hónapforduló (long)                    Sharpe  0.06 (t  0.2; felek -0.31 / 0.48; swap nélkül 0.1) hozam   0.1%/év, DD 33.7%, 13.3 év
 
 === NAPI, nemesfem (1 piac) | 10%-os éves szórásra skálázva ===
 sima tartás (long)                     Sharpe  0.66 (t  3.0; felek 0.6 / 0.72; swap nélkül 0.74) hozam   6.3%/év, DD 33.1%, 21.5 év
@@ -33,15 +33,15 @@ visszaesés vétele emelkedő trendben    Sharpe  0.30 (t  1.4; felek 0.58 / 0.0
 felpattanás shortolása eső trendben    Sharpe -0.48 (t -2.2; felek -0.35 / -0.6; swap nélkül -0.48) hozam  -5.2%/év, DD 72.1%, 20.1 év
 hónapforduló (long)                    Sharpe  0.51 (t  2.4; felek 0.43 / 0.59; swap nélkül 0.54) hozam   4.7%/év, DD 30.8%, 21.4 év
 
-=== NAPI, MIND, egzotikus deviza és részvény nélkül (7 piac) | 10%-os éves szórásra skálázva ===
-sima tartás (long)                     Sharpe  0.32 (t  2.0; felek 0.51 / 0.14; swap nélkül 0.23) hozam   2.8%/év, DD 43.7%, 37.5 év
-200 napos szűrő (long)                 Sharpe  0.39 (t  2.4; felek 0.58 / 0.21; swap nélkül 0.34) hozam   3.5%/év, DD 38.4%, 37.5 év
-trendkövetés 1/3/12 hó (long+short)    Sharpe  0.22 (t  1.3; felek 0.35 / 0.08; swap nélkül 0.28) hozam   1.7%/év, DD 39.2%, 37.5 év
-  ebből csak a long oldal              Sharpe  0.37 (t  2.3; felek 0.55 / 0.2; swap nélkül 0.33) hozam   3.3%/év, DD 33.6%, 37.5 év
-  ebből csak a short oldal             Sharpe -0.04 (t -0.2; felek 0.0 / -0.07; swap nélkül 0.14) hozam  -0.9%/év, DD 51.8%, 37.5 év
-visszaesés vétele emelkedő trendben    Sharpe  0.21 (t  1.3; felek 0.32 / 0.07; swap nélkül 0.18) hozam   1.6%/év, DD 35.7%, 37.5 év
-felpattanás shortolása eső trendben    Sharpe  0.05 (t  0.3; felek 0.25 / -0.18; swap nélkül 0.15) hozam   0.0%/év, DD 40.7%, 37.4 év
-hónapforduló (long)                    Sharpe  0.20 (t  1.2; felek 0.18 / 0.22; swap nélkül 0.16) hozam   1.5%/év, DD 39.0%, 37.5 év
+=== NAPI, MIND, egzotikus deviza és részvény nélkül (8 piac) | 10%-os éves szórásra skálázva ===
+sima tartás (long)                     Sharpe  0.39 (t  2.4; felek 0.5 / 0.28; swap nélkül 0.31) hozam   3.4%/év, DD 32.7%, 37.5 év
+200 napos szűrő (long)                 Sharpe  0.45 (t  2.7; felek 0.59 / 0.3; swap nélkül 0.41) hozam   4.0%/év, DD 28.4%, 37.5 év
+trendkövetés 1/3/12 hó (long+short)    Sharpe  0.23 (t  1.4; felek 0.37 / 0.1; swap nélkül 0.31) hozam   1.9%/év, DD 37.6%, 37.5 év
+  ebből csak a long oldal              Sharpe  0.42 (t  2.5; felek 0.55 / 0.27; swap nélkül 0.38) hozam   3.7%/év, DD 26.9%, 37.5 év
+  ebből csak a short oldal             Sharpe -0.06 (t -0.4; felek 0.08 / -0.2; swap nélkül 0.1) hozam  -1.1%/év, DD 56.5%, 37.5 év
+visszaesés vétele emelkedő trendben    Sharpe  0.28 (t  1.7; felek 0.37 / 0.17; swap nélkül 0.26) hozam   2.3%/év, DD 34.0%, 37.5 év
+felpattanás shortolása eső trendben    Sharpe  0.07 (t  0.4; felek 0.21 / -0.1; swap nélkül 0.16) hozam   0.2%/év, DD 37.2%, 37.4 év
+hónapforduló (long)                    Sharpe  0.19 (t  1.2; felek 0.18 / 0.21; swap nélkül 0.16) hozam   1.4%/év, DD 39.6%, 37.5 év
 
 === GÖRBEALAKOK, deviza-fo, 5 nap múlva ===
 emelkedő trend, új 55 napos csúcs -> vétel                       1334 eset | többlet +0.036 szórás (t  0.5) | nyerő 52% | nettó +0.3 bp
@@ -66,14 +66,22 @@ nyugodt sáv után kitörés fel -> vétel                             192 eset 
 nyugodt sáv után kitörés le -> short                               81 eset | többlet +0.167 szórás (t  0.4) | nyerő 57% | nettó +35.7 bp
 
 === GÖRBEALAKOK, index, 5 nap múlva ===
-emelkedő trend, új 55 napos csúcs -> vétel                        213 eset | többlet +0.003 szórás (t  0.0) | nyerő 54% | nettó +9.9 bp
-emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel        65 eset | többlet +0.112 szórás (t  0.3) | nyerő 65% | nettó +49.9 bp
-nyugodt sáv után kitörés fel -> vétel                              52 eset | többlet -0.047 szórás (t -0.2) | nyerő 42% | nettó +13.3 bp
+emelkedő trend, új 55 napos csúcs -> vétel                        521 eset | többlet +0.021 szórás (t  0.2) | nyerő 58% | nettó +11.5 bp
+emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel       169 eset | többlet +0.271 szórás (t  1.0) | nyerő 67% | nettó +74.1 bp
+emelkedő trend, túlnyúlt (parabolikus) -> short                    66 eset | többlet +0.232 szórás (t  0.8) | nyerő 55% | nettó +52.6 bp
+emelkedő trend, túlnyúlt (parabolikus) -> vétel                    66 eset | többlet -0.232 szórás (t -0.8) | nyerő 45% | nettó -55.7 bp
+eső trend, új 55 napos mélypont -> short                           72 eset | többlet -0.434 szórás (t -1.2) | nyerő 33% | nettó -151.0 bp
+eső trend, felpattanás a 20 napos átlag fölé -> short              65 eset | többlet -0.127 szórás (t -0.7) | nyerő 28% | nettó -80.3 bp
+nyugodt sáv után kitörés fel -> vétel                             188 eset | többlet -0.064 szórás (t -0.5) | nyerő 51% | nettó +3.6 bp
 
 === GÖRBEALAKOK, index, 20 nap múlva ===
-emelkedő trend, új 55 napos csúcs -> vétel                        213 eset | többlet -0.096 szórás (t -0.3) | nyerő 56% | nettó +32.9 bp
-emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel        65 eset | többlet +0.279 szórás (t  0.5) | nyerő 69% | nettó +222.6 bp
-nyugodt sáv után kitörés fel -> vétel                              52 eset | többlet -0.427 szórás (t -0.9) | nyerő 40% | nettó -84.8 bp
+emelkedő trend, új 55 napos csúcs -> vétel                        515 eset | többlet -0.081 szórás (t -0.3) | nyerő 63% | nettó +33.1 bp
+emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel       169 eset | többlet +0.318 szórás (t  0.7) | nyerő 73% | nettó +194.0 bp
+emelkedő trend, túlnyúlt (parabolikus) -> short                    66 eset | többlet +0.779 szórás (t  1.0) | nyerő 68% | nettó +171.8 bp
+emelkedő trend, túlnyúlt (parabolikus) -> vétel                    66 eset | többlet -0.779 szórás (t -1.0) | nyerő 32% | nettó -174.9 bp
+eső trend, új 55 napos mélypont -> short                           71 eset | többlet -0.755 szórás (t -1.1) | nyerő 25% | nettó -569.7 bp
+eső trend, felpattanás a 20 napos átlag fölé -> short              65 eset | többlet +0.126 szórás (t  0.3) | nyerő 48% | nettó +5.6 bp
+nyugodt sáv után kitörés fel -> vétel                             182 eset | többlet -0.225 szórás (t -0.7) | nyerő 57% | nettó -19.7 bp
 
 === GÖRBEALAKOK, nemesfem, 5 nap múlva ===
 emelkedő trend, új 55 napos csúcs -> vétel                        330 eset | többlet +0.094 szórás (t  0.6) | nyerő 59% | nettó +33.9 bp
@@ -94,120 +102,133 @@ eső trend, felpattanás a 20 napos átlag fölé -> short              75 eset 
 nyugodt sáv után kitörés fel -> vétel                              55 eset | többlet +0.799 szórás (t  0.9) | nyerő 73% | nettó +376.4 bp
 
 === GÖRBEALAKOK, MIND, egzotikus deviza és részvény nélkül, 5 nap múlva ===
-emelkedő trend, új 55 napos csúcs -> vétel                       1877 eset | többlet +0.039 szórás (t  0.6) | nyerő 54% | nettó +7.3 bp
-emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel       890 eset | többlet +0.084 szórás (t  1.0) | nyerő 53% | nettó +19.3 bp
-emelkedő trend, túlnyúlt (parabolikus) -> short                   447 eset | többlet -0.009 szórás (t -0.1) | nyerő 46% | nettó +6.1 bp
-emelkedő trend, túlnyúlt (parabolikus) -> vétel                   447 eset | többlet +0.009 szórás (t  0.1) | nyerő 54% | nettó -10.7 bp
-eső trend, új 55 napos mélypont -> short                         1408 eset | többlet +0.082 szórás (t  1.1) | nyerő 50% | nettó -3.8 bp
-eső trend, felpattanás a 20 napos átlag fölé -> short             842 eset | többlet +0.123 szórás (t  1.7) | nyerő 53% | nettó +13.6 bp
-eső trend, zuhanó kés -> vétel                                    321 eset | többlet +0.078 szórás (t  0.4) | nyerő 51% | nettó +29.2 bp
-nyugodt sáv után kitörés fel -> vétel                             299 eset | többlet +0.106 szórás (t  0.8) | nyerő 57% | nettó +20.5 bp
-nyugodt sáv után kitörés le -> short                               95 eset | többlet +0.264 szórás (t  1.1) | nyerő 54% | nettó +27.2 bp
+emelkedő trend, új 55 napos csúcs -> vétel                       2185 eset | többlet +0.042 szórás (t  0.7) | nyerő 55% | nettó +8.1 bp
+emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel       994 eset | többlet +0.108 szórás (t  1.3) | nyerő 55% | nettó +26.6 bp
+emelkedő trend, túlnyúlt (parabolikus) -> short                   478 eset | többlet +0.015 szórás (t  0.1) | nyerő 46% | nettó +7.9 bp
+emelkedő trend, túlnyúlt (parabolikus) -> vétel                   478 eset | többlet -0.015 szórás (t -0.1) | nyerő 53% | nettó -12.5 bp
+eső trend, új 55 napos mélypont -> short                         1447 eset | többlet +0.064 szórás (t  0.9) | nyerő 49% | nettó -7.3 bp
+eső trend, felpattanás a 20 napos átlag fölé -> short             872 eset | többlet +0.118 szórás (t  1.6) | nyerő 52% | nettó +11.6 bp
+eső trend, zuhanó kés -> vétel                                    330 eset | többlet +0.112 szórás (t  0.6) | nyerő 52% | nettó +36.5 bp
+nyugodt sáv után kitörés fel -> vétel                             435 eset | többlet +0.054 szórás (t  0.5) | nyerő 56% | nettó +14.1 bp
+nyugodt sáv után kitörés le -> short                               99 eset | többlet +0.172 szórás (t  0.7) | nyerő 52% | nettó +14.7 bp
 
 === GÖRBEALAKOK, MIND, egzotikus deviza és részvény nélkül, 20 nap múlva ===
-emelkedő trend, új 55 napos csúcs -> vétel                       1875 eset | többlet +0.033 szórás (t  0.2) | nyerő 53% | nettó +27.3 bp
-emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel       890 eset | többlet +0.047 szórás (t  0.3) | nyerő 58% | nettó +59.4 bp
-emelkedő trend, túlnyúlt (parabolikus) -> short                   447 eset | többlet -0.106 szórás (t -0.4) | nyerő 49% | nettó -60.4 bp
-emelkedő trend, túlnyúlt (parabolikus) -> vétel                   447 eset | többlet +0.106 szórás (t  0.4) | nyerő 51% | nettó +55.7 bp
-eső trend, új 55 napos mélypont -> short                         1395 eset | többlet +0.047 szórás (t  0.3) | nyerő 49% | nettó -10.8 bp
-eső trend, felpattanás a 20 napos átlag fölé -> short             842 eset | többlet +0.104 szórás (t  0.7) | nyerő 54% | nettó +12.8 bp
-eső trend, zuhanó kés -> vétel                                    321 eset | többlet +0.126 szórás (t  0.4) | nyerő 50% | nettó +25.1 bp
-nyugodt sáv után kitörés fel -> vétel                             299 eset | többlet -0.007 szórás (t -0.0) | nyerő 50% | nettó +41.5 bp
-nyugodt sáv után kitörés le -> short                               95 eset | többlet +0.129 szórás (t  0.3) | nyerő 54% | nettó +8.0 bp
+emelkedő trend, új 55 napos csúcs -> vétel                       2177 eset | többlet +0.028 szórás (t  0.2) | nyerő 55% | nettó +28.2 bp
+emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel       994 eset | többlet +0.076 szórás (t  0.5) | nyerő 60% | nettó +71.6 bp
+emelkedő trend, túlnyúlt (parabolikus) -> short                   478 eset | többlet -0.047 szórás (t -0.2) | nyerő 50% | nettó -39.1 bp
+emelkedő trend, túlnyúlt (parabolikus) -> vétel                   478 eset | többlet +0.047 szórás (t  0.2) | nyerő 49% | nettó +34.6 bp
+eső trend, új 55 napos mélypont -> short                         1434 eset | többlet +0.032 szórás (t  0.2) | nyerő 48% | nettó -22.9 bp
+eső trend, felpattanás a 20 napos átlag fölé -> short             872 eset | többlet +0.101 szórás (t  0.7) | nyerő 53% | nettó +15.2 bp
+eső trend, zuhanó kés -> vétel                                    330 eset | többlet +0.105 szórás (t  0.3) | nyerő 49% | nettó +21.6 bp
+nyugodt sáv után kitörés fel -> vétel                             429 eset | többlet -0.044 szórás (t -0.2) | nyerő 54% | nettó +30.8 bp
+nyugodt sáv után kitörés le -> short                               99 eset | többlet +0.065 szórás (t  0.2) | nyerő 52% | nettó -10.5 bp
 
 === ÓRÁS, likviditás-söprés (smart money) | bp kötésenként ===
-  AUDUSD    {'kotes': 1540, 'brutto_bp': np.float64(1.42), 'netto_bp': np.float64(-0.01), 't_netto': -0.0, 'nyero%': 49, 'netto_1fele': np.float64(0.56), 'netto_2fele': np.float64(-0.57)}
-  EURUSD    {'kotes': 1524, 'brutto_bp': np.float64(0.73), 'netto_bp': np.float64(-0.31), 't_netto': -0.4, 'nyero%': 49, 'netto_1fele': np.float64(-0.91), 'netto_2fele': np.float64(0.29)}
-  EUSTX50   {'kotes': 1420, 'brutto_bp': np.float64(3.8), 'netto_bp': np.float64(0.24), 't_netto': 0.1, 'nyero%': 48, 'netto_1fele': np.float64(3.32), 'netto_2fele': np.float64(-2.84)}
-  GBPUSD    {'kotes': 1498, 'brutto_bp': np.float64(-0.03), 'netto_bp': np.float64(-1.09), 't_netto': -1.2, 'nyero%': 50, 'netto_1fele': np.float64(-2.7), 'netto_2fele': np.float64(0.51)}
-  JPN225    {'kotes': 1360, 'brutto_bp': np.float64(-1.79), 'netto_bp': np.float64(-3.98), 't_netto': -1.7, 'nyero%': 50, 'netto_1fele': np.float64(-3.08), 'netto_2fele': np.float64(-4.87)}
-  USDCHF    {'kotes': 1607, 'brutto_bp': np.float64(1.25), 'netto_bp': np.float64(0.06), 't_netto': 0.1, 'nyero%': 51, 'netto_1fele': np.float64(0.26), 'netto_2fele': np.float64(-0.14)}
-  XAUUSD    {'kotes': 1546, 'brutto_bp': np.float64(-2.2), 'netto_bp': np.float64(-4.29), 't_netto': -2.6, 'nyero%': 49, 'netto_1fele': np.float64(-1.61), 'netto_2fele': np.float64(-6.97)}
-  USDJPY    {'kotes': 1434, 'brutto_bp': np.float64(0.02), 'netto_bp': np.float64(-0.99), 't_netto': -1.1, 'nyero%': 47, 'netto_1fele': np.float64(-1.05), 'netto_2fele': np.float64(-0.92)}
-  [deviza-fo] {'kotes': 7603, 'brutto_bp': np.float64(0.7), 'netto_bp': np.float64(-0.45), 't_netto': -1.2, 'nyero%': 49, 'netto_1fele': np.float64(-0.85), 'netto_2fele': np.float64(-0.06)}
-  [mind] {'kotes': 11929, 'brutto_bp': np.float64(0.41), 'netto_bp': np.float64(-1.27), 't_netto': -2.2, 'nyero%': 49, 'netto_1fele': np.float64(-1.02), 'netto_2fele': np.float64(-1.5)}
-  [index] {'kotes': 2780, 'brutto_bp': np.float64(1.07), 'netto_bp': np.float64(-1.82), 't_netto': -1.7, 'nyero%': 49, 'netto_1fele': np.float64(0.46), 'netto_2fele': np.float64(-4.16)}
-  [nemesfem] {'kotes': 1546, 'brutto_bp': np.float64(-2.2), 'netto_bp': np.float64(-4.29), 't_netto': -2.6, 'nyero%': 49, 'netto_1fele': np.float64(-1.61), 'netto_2fele': np.float64(-6.97)}
+  AUDUSD    {'kotes': 1540, 'brutto_bp': 1.42, 'netto_bp': -0.49, 't_netto': -0.5, 'nyero%': 48, 'netto_1fele': 0.14, 'netto_2fele': -1.12}
+  EURUSD    {'kotes': 1524, 'brutto_bp': 0.73, 'netto_bp': -0.79, 't_netto': -1.1, 'nyero%': 49, 'netto_1fele': -1.35, 'netto_2fele': -0.22}
+  EUSTX50   {'kotes': 1420, 'brutto_bp': 3.8, 'netto_bp': 0.18, 't_netto': 0.1, 'nyero%': 48, 'netto_1fele': 3.26, 'netto_2fele': -2.9}
+  GBPUSD    {'kotes': 1498, 'brutto_bp': -0.03, 'netto_bp': -1.65, 't_netto': -1.8, 'nyero%': 49, 'netto_1fele': -3.2, 'netto_2fele': -0.11}
+  JPN225    {'kotes': 1360, 'brutto_bp': -1.79, 'netto_bp': -4.12, 't_netto': -1.8, 'nyero%': 50, 'netto_1fele': -3.19, 'netto_2fele': -5.04}
+  UK100     {'kotes': 420, 'brutto_bp': 1.91, 'netto_bp': -0.63, 't_netto': -0.2, 'nyero%': 51, 'netto_1fele': -0.63, 'netto_2fele': -0.63}
+  US500     {'kotes': 1332, 'brutto_bp': 2.7, 'netto_bp': 0.39, 't_netto': 0.2, 'nyero%': 50, 'netto_1fele': 0.98, 'netto_2fele': -0.2}
+  USDCHF    {'kotes': 1607, 'brutto_bp': 1.25, 'netto_bp': -0.57, 't_netto': -0.8, 'nyero%': 49, 'netto_1fele': -0.32, 'netto_2fele': -0.82}
+  XAUUSD    {'kotes': 1546, 'brutto_bp': -2.2, 'netto_bp': -4.74, 't_netto': -2.9, 'nyero%': 48, 'netto_1fele': -2.07, 'netto_2fele': -7.41}
+  USDJPY    {'kotes': 1434, 'brutto_bp': 0.02, 'netto_bp': -1.35, 't_netto': -1.5, 'nyero%': 47, 'netto_1fele': -1.43, 'netto_2fele': -1.26}
+  [deviza-fo] {'kotes': 7603, 'brutto_bp': 0.7, 'netto_bp': -0.96, 't_netto': -2.3, 'nyero%': 48, 'netto_1fele': -1.32, 'netto_2fele': -0.6}
+  [mind] {'kotes': 13681, 'brutto_bp': 0.68, 'netto_bp': -1.44, 't_netto': -2.2, 'nyero%': 49, 'netto_1fele': -1.28, 'netto_2fele': -1.59}
+  [index] {'kotes': 4532, 'brutto_bp': 1.63, 'netto_bp': -1.12, 't_netto': -2.2, 'nyero%': 50, 'netto_1fele': -0.15, 'netto_2fele': -2.23}
+  [nemesfem] {'kotes': 1546, 'brutto_bp': -2.2, 'netto_bp': -4.74, 't_netto': -2.9, 'nyero%': 48, 'netto_1fele': -2.07, 'netto_2fele': -7.41}
 
 === ÓRÁS, fair value gap (smart money) | bp kötésenként ===
-  AUDUSD    {'kotes': 2711, 'brutto_bp': np.float64(-0.12), 'netto_bp': np.float64(-1.73), 't_netto': -2.1, 'nyero%': 47, 'netto_1fele': np.float64(-1.49), 'netto_2fele': np.float64(-1.97)}
-  EURUSD    {'kotes': 2490, 'brutto_bp': np.float64(-0.25), 'netto_bp': np.float64(-1.31), 't_netto': -1.2, 'nyero%': 46, 'netto_1fele': np.float64(-1.18), 'netto_2fele': np.float64(-1.44)}
-  EUSTX50   {'kotes': 2468, 'brutto_bp': np.float64(-1.29), 'netto_bp': np.float64(-5.23), 't_netto': -3.2, 'nyero%': 43, 'netto_1fele': np.float64(-7.26), 'netto_2fele': np.float64(-3.16)}
-  GBPUSD    {'kotes': 2476, 'brutto_bp': np.float64(-0.0), 'netto_bp': np.float64(-1.11), 't_netto': -1.7, 'nyero%': 47, 'netto_1fele': np.float64(-1.33), 'netto_2fele': np.float64(-0.9)}
-  JPN225    {'kotes': 2535, 'brutto_bp': np.float64(2.92), 'netto_bp': np.float64(0.71), 't_netto': 0.7, 'nyero%': 49, 'netto_1fele': np.float64(-1.65), 'netto_2fele': np.float64(3.13)}
-  USDCHF    {'kotes': 2440, 'brutto_bp': np.float64(-0.07), 'netto_bp': np.float64(-1.32), 't_netto': -2.0, 'nyero%': 47, 'netto_1fele': np.float64(-1.47), 'netto_2fele': np.float64(-1.17)}
-  XAUUSD    {'kotes': 2537, 'brutto_bp': np.float64(3.18), 'netto_bp': np.float64(1.02), 't_netto': 1.1, 'nyero%': 48, 'netto_1fele': np.float64(-0.54), 'netto_2fele': np.float64(2.57)}
-  USDJPY    {'kotes': 2607, 'brutto_bp': np.float64(-0.44), 'netto_bp': np.float64(-1.47), 't_netto': -2.0, 'nyero%': 49, 'netto_1fele': np.float64(-0.21), 'netto_2fele': np.float64(-2.7)}
-  [deviza-fo] {'kotes': 12724, 'brutto_bp': np.float64(-0.18), 'netto_bp': np.float64(-1.39), 't_netto': -3.1, 'nyero%': 47, 'netto_1fele': np.float64(-1.08), 'netto_2fele': np.float64(-1.7)}
-  [mind] {'kotes': 20264, 'brutto_bp': np.float64(0.49), 'netto_bp': np.float64(-1.3), 't_netto': -3.8, 'nyero%': 47, 'netto_1fele': np.float64(-1.73), 'netto_2fele': np.float64(-0.9)}
-  [index] {'kotes': 5003, 'brutto_bp': np.float64(0.84), 'netto_bp': np.float64(-2.22), 't_netto': -1.5, 'nyero%': 46, 'netto_1fele': np.float64(-4.48), 'netto_2fele': np.float64(0.11)}
-  [nemesfem] {'kotes': 2537, 'brutto_bp': np.float64(3.18), 'netto_bp': np.float64(1.02), 't_netto': 1.1, 'nyero%': 48, 'netto_1fele': np.float64(-0.54), 'netto_2fele': np.float64(2.57)}
+  AUDUSD    {'kotes': 2711, 'brutto_bp': -0.12, 'netto_bp': -2.18, 't_netto': -2.7, 'nyero%': 47, 'netto_1fele': -1.96, 'netto_2fele': -2.4}
+  EURUSD    {'kotes': 2490, 'brutto_bp': -0.25, 'netto_bp': -1.86, 't_netto': -2.3, 'nyero%': 45, 'netto_1fele': -1.77, 'netto_2fele': -1.95}
+  EUSTX50   {'kotes': 2468, 'brutto_bp': -1.29, 'netto_bp': -5.35, 't_netto': -3.3, 'nyero%': 43, 'netto_1fele': -7.39, 'netto_2fele': -3.25}
+  GBPUSD    {'kotes': 2476, 'brutto_bp': -0.0, 'netto_bp': -1.68, 't_netto': -2.6, 'nyero%': 46, 'netto_1fele': -1.92, 'netto_2fele': -1.46}
+  JPN225    {'kotes': 2535, 'brutto_bp': 2.92, 'netto_bp': 0.45, 't_netto': 0.5, 'nyero%': 49, 'netto_1fele': -1.86, 'netto_2fele': 2.83}
+  UK100     {'kotes': 656, 'brutto_bp': -0.26, 'netto_bp': -3.14, 't_netto': -1.5, 'nyero%': 47, 'netto_1fele': -4.03, 'netto_2fele': -2.23}
+  US500     {'kotes': 2403, 'brutto_bp': -2.52, 'netto_bp': -4.97, 't_netto': -1.8, 'nyero%': 45, 'netto_1fele': -5.66, 'netto_2fele': -4.29}
+  USDCHF    {'kotes': 2440, 'brutto_bp': -0.07, 'netto_bp': -1.89, 't_netto': -2.9, 'nyero%': 45, 'netto_1fele': -2.05, 'netto_2fele': -1.72}
+  XAUUSD    {'kotes': 2537, 'brutto_bp': 3.18, 'netto_bp': 0.41, 't_netto': 0.6, 'nyero%': 47, 'netto_1fele': -1.17, 'netto_2fele': 1.98}
+  USDJPY    {'kotes': 2607, 'brutto_bp': -0.44, 'netto_bp': -1.92, 't_netto': -2.6, 'nyero%': 48, 'netto_1fele': -0.67, 'netto_2fele': -3.16}
+  [deviza-fo] {'kotes': 12724, 'brutto_bp': -0.18, 'netto_bp': -1.91, 't_netto': -4.7, 'nyero%': 46, 'netto_1fele': -1.62, 'netto_2fele': -2.2}
+  [mind] {'kotes': 23323, 'brutto_bp': 0.16, 'netto_bp': -2.11, 't_netto': -4.6, 'nyero%': 46, 'netto_1fele': -2.42, 'netto_2fele': -1.82}
+  [index] {'kotes': 8062, 'brutto_bp': -0.25, 'netto_bp': -3.23, 't_netto': -2.2, 'nyero%': 46, 'netto_1fele': -4.32, 'netto_2fele': -1.99}
+  [nemesfem] {'kotes': 2537, 'brutto_bp': 3.18, 'netto_bp': 0.41, 't_netto': 0.6, 'nyero%': 47, 'netto_1fele': -1.17, 'netto_2fele': 1.98}
 
 === ÓRÁS, ázsiai sáv kitörése | bp kötésenként ===
-  AUDUSD    {'kotes': 1130, 'brutto_bp': np.float64(1.37), 'netto_bp': np.float64(0.17), 't_netto': 0.1, 'nyero%': 50, 'netto_1fele': np.float64(0.86), 'netto_2fele': np.float64(-0.52)}
-  EURUSD    {'kotes': 1480, 'brutto_bp': np.float64(1.04), 'netto_bp': np.float64(0.04), 't_netto': 0.0, 'nyero%': 51, 'netto_1fele': np.float64(0.54), 'netto_2fele': np.float64(-0.47)}
-  EUSTX50   {'kotes': 1478, 'brutto_bp': np.float64(1.2), 'netto_bp': np.float64(-1.18), 't_netto': -0.5, 'nyero%': 48, 'netto_1fele': np.float64(-1.69), 'netto_2fele': np.float64(-0.67)}
-  GBPUSD    {'kotes': 1545, 'brutto_bp': np.float64(-0.21), 'netto_bp': np.float64(-1.23), 't_netto': -1.1, 'nyero%': 49, 'netto_1fele': np.float64(-1.95), 'netto_2fele': np.float64(-0.5)}
-  JPN225    {'kotes': 745, 'brutto_bp': np.float64(6.08), 'netto_bp': np.float64(3.88), 't_netto': 1.2, 'nyero%': 51, 'netto_1fele': np.float64(2.53), 'netto_2fele': np.float64(5.22)}
-  USDCHF    {'kotes': 1398, 'brutto_bp': np.float64(-0.72), 'netto_bp': np.float64(-1.82), 't_netto': -1.7, 'nyero%': 49, 'netto_1fele': np.float64(-1.44), 'netto_2fele': np.float64(-2.2)}
-  XAUUSD    {'kotes': 1290, 'brutto_bp': np.float64(3.41), 'netto_bp': np.float64(1.41), 't_netto': 0.7, 'nyero%': 50, 'netto_1fele': np.float64(0.14), 'netto_2fele': np.float64(2.68)}
-  USDJPY    {'kotes': 1105, 'brutto_bp': np.float64(3.04), 'netto_bp': np.float64(2.04), 't_netto': 1.7, 'nyero%': 52, 'netto_1fele': np.float64(1.07), 'netto_2fele': np.float64(3.02)}
-  [deviza-fo] {'kotes': 6658, 'brutto_bp': np.float64(0.77), 'netto_bp': np.float64(-0.29), 't_netto': -1.5, 'nyero%': 50, 'netto_1fele': np.float64(-0.43), 'netto_2fele': np.float64(-0.15)}
-  [mind] {'kotes': 10171, 'brutto_bp': np.float64(1.55), 'netto_bp': np.float64(0.1), 't_netto': -0.9, 'nyero%': 50, 'netto_1fele': np.float64(-0.24), 'netto_2fele': np.float64(0.42)}
-  [index] {'kotes': 2223, 'brutto_bp': np.float64(2.83), 'netto_bp': np.float64(0.51), 't_netto': -0.3, 'nyero%': 49, 'netto_1fele': np.float64(-0.36), 'netto_2fele': np.float64(1.39)}
-  [nemesfem] {'kotes': 1290, 'brutto_bp': np.float64(3.41), 'netto_bp': np.float64(1.41), 't_netto': 0.7, 'nyero%': 50, 'netto_1fele': np.float64(0.14), 'netto_2fele': np.float64(2.68)}
+  AUDUSD    {'kotes': 1130, 'brutto_bp': 1.37, 'netto_bp': 0.17, 't_netto': 0.1, 'nyero%': 50, 'netto_1fele': 0.86, 'netto_2fele': -0.52}
+  EURUSD    {'kotes': 1480, 'brutto_bp': 1.04, 'netto_bp': 0.04, 't_netto': 0.0, 'nyero%': 51, 'netto_1fele': 0.54, 'netto_2fele': -0.47}
+  EUSTX50   {'kotes': 1478, 'brutto_bp': 1.2, 'netto_bp': -1.18, 't_netto': -0.5, 'nyero%': 48, 'netto_1fele': -1.69, 'netto_2fele': -0.67}
+  GBPUSD    {'kotes': 1545, 'brutto_bp': -0.21, 'netto_bp': -1.23, 't_netto': -1.1, 'nyero%': 49, 'netto_1fele': -1.95, 'netto_2fele': -0.5}
+  JPN225    {'kotes': 745, 'brutto_bp': 6.08, 'netto_bp': 3.88, 't_netto': 1.2, 'nyero%': 51, 'netto_1fele': 2.53, 'netto_2fele': 5.22}
+  UK100     {'kotes': 417, 'brutto_bp': -5.66, 'netto_bp': -7.16, 't_netto': -2.0, 'nyero%': 45, 'netto_1fele': -4.69, 'netto_2fele': -9.64}
+  US500     {'kotes': 1105, 'brutto_bp': 1.17, 'netto_bp': -0.44, 't_netto': -0.2, 'nyero%': 49, 'netto_1fele': 0.73, 'netto_2fele': -1.62}
+  USDCHF    {'kotes': 1398, 'brutto_bp': -0.72, 'netto_bp': -1.82, 't_netto': -1.7, 'nyero%': 49, 'netto_1fele': -1.44, 'netto_2fele': -2.2}
+  XAUUSD    {'kotes': 1290, 'brutto_bp': 3.41, 'netto_bp': 1.41, 't_netto': 0.7, 'nyero%': 50, 'netto_1fele': 0.14, 'netto_2fele': 2.68}
+  USDJPY    {'kotes': 1105, 'brutto_bp': 3.04, 'netto_bp': 2.04, 't_netto': 1.7, 'nyero%': 52, 'netto_1fele': 1.07, 'netto_2fele': 3.02}
+  [deviza-fo] {'kotes': 6658, 'brutto_bp': 0.77, 'netto_bp': -0.29, 't_netto': -1.5, 'nyero%': 50, 'netto_1fele': -0.43, 'netto_2fele': -0.15}
+  [mind] {'kotes': 11693, 'brutto_bp': 1.26, 'netto_bp': -0.21, 't_netto': -1.0, 'nyero%': 50, 'netto_1fele': -0.5, 'netto_2fele': 0.08}
+  [index] {'kotes': 3745, 'brutto_bp': 1.4, 'netto_bp': -0.62, 't_netto': -0.6, 'nyero%': 49, 'netto_1fele': -1.59, 'netto_2fele': 0.51}
+  [nemesfem] {'kotes': 1290, 'brutto_bp': 3.41, 'netto_bp': 1.41, 't_netto': 0.7, 'nyero%': 50, 'netto_1fele': 0.14, 'netto_2fele': 2.68}
 
 === ÓRÁS, csak éjszaka long (23->09) | bp kötésenként ===
-  AUDUSD    {'kotes': 2049, 'brutto_bp': np.float64(1.08), 'netto_bp': np.float64(1.2), 't_netto': 1.6, 'nyero%': 53, 'netto_1fele': np.float64(0.63), 'netto_2fele': np.float64(1.78)}
-  EURUSD    {'kotes': 2051, 'brutto_bp': np.float64(0.96), 'netto_bp': np.float64(-0.13), 't_netto': -0.3, 'nyero%': 49, 'netto_1fele': np.float64(-0.54), 'netto_2fele': np.float64(0.28)}
-  EUSTX50   {'kotes': 1615, 'brutto_bp': np.float64(3.09), 'netto_bp': np.float64(-2.59), 't_netto': -1.9, 'nyero%': 49, 'netto_1fele': np.float64(-1.75), 'netto_2fele': np.float64(-3.43)}
-  GBPUSD    {'kotes': 2051, 'brutto_bp': np.float64(0.32), 'netto_bp': np.float64(-0.74), 't_netto': -1.6, 'nyero%': 47, 'netto_1fele': np.float64(-0.67), 'netto_2fele': np.float64(-0.82)}
-  JPN225    {'kotes': 1601, 'brutto_bp': np.float64(-0.61), 'netto_bp': np.float64(-2.77), 't_netto': -1.1, 'nyero%': 49, 'netto_1fele': np.float64(-3.76), 'netto_2fele': np.float64(-1.77)}
-  USDCHF    {'kotes': 2050, 'brutto_bp': np.float64(-0.2), 'netto_bp': np.float64(-1.32), 't_netto': -3.3, 'nyero%': 47, 'netto_1fele': np.float64(-0.54), 'netto_2fele': np.float64(-2.1)}
-  XAUUSD    {'kotes': 1809, 'brutto_bp': np.float64(5.29), 'netto_bp': np.float64(2.8), 't_netto': 2.4, 'nyero%': 51, 'netto_1fele': np.float64(0.43), 'netto_2fele': np.float64(5.17)}
-  USDJPY    {'kotes': 2050, 'brutto_bp': np.float64(-0.43), 'netto_bp': np.float64(-1.44), 't_netto': -2.1, 'nyero%': 49, 'netto_1fele': np.float64(-0.37), 'netto_2fele': np.float64(-2.51)}
-  [deviza-fo] {'kotes': 10251, 'brutto_bp': np.float64(0.34), 'netto_bp': np.float64(-0.49), 't_netto': -1.9, 'nyero%': 49, 'netto_1fele': np.float64(-0.3), 'netto_2fele': np.float64(-0.67)}
-  [mind] {'kotes': 15276, 'brutto_bp': np.float64(1.12), 'netto_bp': np.float64(-0.56), 't_netto': -1.5, 'nyero%': 49, 'netto_1fele': np.float64(-0.72), 'netto_2fele': np.float64(-0.42)}
-  [index] {'kotes': 3216, 'brutto_bp': np.float64(1.25), 'netto_bp': np.float64(-2.68), 't_netto': -1.5, 'nyero%': 49, 'netto_1fele': np.float64(-2.85), 'netto_2fele': np.float64(-2.5)}
-  [nemesfem] {'kotes': 1809, 'brutto_bp': np.float64(5.29), 'netto_bp': np.float64(2.8), 't_netto': 2.4, 'nyero%': 51, 'netto_1fele': np.float64(0.43), 'netto_2fele': np.float64(5.17)}
+  AUDUSD    {'kotes': 2049, 'brutto_bp': 1.08, 'netto_bp': -0.72, 't_netto': -0.9, 'nyero%': 50, 'netto_1fele': -1.34, 'netto_2fele': -0.09}
+  EURUSD    {'kotes': 2051, 'brutto_bp': 0.96, 'netto_bp': -2.13, 't_netto': -5.4, 'nyero%': 43, 'netto_1fele': -2.54, 'netto_2fele': -1.71}
+  EUSTX50   {'kotes': 1615, 'brutto_bp': 3.09, 'netto_bp': -3.55, 't_netto': -2.7, 'nyero%': 48, 'netto_1fele': -2.85, 'netto_2fele': -4.25}
+  GBPUSD    {'kotes': 2051, 'brutto_bp': 0.32, 'netto_bp': -2.72, 't_netto': -5.8, 'nyero%': 41, 'netto_1fele': -2.65, 'netto_2fele': -2.78}
+  JPN225    {'kotes': 1601, 'brutto_bp': -0.61, 'netto_bp': -5.43, 't_netto': -2.2, 'nyero%': 47, 'netto_1fele': -6.19, 'netto_2fele': -4.68}
+  US500     {'kotes': 1620, 'brutto_bp': 1.36, 'netto_bp': -3.9, 't_netto': -2.8, 'nyero%': 47, 'netto_1fele': -3.62, 'netto_2fele': -4.19}
+  USDCHF    {'kotes': 2050, 'brutto_bp': -0.2, 'netto_bp': -3.25, 't_netto': -8.2, 'nyero%': 41, 'netto_1fele': -2.51, 'netto_2fele': -3.99}
+  XAUUSD    {'kotes': 1809, 'brutto_bp': 5.29, 'netto_bp': -1.2, 't_netto': -1.0, 'nyero%': 46, 'netto_1fele': -3.57, 'netto_2fele': 1.17}
+  USDJPY    {'kotes': 2050, 'brutto_bp': -0.43, 'netto_bp': -3.44, 't_netto': -4.9, 'nyero%': 44, 'netto_1fele': -2.37, 'netto_2fele': -4.51}
+  [deviza-fo] {'kotes': 10251, 'brutto_bp': 0.34, 'netto_bp': -2.45, 't_netto': -9.4, 'nyero%': 44, 'netto_1fele': -2.28, 'netto_2fele': -2.62}
+  [mind] {'kotes': 16896, 'brutto_bp': 1.14, 'netto_bp': -2.84, 't_netto': -5.3, 'nyero%': 45, 'netto_1fele': -3.03, 'netto_2fele': -2.67}
+  [index] {'kotes': 4836, 'brutto_bp': 1.29, 'netto_bp': -4.29, 't_netto': -3.3, 'nyero%': 47, 'netto_1fele': -3.85, 'netto_2fele': -4.7}
+  [nemesfem] {'kotes': 1809, 'brutto_bp': 5.29, 'netto_bp': -1.2, 't_netto': -1.0, 'nyero%': 46, 'netto_1fele': -3.57, 'netto_2fele': 1.17}
 
 === ÓRÁS, csak Ázsia long, swap nélkül (01->09) | bp kötésenként ===
-  AUDUSD    {'kotes': 2081, 'brutto_bp': np.float64(3.72), 'netto_bp': np.float64(2.5), 't_netto': 3.4, 'nyero%': 55, 'netto_1fele': np.float64(2.41), 'netto_2fele': np.float64(2.59)}
-  EURUSD    {'kotes': 2081, 'brutto_bp': np.float64(1.4), 'netto_bp': np.float64(0.4), 't_netto': 1.1, 'nyero%': 50, 'netto_1fele': np.float64(0.17), 'netto_2fele': np.float64(0.64)}
-  EUSTX50   {'kotes': 1678, 'brutto_bp': np.float64(6.87), 'netto_bp': np.float64(-1.11), 't_netto': -0.9, 'nyero%': 48, 'netto_1fele': np.float64(0.94), 'netto_2fele': np.float64(-3.16)}
-  GBPUSD    {'kotes': 2081, 'brutto_bp': np.float64(1.67), 'netto_bp': np.float64(0.64), 't_netto': 1.5, 'nyero%': 51, 'netto_1fele': np.float64(0.84), 'netto_2fele': np.float64(0.44)}
-  JPN225    {'kotes': 1619, 'brutto_bp': np.float64(4.81), 'netto_bp': np.float64(2.38), 't_netto': 1.0, 'nyero%': 50, 'netto_1fele': np.float64(3.18), 'netto_2fele': np.float64(1.59)}
-  USDCHF    {'kotes': 2081, 'brutto_bp': np.float64(2.81), 'netto_bp': np.float64(1.67), 't_netto': 4.6, 'nyero%': 57, 'netto_1fele': np.float64(2.12), 'netto_2fele': np.float64(1.22)}
-  XAUUSD    {'kotes': 2187, 'brutto_bp': np.float64(4.17), 'netto_bp': np.float64(2.16), 't_netto': 1.8, 'nyero%': 50, 'netto_1fele': np.float64(-1.0), 'netto_2fele': np.float64(5.31)}
-  USDJPY    {'kotes': 2081, 'brutto_bp': np.float64(1.16), 'netto_bp': np.float64(0.16), 't_netto': 0.3, 'nyero%': 52, 'netto_1fele': np.float64(0.21), 'netto_2fele': np.float64(0.11)}
-  [deviza-fo] {'kotes': 10405, 'brutto_bp': np.float64(2.15), 'netto_bp': np.float64(1.07), 't_netto': 4.4, 'nyero%': 53, 'netto_1fele': np.float64(1.15), 'netto_2fele': np.float64(1.0)}
-  [mind] {'kotes': 15889, 'brutto_bp': np.float64(3.2), 'netto_bp': np.float64(1.13), 't_netto': 2.3, 'nyero%': 52, 'netto_1fele': np.float64(1.11), 'netto_2fele': np.float64(1.14)}
-  [index] {'kotes': 3297, 'brutto_bp': np.float64(5.86), 'netto_bp': np.float64(0.61), 't_netto': 0.4, 'nyero%': 49, 'netto_1fele': np.float64(1.88), 'netto_2fele': np.float64(-0.61)}
-  [nemesfem] {'kotes': 2187, 'brutto_bp': np.float64(4.17), 'netto_bp': np.float64(2.16), 't_netto': 1.8, 'nyero%': 50, 'netto_1fele': np.float64(-1.0), 'netto_2fele': np.float64(5.31)}
+  AUDUSD    {'kotes': 2081, 'brutto_bp': 3.72, 'netto_bp': 0.61, 't_netto': 0.8, 'nyero%': 53, 'netto_1fele': 0.49, 'netto_2fele': 0.74}
+  EURUSD    {'kotes': 2081, 'brutto_bp': 1.4, 'netto_bp': -1.6, 't_netto': -4.3, 'nyero%': 43, 'netto_1fele': -1.83, 'netto_2fele': -1.36}
+  EUSTX50   {'kotes': 1678, 'brutto_bp': 6.87, 'netto_bp': -1.51, 't_netto': -1.2, 'nyero%': 47, 'netto_1fele': 0.56, 'netto_2fele': -3.58}
+  GBPUSD    {'kotes': 2081, 'brutto_bp': 1.67, 'netto_bp': -1.34, 't_netto': -3.1, 'nyero%': 45, 'netto_1fele': -1.15, 'netto_2fele': -1.54}
+  JPN225    {'kotes': 1619, 'brutto_bp': 4.81, 'netto_bp': 0.0, 't_netto': -0.0, 'nyero%': 49, 'netto_1fele': 1.21, 'netto_2fele': -1.2}
+  UK100     {'kotes': 548, 'brutto_bp': 2.1, 'netto_bp': -3.79, 't_netto': -2.2, 'nyero%': 45, 'netto_1fele': -5.58, 'netto_2fele': -2.0}
+  US500     {'kotes': 1872, 'brutto_bp': 1.48, 'netto_bp': -3.13, 't_netto': -3.1, 'nyero%': 45, 'netto_1fele': -1.98, 'netto_2fele': -4.29}
+  USDCHF    {'kotes': 2081, 'brutto_bp': 2.81, 'netto_bp': -0.26, 't_netto': -0.7, 'nyero%': 50, 'netto_1fele': 0.14, 'netto_2fele': -0.66}
+  XAUUSD    {'kotes': 2187, 'brutto_bp': 4.17, 'netto_bp': -1.83, 't_netto': -1.7, 'nyero%': 46, 'netto_1fele': -4.99, 'netto_2fele': 1.31}
+  USDJPY    {'kotes': 2081, 'brutto_bp': 1.16, 'netto_bp': -1.84, 't_netto': -2.9, 'nyero%': 48, 'netto_1fele': -1.79, 'netto_2fele': -1.89}
+  [deviza-fo] {'kotes': 10405, 'brutto_bp': 2.15, 'netto_bp': -0.88, 't_netto': -3.6, 'nyero%': 48, 'netto_1fele': -0.83, 'netto_2fele': -0.94}
+  [mind] {'kotes': 18309, 'brutto_bp': 2.99, 'netto_bp': -1.29, 't_netto': -3.7, 'nyero%': 47, 'netto_1fele': -1.36, 'netto_2fele': -1.24}
+  [index] {'kotes': 5717, 'brutto_bp': 4.06, 'netto_bp': -1.83, 't_netto': -1.5, 'nyero%': 47, 'netto_1fele': -1.07, 'netto_2fele': -2.55}
+  [nemesfem] {'kotes': 2187, 'brutto_bp': 4.17, 'netto_bp': -1.83, 't_netto': -1.7, 'nyero%': 46, 'netto_1fele': -4.99, 'netto_2fele': 1.31}
 
 === ÓRÁS, csak New York short (15->22) | bp kötésenként ===
-  AUDUSD    {'kotes': 2086, 'brutto_bp': np.float64(-0.28), 'netto_bp': np.float64(-1.49), 't_netto': -1.6, 'nyero%': 48, 'netto_1fele': np.float64(-1.07), 'netto_2fele': np.float64(-1.91)}
-  EURUSD    {'kotes': 2086, 'brutto_bp': np.float64(-0.49), 'netto_bp': np.float64(-1.5), 't_netto': -2.1, 'nyero%': 49, 'netto_1fele': np.float64(-1.45), 'netto_2fele': np.float64(-1.54)}
-  EUSTX50   {'kotes': 1928, 'brutto_bp': np.float64(-1.13), 'netto_bp': np.float64(-3.72), 't_netto': -2.2, 'nyero%': 45, 'netto_1fele': np.float64(-2.69), 'netto_2fele': np.float64(-4.75)}
-  GBPUSD    {'kotes': 2086, 'brutto_bp': np.float64(-0.71), 'netto_bp': np.float64(-1.74), 't_netto': -2.1, 'nyero%': 49, 'netto_1fele': np.float64(-1.33), 'netto_2fele': np.float64(-2.14)}
-  JPN225    {'kotes': 1912, 'brutto_bp': np.float64(-3.87), 'netto_bp': np.float64(-6.05), 't_netto': -3.4, 'nyero%': 44, 'netto_1fele': np.float64(-5.54), 'netto_2fele': np.float64(-6.56)}
-  USDCHF    {'kotes': 2086, 'brutto_bp': np.float64(0.75), 'netto_bp': np.float64(-0.37), 't_netto': -0.5, 'nyero%': 49, 'netto_1fele': np.float64(-0.09), 'netto_2fele': np.float64(-0.65)}
-  XAUUSD    {'kotes': 2183, 'brutto_bp': np.float64(0.98), 'netto_bp': np.float64(-1.03), 't_netto': -0.6, 'nyero%': 48, 'netto_1fele': np.float64(-1.77), 'netto_2fele': np.float64(-0.28)}
-  USDJPY    {'kotes': 2086, 'brutto_bp': np.float64(-1.0), 'netto_bp': np.float64(-2.0), 't_netto': -2.5, 'nyero%': 44, 'netto_1fele': np.float64(-2.01), 'netto_2fele': np.float64(-1.99)}
-  [deviza-fo] {'kotes': 10430, 'brutto_bp': np.float64(-0.35), 'netto_bp': np.float64(-1.42), 't_netto': -4.5, 'nyero%': 48, 'netto_1fele': np.float64(-1.19), 'netto_2fele': np.float64(-1.65)}
-  [mind] {'kotes': 16453, 'brutto_bp': np.float64(-0.67), 'netto_bp': np.float64(-2.17), 't_netto': -3.1, 'nyero%': 47, 'netto_1fele': np.float64(-1.74), 'netto_2fele': np.float64(-2.55)}
-  [index] {'kotes': 3840, 'brutto_bp': np.float64(-2.49), 'netto_bp': np.float64(-4.88), 't_netto': -2.9, 'nyero%': 45, 'netto_1fele': np.float64(-4.2), 'netto_2fele': np.float64(-5.56)}
-  [nemesfem] {'kotes': 2183, 'brutto_bp': np.float64(0.98), 'netto_bp': np.float64(-1.03), 't_netto': -0.6, 'nyero%': 48, 'netto_1fele': np.float64(-1.77), 'netto_2fele': np.float64(-0.28)}
+  AUDUSD    {'kotes': 2086, 'brutto_bp': -0.28, 'netto_bp': -1.49, 't_netto': -1.6, 'nyero%': 48, 'netto_1fele': -1.07, 'netto_2fele': -1.91}
+  EURUSD    {'kotes': 2086, 'brutto_bp': -0.49, 'netto_bp': -1.5, 't_netto': -2.1, 'nyero%': 49, 'netto_1fele': -1.45, 'netto_2fele': -1.54}
+  EUSTX50   {'kotes': 1928, 'brutto_bp': -1.13, 'netto_bp': -3.72, 't_netto': -2.2, 'nyero%': 45, 'netto_1fele': -2.69, 'netto_2fele': -4.75}
+  GBPUSD    {'kotes': 2086, 'brutto_bp': -0.71, 'netto_bp': -1.74, 't_netto': -2.1, 'nyero%': 49, 'netto_1fele': -1.33, 'netto_2fele': -2.14}
+  JPN225    {'kotes': 1912, 'brutto_bp': -3.87, 'netto_bp': -6.05, 't_netto': -3.4, 'nyero%': 44, 'netto_1fele': -5.54, 'netto_2fele': -6.56}
+  UK100     {'kotes': 556, 'brutto_bp': -2.3, 'netto_bp': -3.81, 't_netto': -1.6, 'nyero%': 44, 'netto_1fele': -7.99, 'netto_2fele': 0.38}
+  US500     {'kotes': 1866, 'brutto_bp': -3.42, 'netto_bp': -5.06, 't_netto': -2.5, 'nyero%': 44, 'netto_1fele': -6.8, 'netto_2fele': -3.31}
+  USDCHF    {'kotes': 2086, 'brutto_bp': 0.75, 'netto_bp': -0.37, 't_netto': -0.5, 'nyero%': 49, 'netto_1fele': -0.09, 'netto_2fele': -0.65}
+  XAUUSD    {'kotes': 2183, 'brutto_bp': 0.98, 'netto_bp': -1.03, 't_netto': -0.6, 'nyero%': 48, 'netto_1fele': -1.77, 'netto_2fele': -0.28}
+  USDJPY    {'kotes': 2086, 'brutto_bp': -1.0, 'netto_bp': -2.0, 't_netto': -2.5, 'nyero%': 44, 'netto_1fele': -2.01, 'netto_2fele': -1.99}
+  [deviza-fo] {'kotes': 10430, 'brutto_bp': -0.35, 'netto_bp': -1.42, 't_netto': -4.5, 'nyero%': 48, 'netto_1fele': -1.19, 'netto_2fele': -1.65}
+  [mind] {'kotes': 18875, 'brutto_bp': -0.99, 'netto_bp': -2.51, 't_netto': -3.3, 'nyero%': 47, 'netto_1fele': -2.38, 'netto_2fele': -2.63}
+  [index] {'kotes': 6262, 'brutto_bp': -2.75, 'netto_bp': -4.84, 't_netto': -3.0, 'nyero%': 45, 'netto_1fele': -4.51, 'netto_2fele': -5.19}
+  [nemesfem] {'kotes': 2183, 'brutto_bp': 0.98, 'netto_bp': -1.03, 't_netto': -0.6, 'nyero%': 48, 'netto_1fele': -1.77, 'netto_2fele': -0.28}
 
 === NFP (hónap első péntekje): a hír órájának mozgása és folytatódása 4 óráig ===
-  AUDUSD    {'hir_oraja': 15, 'hanyszoros_mozgas': 1.9, 'atlag_mozgas_bp': 23.5, 'kotes': 95, 'brutto_bp': np.float64(-7.36), 'netto_bp': np.float64(-8.57), 't_netto': -1.9, 'nyero%': 47, 'netto_1fele': np.float64(-6.99), 'netto_2fele': np.float64(-10.18)}
-  EURUSD    {'hir_oraja': 15, 'hanyszoros_mozgas': 2.3, 'atlag_mozgas_bp': 22.1, 'kotes': 95, 'brutto_bp': np.float64(0.98), 'netto_bp': np.float64(-0.02), 't_netto': -0.0, 'nyero%': 49, 'netto_1fele': np.float64(-2.83), 'netto_2fele': np.float64(2.85)}
-  EUSTX50   {'hir_oraja': 15, 'hanyszoros_mozgas': 1.3, 'atlag_mozgas_bp': 24.7, 'kotes': 83, 'brutto_bp': np.float64(-8.53), 'netto_bp': np.float64(-11.17), 't_netto': -1.7, 'nyero%': 48, 'netto_1fele': np.float64(-9.68), 'netto_2fele': np.float64(-12.69)}
-  GBPUSD    {'hir_oraja': 15, 'hanyszoros_mozgas': 2.1, 'atlag_mozgas_bp': 21.7, 'kotes': 95, 'brutto_bp': np.float64(-0.64), 'netto_bp': np.float64(-1.66), 't_netto': -0.5, 'nyero%': 51, 'netto_1fele': np.float64(-1.16), 'netto_2fele': np.float64(-2.17)}
-  JPN225    {'hir_oraja': 15, 'hanyszoros_mozgas': 1.9, 'atlag_mozgas_bp': 29.2, 'kotes': 87, 'brutto_bp': np.float64(-11.46), 'netto_bp': np.float64(-13.6), 't_netto': -1.9, 'nyero%': 40, 'netto_1fele': np.float64(-7.46), 'netto_2fele': np.float64(-19.88)}
-  USDCHF    {'hir_oraja': 15, 'hanyszoros_mozgas': 2.3, 'atlag_mozgas_bp': 25.1, 'kotes': 95, 'brutto_bp': np.float64(0.93), 'netto_bp': np.float64(-0.19), 't_netto': -0.1, 'nyero%': 48, 'netto_1fele': np.float64(-1.13), 'netto_2fele': np.float64(0.77)}
-  XAUUSD    {'hir_oraja': 15, 'hanyszoros_mozgas': 1.8, 'atlag_mozgas_bp': 42.9, 'kotes': 98, 'brutto_bp': np.float64(-2.45), 'netto_bp': np.float64(-4.46), 't_netto': -0.7, 'nyero%': 53, 'netto_1fele': np.float64(-10.65), 'netto_2fele': np.float64(1.73)}
-  USDJPY    {'hir_oraja': 15, 'hanyszoros_mozgas': 2.6, 'atlag_mozgas_bp': 25.9, 'kotes': 94, 'brutto_bp': np.float64(2.65), 'netto_bp': np.float64(1.65), 't_netto': 0.5, 'nyero%': 50, 'netto_1fele': np.float64(-0.93), 'netto_2fele': np.float64(4.24)}
+  AUDUSD    {'hir_oraja': 15, 'hanyszoros_mozgas': 1.9, 'atlag_mozgas_bp': 23.5, 'kotes': 95, 'brutto_bp': -7.36, 'netto_bp': -8.57, 't_netto': -1.9, 'nyero%': 47, 'netto_1fele': -6.99, 'netto_2fele': -10.18}
+  EURUSD    {'hir_oraja': 15, 'hanyszoros_mozgas': 2.3, 'atlag_mozgas_bp': 22.1, 'kotes': 95, 'brutto_bp': 0.98, 'netto_bp': -0.02, 't_netto': -0.0, 'nyero%': 49, 'netto_1fele': -2.83, 'netto_2fele': 2.85}
+  EUSTX50   {'hir_oraja': 15, 'hanyszoros_mozgas': 1.3, 'atlag_mozgas_bp': 24.7, 'kotes': 83, 'brutto_bp': -8.53, 'netto_bp': -11.17, 't_netto': -1.7, 'nyero%': 48, 'netto_1fele': -9.68, 'netto_2fele': -12.69}
+  GBPUSD    {'hir_oraja': 15, 'hanyszoros_mozgas': 2.1, 'atlag_mozgas_bp': 21.7, 'kotes': 95, 'brutto_bp': -0.64, 'netto_bp': -1.66, 't_netto': -0.5, 'nyero%': 51, 'netto_1fele': -1.16, 'netto_2fele': -2.17}
+  JPN225    {'hir_oraja': 15, 'hanyszoros_mozgas': 1.9, 'atlag_mozgas_bp': 29.2, 'kotes': 87, 'brutto_bp': -11.46, 'netto_bp': -13.63, 't_netto': -1.9, 'nyero%': 40, 'netto_1fele': -7.46, 'netto_2fele': -19.95}
+  UK100     {'hir_oraja': 11, 'hanyszoros_mozgas': 1.5, 'atlag_mozgas_bp': 22.6}
+  US500     {'hir_oraja': 15, 'hanyszoros_mozgas': 1.7, 'atlag_mozgas_bp': 29.1, 'kotes': 83, 'brutto_bp': -1.64, 'netto_bp': -3.32, 't_netto': -0.4, 'nyero%': 51, 'netto_1fele': 16.89, 'netto_2fele': -24.03}
+  USDCHF    {'hir_oraja': 15, 'hanyszoros_mozgas': 2.3, 'atlag_mozgas_bp': 25.1, 'kotes': 95, 'brutto_bp': 0.93, 'netto_bp': -0.19, 't_netto': -0.1, 'nyero%': 48, 'netto_1fele': -1.13, 'netto_2fele': 0.77}
+  XAUUSD    {'hir_oraja': 15, 'hanyszoros_mozgas': 1.8, 'atlag_mozgas_bp': 42.9, 'kotes': 98, 'brutto_bp': -2.45, 'netto_bp': -4.54, 't_netto': -0.7, 'nyero%': 53, 'netto_1fele': -10.74, 'netto_2fele': 1.65}
+  USDJPY    {'hir_oraja': 15, 'hanyszoros_mozgas': 2.6, 'atlag_mozgas_bp': 25.9, 'kotes': 94, 'brutto_bp': 2.65, 'netto_bp': 1.65, 't_netto': 0.5, 'nyero%': 50, 'netto_1fele': -0.93, 'netto_2fele': 4.24}
 
 === MELYIK NAPSZAKBAN KELETKEZIK A HOZAM (költség nélkül) ===
   AUDUSD    {'Ázsia 01-09': {'evi%': 9.8, 't': 4.9}, 'London 09-15': {'evi%': -2.9, 't': -1.6}, 'New York 15-23': {'evi%': -0.4, 't': -0.1}}
@@ -215,9 +236,11 @@ nyugodt sáv után kitörés le -> short                               95 eset |
   EUSTX50   {'Ázsia 01-09': {'evi%': 15.6, 't': 4.7}, 'London 09-15': {'evi%': 7.6, 't': 1.8}, 'New York 15-23': {'evi%': -5.4, 't': -1.1}}
   GBPUSD    {'Ázsia 01-09': {'evi%': 4.4, 't': 3.7}, 'London 09-15': {'evi%': -2.2, 't': -1.2}, 'New York 15-23': {'evi%': 1.7, 't': 0.8}}
   JPN225    {'Ázsia 01-09': {'evi%': 7.2, 't': 1.3}, 'London 09-15': {'evi%': 4.8, 't': 1.3}, 'New York 15-23': {'evi%': 9.9, 't': 2.1}}
+  UK100     {'Ázsia 01-09': {'evi%': 5.4, 't': 1.2}, 'London 09-15': {'evi%': 8.2, 't': 1.2}, 'New York 15-23': {'evi%': -2.1, 't': -0.3}}
+  US500     {'Ázsia 01-09': {'evi%': 3.7, 't': 1.4}, 'London 09-15': {'evi%': 2.6, 't': 0.9}, 'New York 15-23': {'evi%': 8.8, 't': 1.5}}
   USDCHF    {'Ázsia 01-09': {'evi%': 7.2, 't': 7.3}, 'London 09-15': {'evi%': 1.3, 't': 0.9}, 'New York 15-23': {'evi%': -3.3, 't': -1.7}}
   XAUUSD    {'Ázsia 01-09': {'evi%': 10.9, 't': 3.6}, 'London 09-15': {'evi%': 3.9, 't': 1.5}, 'New York 15-23': {'evi%': -4.2, 't': -1.0}}
   USDJPY    {'Ázsia 01-09': {'evi%': 3.0, 't': 1.8}, 'London 09-15': {'evi%': 2.5, 't': 1.7}, 'New York 15-23': {'evi%': 3.1, 't': 1.5}}
 
 === MAI SWAP, ÉVES % (long / short) – ennyit fizetsz (-) vagy kapsz (+) a tartásért ===
-  AUDUSD 3.5/-8.1; EURUSD -0.2/-0.3; EUSTX50 0.0/0.0; GBPUSD -0.1/-0.6; JPN225 0.0/0.0; USDCHF 0.0/-0.4; XAUUSD -1.3/-0.5
+  AUDUSD 3.5/-8.1; EURUSD -0.2/-0.3; EUSTX50 0.0/0.0; GBPUSD -0.1/-0.6; JPN225 0.0/0.0; US500 -1.8/-1.5; USDCHF 0.0/-0.4; XAUUSD -1.3/-0.5
