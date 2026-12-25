@@ -31,6 +31,7 @@ H1_CORE = ("XAUUSD XAGUSD EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF EURJPY GBPJP
 # legkisebb elfogadott teljes spread, bázispontban (0,01%)
 FLOOR_BP = {"deviza-fo": 1.0, "deviza-egzotikus": 5.0, "index": 1.5, "nemesfem": 2.0, "nyersanyag": 5.0, "reszveny": 3.0}
 
+INDUSTRIAL = ("XALUSD", "XCUUSD", "XPBUSD", "XNIUSD")      # ipari fémek
 ROLLOVER_X = 5      # napváltás körüli spread a szokásos minimum hányszorosa
 
 
@@ -76,11 +77,15 @@ def download(out: Path, h1_bars: int = 50_000) -> None:
         raise SystemExit(f"MT5 inicializálás sikertelen: {mt5.last_error()}")
     try:
         out.mkdir(parents=True, exist_ok=True)
-        specs: dict[str, dict] = {}
+        spec_file = out / "specs.json"
+        specs: dict[str, dict] = json.loads(spec_file.read_text()) if spec_file.exists() else {}
         for s in mt5.symbols_get():
-            cls = classify(s.name, s.path, s.trade_calc_mode)
-            if cls is None or s.trade_mode == 0:
+            cls = "nyersanyag" if s.name.upper()[:6] in INDUSTRIAL else classify(s.name, s.path, s.trade_calc_mode)
+            # a letiltott indexek előzménye kutatáshoz jó; az eredmény külön jelzi, hogy most nem kereskedhetők
+            if cls is None or (s.trade_mode == 0 and cls != "index"):
                 continue
+            if s.name in specs and (out / f"{s.name}.D1.npz").exists():
+                continue                      # újrafuttatáskor csak a hiányzókat tölti le
             was_visible = s.visible
             if not was_visible and not mt5.symbol_select(s.name, True):
                 continue
@@ -96,11 +101,12 @@ def download(out: Path, h1_bars: int = 50_000) -> None:
             i = mt5.symbol_info(s.name)
             specs[s.name] = {"cls": cls, "path": s.path, "point": i.point, "contract": i.trade_contract_size,
                              "swap_mode": i.swap_mode, "swap_long": i.swap_long, "swap_short": i.swap_short,
-                             "profit_ccy": i.currency_profit, "base_ccy": i.currency_base, "vol_min": i.volume_min}
+                             "profit_ccy": i.currency_profit, "base_ccy": i.currency_base, "vol_min": i.volume_min,
+                             "trade_mode": i.trade_mode}
             if not was_visible:
                 mt5.symbol_select(s.name, False)
             print(f"{s.name:12s} {cls}", flush=True)
-        (out / "specs.json").write_text(json.dumps(specs, indent=1))
+            spec_file.write_text(json.dumps(specs, indent=1))   # szimbólumonként ment, hogy félbeszakítható legyen
     finally:
         mt5.shutdown()
 
@@ -562,6 +568,10 @@ def run(folder: Path) -> dict:
         say(f"{k}: {len(g)} piac, {min(b.t[0] for b in g).astype('datetime64[s]').astype('datetime64[D]')}-tól: "
             + " ".join(b.sym for b in g))
     say(f"Kihagyva (hibás/kevés adat): {', '.join(bad + bad1) or 'nincs'}")
+
+    specs = json.loads((folder / "specs.json").read_text())
+    closed = [b.sym for b in d1 if specs[b.sym].get("trade_mode", 4) != 4]
+    say(f"Most nem (vagy csak korlátozottan) kereskedhető ezen a számlán: {', '.join(closed) or 'nincs'}")
 
     groups = {k: [b for b in d1 if b.cls == k] for k in classes}
     groups["MIND, egzotikus deviza és részvény nélkül"] = [b for b in d1 if b.cls not in ("deviza-egzotikus", "reszveny")]
