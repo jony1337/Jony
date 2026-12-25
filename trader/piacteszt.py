@@ -114,7 +114,7 @@ def import_csv(src: Path, out: Path) -> None:
             bars = load_csv(f)
             sym = f.stem.upper()
             path = "Indexes" if sym in H1_CORE and not (len(sym) == 6 and sym[3:] in G10) else ""
-            cls = classify(sym, path, 0)
+            cls = classify(sym, path, -1 if path else 0)  # a JPN225 is hatbetűs, de nem deviza
             if cls is None or len(bars) < 500:
                 continue
             np.savez_compressed(out / f"{sym}.{tf}.npz", t=np.array([int(b.time.timestamp()) for b in bars]),
