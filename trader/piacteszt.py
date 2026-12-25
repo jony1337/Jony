@@ -37,6 +37,8 @@ ROLLOVER_X = 5      # napváltás körüli spread a szokásos minimum hányszoro
 # ------------------------------------------------------------------ letöltés
 def classify(name: str, path: str, calc_mode: int) -> str | None:
     p, n = path.lower(), name.upper()
+    if p.startswith("nasdaq"):          # a WTI, XAUG stb. itt részvény vagy ETF, nem olaj és nem arany
+        return "reszveny" if n in STOCKS else None
     if n[:3] in ("XAU", "XAG", "XPT", "XPD"):
         return "nemesfem"
     if n.startswith(("XTI", "XBR", "XNG", "WTI", "BRENT", "NGAS")) or "energ" in p or "commod" in p:
