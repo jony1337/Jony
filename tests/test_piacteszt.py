@@ -3,7 +3,7 @@ import json
 import numpy as np
 import pytest
 
-from trader.piacteszt import (DAILY, HOURLY, Bars, classify, e_window, import_csv, load, pnl, run, shapes, stats, swap_fraction,
+from trader.piacteszt import (DAILY, HOURLY, Bars, bad_bars, classify, e_window, import_csv, load, pnl, run, shapes, stats, swap_fraction,
                               trades)
 
 
@@ -175,3 +175,24 @@ def test_download_adds_closed_indices_and_resumes(tmp_path, monkeypatch):
     asked.clear()
     piacteszt.download(tmp_path)
     assert not asked
+
+
+def test_daily_open_spread_bad_bar_and_swap(tmp_path):
+    b = mk(2500)
+    t = b.t + (np.arange(2500) // 5) * 2 * 86400          # ötnapos hetek
+    o, c = b.o.copy(), b.c.copy()
+    o[1200] *= 9                                          # hibás nyitó
+    c[1800] *= 3                                          # hibás záró
+    np.savez(tmp_path / "GBPZAR.D1.npz", t=t, o=o, h=np.maximum(o, c), l=np.minimum(o, c), c=c, spread=np.zeros(2500))
+    (tmp_path / "specs.json").write_text(json.dumps({"GBPZAR": {
+        "cls": "deviza-egzotikus", "swap_mode": 5, "swap_long": 33, "swap_short": -200}}))
+    x = load(tmp_path, "D1")[0][0]
+    assert len(x.c) == 2498 and np.abs(np.log(x.o[1:] / x.c[:-1])).max() < 0.2
+    gap = np.diff(x.t, prepend=x.t[0]) > 1.5 * 86400
+    assert x.half[gap] * 2e4 == pytest.approx(60) and x.half[~gap] * 2e4 == pytest.approx(25)
+    assert x.swap == (0.0, pytest.approx(-0.2 / 365))
+
+
+def test_real_crash_is_kept():
+    c = np.r_[np.full(50, 1.0), np.full(50, 0.7)]
+    assert not bad_bars(np.r_[1.0, c[:-1]], c, 0.2).any()

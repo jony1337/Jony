@@ -219,12 +219,15 @@ def describe(P: Panel, h, i, j, sign) -> dict:
     c = P.cost[h][s3][:, :, 0 if sign > 0 else 1]
     net = (sign * r - c)[m]
     base = r[np.isfinite(r)]
+    per = [(sign * r - c)[:, j][m[:, j]].mean() for j in range(m.shape[1]) if m[:, j].sum() >= 10]
     return {"minta": P.names[i] if i == j else f"{P.names[i]} ÉS {P.names[j]}", "irany": "fel" if sign > 0 else "le",
             "tav": h, "esetek": int(m.sum()), "t_zaro": round(float(sign * t[0, 0]), 1),
             "t_kesleltetve": round(float(sign * td[0, 0]), 1),
             "talalat%": round(float((sign * r[m] > 0).mean() * 100), 1),
             "alap%": round(float((sign * base > 0).mean() * 100), 1),
-            "brutto_bp": round(float(sign * r[m].mean() * 1e4), 1), "netto_bp": round(float(net.mean() * 1e4), 1)}
+            "brutto_bp": round(float(sign * r[m].mean() * 1e4), 1), "netto_bp": round(float(net.mean() * 1e4), 1),
+            # egyetlen piac ne vihesse el az átlagot: a piacok mekkora részén nyereséges
+            "nyero_piac%": round(float(np.mean(np.array(per) > 0) * 100)) if per else None}
 
 
 def passed(d) -> bool:
@@ -358,7 +361,7 @@ def analyse(P: Panel, label: str, n_null: int, say, rng) -> dict:
         f"záróvizsgán és költség után is nyerő: {len(win)}")
     for d in win[:15]:
         say(f"  {d['minta']} -> {d['irany']} {d['tav']} {u}n belül: {d['talalat%']}% (alap {d['alap%']}%), "
-            f"{d['esetek']} eset, nettó {d['netto_bp']} bp, t {d['t_zaro']}")
+            f"{d['esetek']} eset, nettó {d['netto_bp']} bp, t {d['t_zaro']}, a piacok {d.get('nyero_piac%', '?')}%-án nyerő")
     models = [m for h in hs if (m := ridge_walk(P, h))]
     for m in models:
         say(f"  tanuló algoritmus, {m['tav']} {u}: {m['jelzesek']} jelzés, {m['talalat%']}% találat, "

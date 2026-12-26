@@ -33,6 +33,11 @@ FLOOR_BP = {"deviza-fo": 1.0, "deviza-egzotikus": 5.0, "index": 1.5, "nemesfem":
 
 INDUSTRIAL = ("XALUSD", "XCUUSD", "XPBUSD", "XNIUSD", "ALUMINIUM", "COPPER", "LEAD", "NICKEL")      # ipari fémek
 ROLLOVER_X = 5      # napváltás körüli spread a szokásos minimum hányszorosa
+# A napi gyertya nyitása maga a napváltás, a hétvége utáni nyitásé pedig ennél is tágabb: 14 egzotikus pár perces
+# adatain a hétfői nyitó spread 13-119 bp volt. (napi nyitás, hétvége vagy szünet utáni nyitás) szorzó:
+OPEN_X_FX, OPEN_X = (ROLLOVER_X, 12), (2, 3)
+MAX_CARRY = 0.20    # ennél nagyobb éves swap-jóváírást nem hiszünk el
+BAD_SWAP = 1.00     # ennél nagyobb éves swap-levonás hibás adat
 
 
 # ------------------------------------------------------------------ letöltés
@@ -170,6 +175,23 @@ def swap_fraction(sp: dict, price: float) -> tuple[float, float]:
     return lo * k, sh * k
 
 
+def plausible_swap(sw: tuple[float, float]) -> tuple[float, float]:
+    """Hibás swapadat ne termeljen ál-nyereséget: a hihetetlen jóváírás nulla, a hihetetlen levonás is korlátos."""
+    def fix(x):
+        y = x * 365
+        return 0.0 if y > MAX_CARRY else -MAX_CARRY / 365 if y < -BAD_SWAP else x
+    return fix(sw[0]), fix(sw[1])
+
+
+def bad_bars(o, c, jump: float) -> np.ndarray:
+    """Egyetlen hibás gyertya: a nyitó vagy a záró lehetetlenül messze van a szomszédos záróktól, amelyek
+    viszont egymáshoz közel vannak. A valódi, megmaradó elmozdulás nem ilyen."""
+    lo, lc = np.log(o), np.log(c)
+    prev, nxt = np.r_[lc[0], lc[:-1]], np.r_[lc[1:], lc[-1]]
+    off = lambda x: (np.abs(x - prev) > jump) & (np.abs(x - nxt) > jump)
+    return (off(lo) | off(lc)) & (np.abs(nxt - prev) <= jump)
+
+
 def _adjust_splits(o, h, l, c):
     ratios = [2, 3, 4, 5, 7, 10, 15, 20, 1.5]
     for i in np.flatnonzero(o[1:] / c[:-1] < 0.7) + 1:
@@ -194,6 +216,8 @@ def load(folder: Path, tf: str) -> tuple[list[Bars], list[str]]:
             _adjust_splits(o, h, l, c)
         # nagy lyuk vagy lehetetlen ugrás két oldalát nem kötjük össze: a leghosszabb ép szakasz számít
         jump = {"reszveny": 0.6, "nyersanyag": 0.5, "nemesfem": 0.35}.get(cls, 0.2)
+        ok = ~bad_bars(o, c, jump)
+        t, o, h, l, c, spread = (x[ok] for x in (t, o, h, l, c, spread))
         brk = np.flatnonzero((np.diff(t) > 15 * DAY) | (np.abs(np.diff(np.log(c))) > jump)) + 1
         edges = np.r_[0, brk, len(t)]
         k = int(np.argmax(np.diff(edges)))
@@ -210,8 +234,11 @@ def load(folder: Path, tf: str) -> tuple[list[Bars], list[str]]:
             # napváltás körül (23-02 óra) a valódi spread kitágul, a gyertya viszont bid ár és a legkisebb spreadet
             # tárolja: e nélkül a hajnali long minden devizapárban ál-nyereséget mutat, az ellentétes párokban is
             floor[np.isin(t % DAY // 3600, (23, 0, 1))] *= ROLLOVER_X
+        else:
+            day_x, gap_x = OPEN_X_FX if cls.startswith("deviza") else OPEN_X
+            floor *= np.where(np.diff(t, prepend=t[0]) > 1.5 * DAY, gap_x, day_x)
         half = np.maximum(spread / c, floor) / 2
-        good.append(Bars(sym, cls, t, o, h, l, c, half, swap_fraction(sp, c[-1])))
+        good.append(Bars(sym, cls, t, o, h, l, c, half, plausible_swap(swap_fraction(sp, c[-1]))))
     return good, bad
 
 
@@ -397,13 +424,15 @@ def shape_study(bars, hold: int) -> list[dict]:
         f = np.full(n, np.nan)
         f[:n - hold - 1] = b.o[hold + 1:] / b.o[1:n - hold] - 1
         s = vol(b.c) * np.sqrt(hold)
+        cost = np.full(n, np.nan)
+        cost[:n - hold - 1] = b.half[1:n - hold] + b.half[hold + 1:]      # belépő és kilépő nyitás spreadje
         z = f / s
         z[:252] = np.nan
         ok = np.isfinite(z)
         base = z[ok].mean()
         for name, (cond, d) in shapes(b).items():
             k = cond & ok
-            acc.setdefault(name, []).append((b.t[k] // DAY, d * (z[k] - base), d * f[k] - 2 * b.half[k]))
+            acc.setdefault(name, []).append((b.t[k] // DAY, d * (z[k] - base), d * f[k] - cost[k]))
     out = []
     for name, parts in acc.items():
         day = np.concatenate([p[0] for p in parts])
