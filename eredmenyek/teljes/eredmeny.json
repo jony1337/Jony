@@ -3,181 +3,181 @@
   "deviza-egzotikus": {
    "sima tartás (long)": {
     "evek": 27.7,
-    "sharpe": 0.43,
-    "t": 2.2,
-    "hozam10": 3.9,
-    "dd10": 40.8,
-    "nyers_szoras": 11.4,
-    "sharpe_1fele": -0.28,
-    "sharpe_2fele": 0.72,
-    "sharpe_swap_nelkul": 0.53
+    "sharpe": 0.28,
+    "t": 1.5,
+    "hozam10": 2.3,
+    "dd10": 43.9,
+    "nyers_szoras": 10.6,
+    "sharpe_1fele": -0.36,
+    "sharpe_2fele": 0.56,
+    "sharpe_swap_nelkul": 0.4
    },
    "200 napos szűrő (long)": {
     "evek": 27.7,
-    "sharpe": 0.4,
-    "t": 2.1,
-    "hozam10": 3.6,
-    "dd10": 18.2,
-    "nyers_szoras": 6.7,
-    "sharpe_1fele": 0.29,
-    "sharpe_2fele": 0.47,
-    "sharpe_swap_nelkul": 0.48
+    "sharpe": 0.15,
+    "t": 0.8,
+    "hozam10": 1.0,
+    "dd10": 27.0,
+    "nyers_szoras": 4.7,
+    "sharpe_1fele": 0.25,
+    "sharpe_2fele": 0.04,
+    "sharpe_swap_nelkul": 0.28
    },
    "trendkövetés 1/3/12 hó (long+short)": {
     "evek": 27.6,
-    "sharpe": 0.09,
-    "t": 0.5,
-    "hozam10": 0.4,
-    "dd10": 47.1,
-    "nyers_szoras": 6.5,
-    "sharpe_1fele": 0.53,
-    "sharpe_2fele": -0.18,
-    "sharpe_swap_nelkul": 0.19
+    "sharpe": -0.35,
+    "t": -1.8,
+    "hozam10": -3.9,
+    "dd10": 76.8,
+    "nyers_szoras": 9.7,
+    "sharpe_1fele": 0.47,
+    "sharpe_2fele": -0.64,
+    "sharpe_swap_nelkul": -0.28
    },
    "  ebből csak a long oldal": {
     "evek": 27.6,
-    "sharpe": 0.35,
-    "t": 1.8,
-    "hozam10": 3.1,
-    "dd10": 31.2,
-    "nyers_szoras": 4.0,
-    "sharpe_1fele": 0.11,
-    "sharpe_2fele": 0.59,
-    "sharpe_swap_nelkul": 0.44
+    "sharpe": -0.0,
+    "t": -0.0,
+    "hozam10": -0.5,
+    "dd10": 41.9,
+    "nyers_szoras": 3.4,
+    "sharpe_1fele": 0.04,
+    "sharpe_2fele": -0.06,
+    "sharpe_swap_nelkul": 0.11
    },
    "  ebből csak a short oldal": {
     "evek": 27.4,
-    "sharpe": -0.17,
-    "t": -0.9,
-    "hozam10": -2.2,
-    "dd10": 71.3,
-    "nyers_szoras": 5.0,
-    "sharpe_1fele": 0.66,
-    "sharpe_2fele": -0.65,
-    "sharpe_swap_nelkul": -0.11
+    "sharpe": -0.37,
+    "t": -1.9,
+    "hozam10": -4.2,
+    "dd10": 77.6,
+    "nyers_szoras": 9.1,
+    "sharpe_1fele": 0.49,
+    "sharpe_2fele": -0.64,
+    "sharpe_swap_nelkul": -0.35
    },
    "visszaesés vétele emelkedő trendben": {
     "evek": 27.6,
-    "sharpe": 0.21,
-    "t": 1.1,
-    "hozam10": 1.7,
-    "dd10": 14.0,
-    "nyers_szoras": 4.3,
-    "sharpe_1fele": 0.05,
-    "sharpe_2fele": 0.31,
-    "sharpe_swap_nelkul": 0.23
+    "sharpe": -0.81,
+    "t": -4.2,
+    "hozam10": -8.2,
+    "dd10": 90.7,
+    "nyers_szoras": 1.9,
+    "sharpe_1fele": -0.35,
+    "sharpe_2fele": -2.23,
+    "sharpe_swap_nelkul": -0.75
    },
    "felpattanás shortolása eső trendben": {
     "evek": 27.2,
-    "sharpe": -0.21,
-    "t": -1.1,
-    "hozam10": -2.7,
-    "dd10": 63.9,
-    "nyers_szoras": 3.8,
-    "sharpe_1fele": 0.16,
-    "sharpe_2fele": -0.39,
-    "sharpe_swap_nelkul": -0.19
+    "sharpe": -0.63,
+    "t": -3.3,
+    "hozam10": -6.7,
+    "dd10": 85.5,
+    "nyers_szoras": 4.7,
+    "sharpe_1fele": -0.48,
+    "sharpe_2fele": -0.74,
+    "sharpe_swap_nelkul": -0.61
    },
    "hónapforduló (long)": {
     "evek": 27.7,
-    "sharpe": -0.22,
-    "t": -1.2,
-    "hozam10": -2.7,
-    "dd10": 61.8,
-    "nyers_szoras": 4.4,
-    "sharpe_1fele": -0.6,
-    "sharpe_2fele": -0.03,
-    "sharpe_swap_nelkul": -0.18
+    "sharpe": -0.4,
+    "t": -2.1,
+    "hozam10": -4.3,
+    "dd10": 79.4,
+    "nyers_szoras": 7.4,
+    "sharpe_1fele": -1.28,
+    "sharpe_2fele": -0.13,
+    "sharpe_swap_nelkul": -0.36
    }
   },
   "deviza-fo": {
    "sima tartás (long)": {
     "evek": 29.9,
-    "sharpe": 0.02,
-    "t": 0.1,
-    "hozam10": -0.3,
-    "dd10": 50.6,
-    "nyers_szoras": 3.9,
-    "sharpe_1fele": 0.03,
-    "sharpe_2fele": 0.02,
-    "sharpe_swap_nelkul": 0.06
-   },
-   "200 napos szűrő (long)": {
-    "evek": 29.8,
     "sharpe": 0.01,
     "t": 0.1,
     "hozam10": -0.4,
-    "dd10": 49.7,
+    "dd10": 51.4,
+    "nyers_szoras": 3.9,
+    "sharpe_1fele": 0.02,
+    "sharpe_2fele": 0.0,
+    "sharpe_swap_nelkul": 0.05
+   },
+   "200 napos szűrő (long)": {
+    "evek": 29.8,
+    "sharpe": -0.02,
+    "t": -0.1,
+    "hozam10": -0.7,
+    "dd10": 52.0,
     "nyers_szoras": 3.1,
-    "sharpe_1fele": 0.27,
-    "sharpe_2fele": -0.25,
-    "sharpe_swap_nelkul": 0.04
+    "sharpe_1fele": 0.25,
+    "sharpe_2fele": -0.29,
+    "sharpe_swap_nelkul": 0.01
    },
    "trendkövetés 1/3/12 hó (long+short)": {
     "evek": 29.8,
-    "sharpe": -0.13,
-    "t": -0.7,
-    "hozam10": -1.8,
-    "dd10": 59.3,
+    "sharpe": -0.19,
+    "t": -1.1,
+    "hozam10": -2.4,
+    "dd10": 64.4,
     "nyers_szoras": 4.0,
-    "sharpe_1fele": 0.21,
-    "sharpe_2fele": -0.49,
-    "sharpe_swap_nelkul": 0.04
+    "sharpe_1fele": 0.18,
+    "sharpe_2fele": -0.59,
+    "sharpe_swap_nelkul": -0.03
    },
    "  ebből csak a long oldal": {
     "evek": 29.8,
-    "sharpe": 0.06,
-    "t": 0.3,
-    "hozam10": 0.1,
-    "dd10": 48.4,
+    "sharpe": 0.0,
+    "t": 0.0,
+    "hozam10": -0.5,
+    "dd10": 52.2,
     "nyers_szoras": 2.4,
-    "sharpe_1fele": 0.29,
-    "sharpe_2fele": -0.18,
-    "sharpe_swap_nelkul": 0.08
+    "sharpe_1fele": 0.27,
+    "sharpe_2fele": -0.27,
+    "sharpe_swap_nelkul": 0.03
    },
    "  ebből csak a short oldal": {
     "evek": 29.7,
-    "sharpe": -0.26,
-    "t": -1.4,
-    "hozam10": -3.1,
-    "dd10": 69.2,
+    "sharpe": -0.31,
+    "t": -1.7,
+    "hozam10": -3.6,
+    "dd10": 73.1,
     "nyers_szoras": 2.5,
-    "sharpe_1fele": 0.13,
-    "sharpe_2fele": -0.68,
-    "sharpe_swap_nelkul": -0.02
+    "sharpe_1fele": 0.11,
+    "sharpe_2fele": -0.75,
+    "sharpe_swap_nelkul": -0.07
    },
    "visszaesés vétele emelkedő trendben": {
     "evek": 29.8,
-    "sharpe": 0.08,
-    "t": 0.5,
-    "hozam10": 0.3,
-    "dd10": 35.7,
+    "sharpe": -0.16,
+    "t": -0.8,
+    "hozam10": -2.0,
+    "dd10": 58.7,
     "nyers_szoras": 1.2,
-    "sharpe_1fele": 0.11,
-    "sharpe_2fele": 0.06,
-    "sharpe_swap_nelkul": 0.1
+    "sharpe_1fele": -0.04,
+    "sharpe_2fele": -0.28,
+    "sharpe_swap_nelkul": -0.14
    },
    "felpattanás shortolása eső trendben": {
     "evek": 29.9,
-    "sharpe": -0.09,
-    "t": -0.5,
-    "hozam10": -1.4,
-    "dd10": 57.3,
+    "sharpe": -0.31,
+    "t": -1.7,
+    "hozam10": -3.6,
+    "dd10": 75.0,
     "nyers_szoras": 1.1,
-    "sharpe_1fele": 0.13,
-    "sharpe_2fele": -0.29,
-    "sharpe_swap_nelkul": 0.07
+    "sharpe_1fele": -0.03,
+    "sharpe_2fele": -0.58,
+    "sharpe_swap_nelkul": -0.16
    },
    "hónapforduló (long)": {
     "evek": 29.8,
-    "sharpe": -0.25,
-    "t": -1.3,
-    "hozam10": -2.9,
-    "dd10": 60.3,
+    "sharpe": -0.59,
+    "t": -3.2,
+    "hozam10": -6.2,
+    "dd10": 85.5,
     "nyers_szoras": 1.6,
-    "sharpe_1fele": -0.16,
-    "sharpe_2fele": -0.33,
-    "sharpe_swap_nelkul": -0.23
+    "sharpe_1fele": -0.41,
+    "sharpe_2fele": -0.77,
+    "sharpe_swap_nelkul": -0.57
    }
   },
   "index": {
@@ -190,13 +190,13 @@
     "nyers_szoras": 8.0,
     "sharpe_1fele": 0.46,
     "sharpe_2fele": 0.45,
-    "sharpe_swap_nelkul": 0.57
+    "sharpe_swap_nelkul": 0.56
    },
    "200 napos szűrő (long)": {
     "evek": 14.8,
     "sharpe": 0.41,
     "t": 1.6,
-    "hozam10": 3.7,
+    "hozam10": 3.6,
     "dd10": 22.3,
     "nyers_szoras": 6.1,
     "sharpe_1fele": 0.4,
@@ -205,69 +205,69 @@
    },
    "trendkövetés 1/3/12 hó (long+short)": {
     "evek": 15.3,
-    "sharpe": -0.19,
+    "sharpe": -0.2,
     "t": -0.8,
-    "hozam10": -2.4,
-    "dd10": 46.0,
+    "hozam10": -2.5,
+    "dd10": 46.6,
     "nyers_szoras": 4.8,
-    "sharpe_1fele": -0.27,
-    "sharpe_2fele": -0.11,
-    "sharpe_swap_nelkul": -0.07
+    "sharpe_1fele": -0.28,
+    "sharpe_2fele": -0.12,
+    "sharpe_swap_nelkul": -0.08
    },
    "  ebből csak a long oldal": {
     "evek": 14.8,
     "sharpe": 0.23,
     "t": 0.9,
     "hozam10": 1.8,
-    "dd10": 23.8,
+    "dd10": 24.0,
     "nyers_szoras": 4.5,
     "sharpe_1fele": 0.1,
-    "sharpe_2fele": 0.37,
+    "sharpe_2fele": 0.36,
     "sharpe_swap_nelkul": 0.33
    },
    "  ebből csak a short oldal": {
     "evek": 15.3,
     "sharpe": -0.76,
     "t": -3.0,
-    "hozam10": -7.7,
-    "dd10": 75.8,
+    "hozam10": -7.8,
+    "dd10": 76.0,
     "nyers_szoras": 2.6,
-    "sharpe_1fele": -0.6,
+    "sharpe_1fele": -0.61,
     "sharpe_2fele": -0.93,
     "sharpe_swap_nelkul": -0.7
    },
    "visszaesés vétele emelkedő trendben": {
     "evek": 14.6,
-    "sharpe": 0.38,
-    "t": 1.4,
-    "hozam10": 3.3,
-    "dd10": 26.0,
+    "sharpe": 0.35,
+    "t": 1.3,
+    "hozam10": 3.0,
+    "dd10": 26.4,
     "nyers_szoras": 2.7,
-    "sharpe_1fele": 0.26,
-    "sharpe_2fele": 0.5,
-    "sharpe_swap_nelkul": 0.42
+    "sharpe_1fele": 0.24,
+    "sharpe_2fele": 0.47,
+    "sharpe_swap_nelkul": 0.39
    },
    "felpattanás shortolása eső trendben": {
     "evek": 15.2,
-    "sharpe": -0.33,
+    "sharpe": -0.35,
     "t": -1.3,
-    "hozam10": -3.7,
-    "dd10": 48.7,
+    "hozam10": -3.9,
+    "dd10": 50.0,
     "nyers_szoras": 1.1,
-    "sharpe_1fele": -0.4,
-    "sharpe_2fele": -0.24,
-    "sharpe_swap_nelkul": -0.29
+    "sharpe_1fele": -0.42,
+    "sharpe_2fele": -0.26,
+    "sharpe_swap_nelkul": -0.3
    },
    "hónapforduló (long)": {
     "evek": 15.3,
-    "sharpe": 0.15,
-    "t": 0.6,
-    "hozam10": 1.0,
-    "dd10": 33.9,
+    "sharpe": 0.12,
+    "t": 0.5,
+    "hozam10": 0.7,
+    "dd10": 35.2,
     "nyers_szoras": 3.4,
-    "sharpe_1fele": -0.31,
-    "sharpe_2fele": 0.64,
-    "sharpe_swap_nelkul": 0.2
+    "sharpe_1fele": -0.35,
+    "sharpe_2fele": 0.62,
+    "sharpe_swap_nelkul": 0.17
    }
   },
   "nemesfem": {
@@ -279,29 +279,29 @@
     "dd10": 26.2,
     "nyers_szoras": 9.5,
     "sharpe_1fele": 0.66,
-    "sharpe_2fele": 0.75,
-    "sharpe_swap_nelkul": 0.75
+    "sharpe_2fele": 0.74,
+    "sharpe_swap_nelkul": 0.74
    },
    "200 napos szűrő (long)": {
     "evek": 21.5,
     "sharpe": 0.76,
     "t": 3.5,
     "hozam10": 7.4,
-    "dd10": 25.8,
+    "dd10": 25.9,
     "nyers_szoras": 7.6,
-    "sharpe_1fele": 1.03,
+    "sharpe_1fele": 1.02,
     "sharpe_2fele": 0.54,
-    "sharpe_swap_nelkul": 0.81
+    "sharpe_swap_nelkul": 0.8
    },
    "trendkövetés 1/3/12 hó (long+short)": {
     "evek": 21.5,
-    "sharpe": 0.39,
+    "sharpe": 0.38,
     "t": 1.8,
-    "hozam10": 3.5,
-    "dd10": 45.1,
+    "hozam10": 3.4,
+    "dd10": 45.5,
     "nyers_szoras": 7.0,
     "sharpe_1fele": 0.59,
-    "sharpe_2fele": 0.19,
+    "sharpe_2fele": 0.18,
     "sharpe_swap_nelkul": 0.42
    },
    "  ebből csak a long oldal": {
@@ -309,55 +309,55 @@
     "sharpe": 0.63,
     "t": 2.9,
     "hozam10": 6.0,
-    "dd10": 35.5,
+    "dd10": 35.7,
     "nyers_szoras": 6.2,
     "sharpe_1fele": 0.84,
-    "sharpe_2fele": 0.46,
-    "sharpe_swap_nelkul": 0.67
+    "sharpe_2fele": 0.45,
+    "sharpe_swap_nelkul": 0.66
    },
    "  ebből csak a short oldal": {
     "evek": 20.3,
     "sharpe": -0.36,
     "t": -1.6,
     "hozam10": -4.0,
-    "dd10": 61.7,
+    "dd10": 62.0,
     "nyers_szoras": 3.6,
-    "sharpe_1fele": -0.26,
+    "sharpe_1fele": -0.27,
     "sharpe_2fele": -0.5,
     "sharpe_swap_nelkul": -0.35
    },
    "visszaesés vétele emelkedő trendben": {
     "evek": 21.5,
-    "sharpe": 0.3,
-    "t": 1.4,
-    "hozam10": 2.6,
-    "dd10": 27.5,
+    "sharpe": 0.28,
+    "t": 1.3,
+    "hozam10": 2.3,
+    "dd10": 27.8,
     "nyers_szoras": 2.8,
-    "sharpe_1fele": 0.51,
-    "sharpe_2fele": 0.09,
-    "sharpe_swap_nelkul": 0.32
+    "sharpe_1fele": 0.48,
+    "sharpe_2fele": 0.07,
+    "sharpe_swap_nelkul": 0.3
    },
    "felpattanás shortolása eső trendben": {
     "evek": 20.2,
-    "sharpe": -0.34,
-    "t": -1.5,
-    "hozam10": -3.8,
-    "dd10": 65.2,
+    "sharpe": -0.36,
+    "t": -1.6,
+    "hozam10": -4.0,
+    "dd10": 66.0,
     "nyers_szoras": 1.7,
-    "sharpe_1fele": -0.29,
-    "sharpe_2fele": -0.44,
-    "sharpe_swap_nelkul": -0.34
+    "sharpe_1fele": -0.3,
+    "sharpe_2fele": -0.46,
+    "sharpe_swap_nelkul": -0.36
    },
    "hónapforduló (long)": {
     "evek": 21.5,
-    "sharpe": 0.39,
-    "t": 1.8,
-    "hozam10": 3.4,
-    "dd10": 28.8,
+    "sharpe": 0.36,
+    "t": 1.7,
+    "hozam10": 3.2,
+    "dd10": 29.3,
     "nyers_szoras": 4.3,
-    "sharpe_1fele": 0.33,
-    "sharpe_2fele": 0.44,
-    "sharpe_swap_nelkul": 0.41
+    "sharpe_1fele": 0.31,
+    "sharpe_2fele": 0.42,
+    "sharpe_swap_nelkul": 0.38
    }
   },
   "reszveny": {
@@ -380,164 +380,164 @@
     "dd10": 16.0,
     "nyers_szoras": 4.4,
     "sharpe_1fele": 0.77,
-    "sharpe_2fele": 0.87,
+    "sharpe_2fele": 0.86,
     "sharpe_swap_nelkul": 0.82
    },
    "trendkövetés 1/3/12 hó (long+short)": {
     "evek": 22.2,
-    "sharpe": 0.2,
+    "sharpe": 0.18,
     "t": 0.9,
-    "hozam10": 1.5,
-    "dd10": 27.5,
+    "hozam10": 1.3,
+    "dd10": 28.1,
     "nyers_szoras": 3.3,
-    "sharpe_1fele": 0.28,
-    "sharpe_2fele": 0.11,
-    "sharpe_swap_nelkul": 0.2
+    "sharpe_1fele": 0.27,
+    "sharpe_2fele": 0.1,
+    "sharpe_swap_nelkul": 0.18
    },
    "  ebből csak a long oldal": {
     "evek": 22.2,
-    "sharpe": 0.71,
-    "t": 3.4,
-    "hozam10": 6.9,
+    "sharpe": 0.7,
+    "t": 3.3,
+    "hozam10": 6.7,
     "dd10": 15.7,
     "nyers_szoras": 3.2,
-    "sharpe_1fele": 0.73,
-    "sharpe_2fele": 0.7,
-    "sharpe_swap_nelkul": 0.71
+    "sharpe_1fele": 0.72,
+    "sharpe_2fele": 0.69,
+    "sharpe_swap_nelkul": 0.7
    },
    "  ebből csak a short oldal": {
     "evek": 22.2,
-    "sharpe": -0.74,
+    "sharpe": -0.75,
     "t": -3.5,
-    "hozam10": -7.6,
-    "dd10": 83.1,
+    "hozam10": -7.7,
+    "dd10": 83.4,
     "nyers_szoras": 2.2,
-    "sharpe_1fele": -0.53,
-    "sharpe_2fele": -0.98,
-    "sharpe_swap_nelkul": -0.74
+    "sharpe_1fele": -0.54,
+    "sharpe_2fele": -0.99,
+    "sharpe_swap_nelkul": -0.75
    },
    "visszaesés vétele emelkedő trendben": {
     "evek": 22.3,
-    "sharpe": 0.73,
-    "t": 3.4,
-    "hozam10": 7.0,
-    "dd10": 23.7,
+    "sharpe": 0.66,
+    "t": 3.1,
+    "hozam10": 6.3,
+    "dd10": 24.7,
     "nyers_szoras": 1.5,
-    "sharpe_1fele": 1.04,
-    "sharpe_2fele": 0.46,
-    "sharpe_swap_nelkul": 0.73
+    "sharpe_1fele": 0.97,
+    "sharpe_2fele": 0.4,
+    "sharpe_swap_nelkul": 0.66
    },
    "felpattanás shortolása eső trendben": {
     "evek": 22.3,
-    "sharpe": 0.2,
-    "t": 1.0,
-    "hozam10": 1.5,
-    "dd10": 28.3,
+    "sharpe": 0.14,
+    "t": 0.7,
+    "hozam10": 0.9,
+    "dd10": 31.7,
     "nyers_szoras": 0.8,
-    "sharpe_1fele": 0.37,
-    "sharpe_2fele": 0.02,
-    "sharpe_swap_nelkul": 0.2
+    "sharpe_1fele": 0.31,
+    "sharpe_2fele": -0.04,
+    "sharpe_swap_nelkul": 0.14
    },
    "hónapforduló (long)": {
     "evek": 22.2,
-    "sharpe": 0.39,
-    "t": 1.9,
-    "hozam10": 3.5,
-    "dd10": 32.6,
+    "sharpe": 0.34,
+    "t": 1.6,
+    "hozam10": 2.9,
+    "dd10": 34.3,
     "nyers_szoras": 2.8,
-    "sharpe_1fele": 0.3,
-    "sharpe_2fele": 0.49,
-    "sharpe_swap_nelkul": 0.39
+    "sharpe_1fele": 0.24,
+    "sharpe_2fele": 0.43,
+    "sharpe_swap_nelkul": 0.34
    }
   },
   "MIND, egzotikus deviza és részvény nélkül": {
    "sima tartás (long)": {
     "evek": 29.9,
-    "sharpe": 0.27,
-    "t": 1.5,
+    "sharpe": 0.26,
+    "t": 1.4,
     "hozam10": 2.2,
-    "dd10": 34.1,
+    "dd10": 34.9,
     "nyers_szoras": 4.0,
-    "sharpe_1fele": 0.1,
-    "sharpe_2fele": 0.44,
-    "sharpe_swap_nelkul": 0.33
+    "sharpe_1fele": 0.09,
+    "sharpe_2fele": 0.43,
+    "sharpe_swap_nelkul": 0.32
    },
    "200 napos szűrő (long)": {
     "evek": 29.8,
-    "sharpe": 0.31,
-    "t": 1.7,
-    "hozam10": 2.6,
-    "dd10": 29.3,
+    "sharpe": 0.28,
+    "t": 1.5,
+    "hozam10": 2.3,
+    "dd10": 29.9,
     "nyers_szoras": 3.1,
     "sharpe_1fele": 0.39,
-    "sharpe_2fele": 0.22,
-    "sharpe_swap_nelkul": 0.35
+    "sharpe_2fele": 0.17,
+    "sharpe_swap_nelkul": 0.33
    },
    "trendkövetés 1/3/12 hó (long+short)": {
     "evek": 29.8,
-    "sharpe": -0.02,
-    "t": -0.1,
-    "hozam10": -0.7,
-    "dd10": 54.9,
+    "sharpe": -0.08,
+    "t": -0.4,
+    "hozam10": -1.2,
+    "dd10": 58.2,
     "nyers_szoras": 3.6,
-    "sharpe_1fele": 0.3,
-    "sharpe_2fele": -0.36,
-    "sharpe_swap_nelkul": 0.13
+    "sharpe_1fele": 0.26,
+    "sharpe_2fele": -0.43,
+    "sharpe_swap_nelkul": 0.08
    },
    "  ebből csak a long oldal": {
     "evek": 29.8,
-    "sharpe": 0.28,
-    "t": 1.6,
-    "hozam10": 2.4,
-    "dd10": 31.6,
+    "sharpe": 0.24,
+    "t": 1.3,
+    "hozam10": 1.9,
+    "dd10": 34.1,
     "nyers_szoras": 2.4,
-    "sharpe_1fele": 0.43,
-    "sharpe_2fele": 0.13,
-    "sharpe_swap_nelkul": 0.32
+    "sharpe_1fele": 0.4,
+    "sharpe_2fele": 0.08,
+    "sharpe_swap_nelkul": 0.28
    },
    "  ebből csak a short oldal": {
     "evek": 29.7,
-    "sharpe": -0.33,
-    "t": -1.8,
-    "hozam10": -3.8,
-    "dd10": 76.0,
+    "sharpe": -0.38,
+    "t": -2.0,
+    "hozam10": -4.2,
+    "dd10": 78.4,
     "nyers_szoras": 2.3,
-    "sharpe_1fele": 0.06,
-    "sharpe_2fele": -0.74,
-    "sharpe_swap_nelkul": -0.13
+    "sharpe_1fele": 0.04,
+    "sharpe_2fele": -0.8,
+    "sharpe_swap_nelkul": -0.17
    },
    "visszaesés vétele emelkedő trendben": {
     "evek": 29.8,
-    "sharpe": 0.22,
-    "t": 1.2,
-    "hozam10": 1.8,
-    "dd10": 26.0,
+    "sharpe": 0.05,
+    "t": 0.2,
+    "hozam10": -0.0,
+    "dd10": 33.3,
     "nyers_szoras": 1.2,
-    "sharpe_1fele": 0.16,
-    "sharpe_2fele": 0.3,
-    "sharpe_swap_nelkul": 0.25
+    "sharpe_1fele": 0.03,
+    "sharpe_2fele": 0.06,
+    "sharpe_swap_nelkul": 0.07
    },
    "felpattanás shortolása eső trendben": {
     "evek": 29.9,
-    "sharpe": -0.13,
-    "t": -0.7,
-    "hozam10": -1.8,
-    "dd10": 62.5,
+    "sharpe": -0.32,
+    "t": -1.8,
+    "hozam10": -3.7,
+    "dd10": 76.7,
     "nyers_szoras": 0.9,
-    "sharpe_1fele": 0.23,
-    "sharpe_2fele": -0.51,
-    "sharpe_swap_nelkul": 0.0
+    "sharpe_1fele": 0.1,
+    "sharpe_2fele": -0.76,
+    "sharpe_swap_nelkul": -0.19
    },
    "hónapforduló (long)": {
     "evek": 29.8,
-    "sharpe": -0.05,
-    "t": -0.3,
-    "hozam10": -1.0,
-    "dd10": 44.3,
+    "sharpe": -0.31,
+    "t": -1.7,
+    "hozam10": -3.5,
+    "dd10": 68.2,
     "nyers_szoras": 1.6,
-    "sharpe_1fele": -0.09,
-    "sharpe_2fele": -0.02,
-    "sharpe_swap_nelkul": -0.03
+    "sharpe_1fele": -0.32,
+    "sharpe_2fele": -0.3,
+    "sharpe_swap_nelkul": -0.28
    }
   }
  },
@@ -545,149 +545,149 @@
   "deviza-egzotikus 5 nap": [
    {
     "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
-    "eset": 4296,
-    "tobblet_szoras": -0.002,
-    "t": -0.0,
-    "nyero%": 47,
-    "netto_bp": 2.2
+    "eset": 4345,
+    "tobblet_szoras": 0.016,
+    "t": 0.3,
+    "nyero%": 38,
+    "netto_bp": -23.9
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
-    "eset": 2672,
-    "tobblet_szoras": -0.096,
-    "t": -1.5,
-    "nyero%": 49,
-    "netto_bp": -2.9
+    "eset": 2701,
+    "tobblet_szoras": -0.085,
+    "t": -1.4,
+    "nyero%": 39,
+    "netto_bp": -28.5
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
-    "eset": 1296,
-    "tobblet_szoras": -0.095,
+    "eset": 1331,
+    "tobblet_szoras": -0.092,
     "t": -0.7,
-    "nyero%": 49,
-    "netto_bp": -9.8
+    "nyero%": 40,
+    "netto_bp": -36.7
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
-    "eset": 1296,
-    "tobblet_szoras": 0.095,
+    "eset": 1331,
+    "tobblet_szoras": 0.092,
     "t": 0.7,
-    "nyero%": 47,
-    "netto_bp": -4.7
+    "nyero%": 38,
+    "netto_bp": -34.3
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
-    "eset": 3868,
-    "tobblet_szoras": -0.083,
-    "t": -0.4,
-    "nyero%": 44,
-    "netto_bp": -43.1
+    "eset": 3905,
+    "tobblet_szoras": 0.012,
+    "t": 0.2,
+    "nyero%": 33,
+    "netto_bp": -47.8
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
-    "eset": 2011,
-    "tobblet_szoras": -0.052,
-    "t": -0.6,
-    "nyero%": 47,
-    "netto_bp": -9.2
+    "eset": 2023,
+    "tobblet_szoras": -0.085,
+    "t": -1.0,
+    "nyero%": 36,
+    "netto_bp": -38.0
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
-    "eset": 686,
-    "tobblet_szoras": 0.063,
-    "t": 0.5,
-    "nyero%": 51,
-    "netto_bp": 12.8
+    "eset": 692,
+    "tobblet_szoras": 0.057,
+    "t": 0.4,
+    "nyero%": 38,
+    "netto_bp": -16.7
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
-    "eset": 435,
-    "tobblet_szoras": 0.142,
-    "t": 0.9,
-    "nyero%": 49,
-    "netto_bp": 4.4
+    "eset": 455,
+    "tobblet_szoras": 0.162,
+    "t": 1.1,
+    "nyero%": 40,
+    "netto_bp": -18.7
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
-    "eset": 726,
-    "tobblet_szoras": 0.003,
-    "t": 0.0,
-    "nyero%": 46,
-    "netto_bp": -16.5
+    "eset": 743,
+    "tobblet_szoras": 0.012,
+    "t": 0.1,
+    "nyero%": 36,
+    "netto_bp": -44.1
    }
   ],
   "deviza-egzotikus 20 nap": [
    {
     "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
-    "eset": 4238,
-    "tobblet_szoras": 0.026,
-    "t": 0.2,
-    "nyero%": 50,
-    "netto_bp": 30.7
+    "eset": 4289,
+    "tobblet_szoras": 0.032,
+    "t": 0.3,
+    "nyero%": 45,
+    "netto_bp": 4.2
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
-    "eset": 2672,
-    "tobblet_szoras": -0.024,
-    "t": -0.2,
-    "nyero%": 51,
-    "netto_bp": 15.6
+    "eset": 2701,
+    "tobblet_szoras": -0.031,
+    "t": -0.3,
+    "nyero%": 44,
+    "netto_bp": -15.5
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
-    "eset": 1276,
-    "tobblet_szoras": -0.209,
-    "t": -0.8,
-    "nyero%": 46,
-    "netto_bp": -45.9
+    "eset": 1312,
+    "tobblet_szoras": -0.185,
+    "t": -0.7,
+    "nyero%": 43,
+    "netto_bp": -61.7
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
-    "eset": 1276,
-    "tobblet_szoras": 0.209,
-    "t": 0.8,
-    "nyero%": 51,
-    "netto_bp": 32.1
+    "eset": 1312,
+    "tobblet_szoras": 0.185,
+    "t": 0.7,
+    "nyero%": 46,
+    "netto_bp": -9.1
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
-    "eset": 3846,
-    "tobblet_szoras": -0.018,
+    "eset": 3884,
+    "tobblet_szoras": -0.017,
     "t": -0.1,
-    "nyero%": 46,
-    "netto_bp": -46.6
+    "nyero%": 39,
+    "netto_bp": -73.9
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
-    "eset": 2003,
-    "tobblet_szoras": -0.111,
-    "t": -0.7,
-    "nyero%": 47,
-    "netto_bp": -27.3
+    "eset": 2015,
+    "tobblet_szoras": -0.13,
+    "t": -0.8,
+    "nyero%": 42,
+    "netto_bp": -57.7
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
-    "eset": 686,
-    "tobblet_szoras": 0.195,
+    "eset": 692,
+    "tobblet_szoras": 0.192,
     "t": 0.7,
-    "nyero%": 55,
-    "netto_bp": 54.9
+    "nyero%": 47,
+    "netto_bp": 26.1
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
-    "eset": 435,
-    "tobblet_szoras": 0.073,
+    "eset": 455,
+    "tobblet_szoras": 0.088,
     "t": 0.3,
-    "nyero%": 54,
-    "netto_bp": 39.7
+    "nyero%": 48,
+    "netto_bp": 22.3
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
-    "eset": 726,
-    "tobblet_szoras": 0.017,
+    "eset": 742,
+    "tobblet_szoras": 0.016,
     "t": 0.1,
-    "nyero%": 44,
-    "netto_bp": -42.8
+    "nyero%": 37,
+    "netto_bp": -72.0
    }
   ],
   "deviza-fo 5 nap": [
@@ -696,72 +696,72 @@
     "eset": 5311,
     "tobblet_szoras": -0.015,
     "t": -0.3,
-    "nyero%": 49,
-    "netto_bp": -3.7
+    "nyero%": 47,
+    "netto_bp": -8.1
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
     "eset": 2931,
     "tobblet_szoras": 0.039,
     "t": 0.7,
-    "nyero%": 52,
-    "netto_bp": 2.2
+    "nyero%": 50,
+    "netto_bp": -2.4
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
     "eset": 1216,
     "tobblet_szoras": -0.016,
     "t": -0.2,
-    "nyero%": 49,
-    "netto_bp": 3.3
+    "nyero%": 47,
+    "netto_bp": -1.3
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
     "eset": 1216,
     "tobblet_szoras": 0.016,
     "t": 0.2,
-    "nyero%": 50,
-    "netto_bp": -7.4
+    "nyero%": 48,
+    "netto_bp": -12.1
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
     "eset": 4892,
     "tobblet_szoras": -0.005,
     "t": -0.1,
-    "nyero%": 47,
-    "netto_bp": -14.1
+    "nyero%": 46,
+    "netto_bp": -18.5
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
     "eset": 3190,
     "tobblet_szoras": 0.076,
     "t": 1.5,
-    "nyero%": 53,
-    "netto_bp": 12.4
+    "nyero%": 52,
+    "netto_bp": 8.2
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
     "eset": 1187,
     "tobblet_szoras": 0.047,
     "t": 0.4,
-    "nyero%": 53,
-    "netto_bp": 26.1
+    "nyero%": 51,
+    "netto_bp": 21.9
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
     "eset": 750,
     "tobblet_szoras": 0.023,
     "t": 0.3,
-    "nyero%": 52,
-    "netto_bp": -1.1
+    "nyero%": 51,
+    "netto_bp": -5.3
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
     "eset": 474,
     "tobblet_szoras": 0.063,
     "t": 0.5,
-    "nyero%": 53,
-    "netto_bp": -0.2
+    "nyero%": 52,
+    "netto_bp": -4.5
    }
   ],
   "deviza-fo 20 nap": [
@@ -770,8 +770,8 @@
     "eset": 5288,
     "tobblet_szoras": -0.044,
     "t": -0.5,
-    "nyero%": 48,
-    "netto_bp": -4.7
+    "nyero%": 47,
+    "netto_bp": -9.2
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
@@ -779,31 +779,31 @@
     "tobblet_szoras": 0.038,
     "t": 0.4,
     "nyero%": 54,
-    "netto_bp": 17.1
+    "netto_bp": 12.6
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
     "eset": 1214,
     "tobblet_szoras": 0.086,
     "t": 0.5,
-    "nyero%": 53,
-    "netto_bp": 8.2
+    "nyero%": 52,
+    "netto_bp": 3.5
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
     "eset": 1214,
     "tobblet_szoras": -0.086,
     "t": -0.5,
-    "nyero%": 47,
-    "netto_bp": -12.3
+    "nyero%": 46,
+    "netto_bp": -16.9
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
     "eset": 4853,
     "tobblet_szoras": -0.025,
     "t": -0.3,
-    "nyero%": 46,
-    "netto_bp": -21.6
+    "nyero%": 45,
+    "netto_bp": -26.0
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
@@ -811,15 +811,15 @@
     "tobblet_szoras": 0.091,
     "t": 0.9,
     "nyero%": 53,
-    "netto_bp": 19.4
+    "netto_bp": 15.3
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
     "eset": 1183,
     "tobblet_szoras": 0.116,
     "t": 0.6,
-    "nyero%": 56,
-    "netto_bp": 57.0
+    "nyero%": 55,
+    "netto_bp": 52.8
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
@@ -827,15 +827,15 @@
     "tobblet_szoras": -0.023,
     "t": -0.1,
     "nyero%": 52,
-    "netto_bp": -4.1
+    "netto_bp": -8.4
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
     "eset": 474,
     "tobblet_szoras": 0.097,
     "t": 0.5,
-    "nyero%": 51,
-    "netto_bp": -11.3
+    "nyero%": 50,
+    "netto_bp": -15.3
    }
   ],
   "index 5 nap": [
@@ -844,8 +844,8 @@
     "eset": 2833,
     "tobblet_szoras": 0.018,
     "t": 0.3,
-    "nyero%": 55,
-    "netto_bp": 11.8
+    "nyero%": 54,
+    "netto_bp": 10.3
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
@@ -853,15 +853,15 @@
     "tobblet_szoras": 0.08,
     "t": 0.6,
     "nyero%": 63,
-    "netto_bp": 63.5
+    "netto_bp": 61.9
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
     "eset": 431,
     "tobblet_szoras": 0.028,
     "t": 0.2,
-    "nyero%": 49,
-    "netto_bp": 9.8
+    "nyero%": 48,
+    "netto_bp": 8.3
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
@@ -869,15 +869,15 @@
     "tobblet_szoras": -0.028,
     "t": -0.2,
     "nyero%": 50,
-    "netto_bp": -13.9
+    "netto_bp": -15.3
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
     "eset": 787,
     "tobblet_szoras": -0.154,
     "t": -0.9,
-    "nyero%": 41,
-    "netto_bp": -60.8
+    "nyero%": 40,
+    "netto_bp": -62.3
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
@@ -885,7 +885,7 @@
     "tobblet_szoras": -0.049,
     "t": -0.5,
     "nyero%": 40,
-    "netto_bp": -35.2
+    "netto_bp": -36.5
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
@@ -893,7 +893,7 @@
     "tobblet_szoras": 0.466,
     "t": 1.1,
     "nyero%": 74,
-    "netto_bp": 142.8
+    "netto_bp": 141.6
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
@@ -901,7 +901,7 @@
     "tobblet_szoras": -0.073,
     "t": -0.9,
     "nyero%": 47,
-    "netto_bp": -12.3
+    "netto_bp": -13.8
    }
   ],
   "index 20 nap": [
@@ -911,7 +911,7 @@
     "tobblet_szoras": -0.094,
     "t": -0.6,
     "nyero%": 57,
-    "netto_bp": 5.7
+    "netto_bp": 4.2
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
@@ -919,15 +919,15 @@
     "tobblet_szoras": 0.203,
     "t": 0.8,
     "nyero%": 70,
-    "netto_bp": 194.3
+    "netto_bp": 192.8
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
     "eset": 431,
     "tobblet_szoras": 0.248,
     "t": 0.7,
-    "nyero%": 54,
-    "netto_bp": 55.3
+    "nyero%": 53,
+    "netto_bp": 53.9
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
@@ -935,15 +935,15 @@
     "tobblet_szoras": -0.248,
     "t": -0.7,
     "nyero%": 46,
-    "netto_bp": -59.4
+    "netto_bp": -60.9
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
     "eset": 787,
     "tobblet_szoras": -0.396,
     "t": -1.0,
-    "nyero%": 32,
-    "netto_bp": -314.9
+    "nyero%": 31,
+    "netto_bp": -316.4
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
@@ -951,7 +951,7 @@
     "tobblet_szoras": -0.017,
     "t": -0.1,
     "nyero%": 40,
-    "netto_bp": -73.4
+    "netto_bp": -74.7
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
@@ -959,15 +959,15 @@
     "tobblet_szoras": 0.297,
     "t": 0.4,
     "nyero%": 62,
-    "netto_bp": 317.5
+    "netto_bp": 316.2
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
     "eset": 902,
     "tobblet_szoras": -0.183,
     "t": -1.2,
-    "nyero%": 52,
-    "netto_bp": -18.0
+    "nyero%": 51,
+    "netto_bp": -19.5
    }
   ],
   "nemesfem 5 nap": [
@@ -977,7 +977,7 @@
     "tobblet_szoras": 0.164,
     "t": 1.4,
     "nyero%": 57,
-    "netto_bp": 48.0
+    "netto_bp": 46.0
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
@@ -985,7 +985,7 @@
     "tobblet_szoras": 0.072,
     "t": 0.6,
     "nyero%": 63,
-    "netto_bp": 72.6
+    "netto_bp": 70.7
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
@@ -993,15 +993,15 @@
     "tobblet_szoras": -0.049,
     "t": -0.2,
     "nyero%": 45,
-    "netto_bp": 19.7
+    "netto_bp": 17.5
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
     "eset": 510,
     "tobblet_szoras": 0.049,
     "t": 0.2,
-    "nyero%": 54,
-    "netto_bp": -27.4
+    "nyero%": 53,
+    "netto_bp": -29.6
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
@@ -1009,7 +1009,7 @@
     "tobblet_szoras": -0.037,
     "t": -0.3,
     "nyero%": 41,
-    "netto_bp": -52.6
+    "netto_bp": -54.5
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
@@ -1017,31 +1017,31 @@
     "tobblet_szoras": 0.202,
     "t": 1.6,
     "nyero%": 55,
-    "netto_bp": 34.2
+    "netto_bp": 33.0
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
     "eset": 104,
     "tobblet_szoras": 0.363,
     "t": 1.1,
-    "nyero%": 63,
-    "netto_bp": 207.9
+    "nyero%": 62,
+    "netto_bp": 206.4
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
     "eset": 173,
     "tobblet_szoras": 0.138,
     "t": 0.5,
-    "nyero%": 60,
-    "netto_bp": 58.9
+    "nyero%": 59,
+    "netto_bp": 57.2
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
     "eset": 60,
     "tobblet_szoras": 0.038,
     "t": 0.1,
-    "nyero%": 43,
-    "netto_bp": -84.9
+    "nyero%": 45,
+    "netto_bp": -86.1
    }
   ],
   "nemesfem 20 nap": [
@@ -1051,15 +1051,15 @@
     "tobblet_szoras": 0.161,
     "t": 0.6,
     "nyero%": 54,
-    "netto_bp": 162.9
+    "netto_bp": 161.0
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
     "eset": 475,
     "tobblet_szoras": 0.199,
     "t": 1.0,
-    "nyero%": 73,
-    "netto_bp": 263.4
+    "nyero%": 72,
+    "netto_bp": 261.5
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
@@ -1067,7 +1067,7 @@
     "tobblet_szoras": -0.146,
     "t": -0.4,
     "nyero%": 45,
-    "netto_bp": -172.9
+    "netto_bp": -175.0
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
@@ -1075,15 +1075,15 @@
     "tobblet_szoras": 0.146,
     "t": 0.4,
     "nyero%": 55,
-    "netto_bp": 165.2
+    "netto_bp": 163.2
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
     "eset": 499,
     "tobblet_szoras": -0.079,
     "t": -0.3,
-    "nyero%": 38,
-    "netto_bp": -152.3
+    "nyero%": 37,
+    "netto_bp": -154.3
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
@@ -1091,15 +1091,15 @@
     "tobblet_szoras": 0.34,
     "t": 1.4,
     "nyero%": 57,
-    "netto_bp": 126.6
+    "netto_bp": 125.3
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
     "eset": 104,
     "tobblet_szoras": 0.358,
     "t": 0.5,
-    "nyero%": 64,
-    "netto_bp": 372.3
+    "nyero%": 63,
+    "netto_bp": 371.3
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
@@ -1107,15 +1107,15 @@
     "tobblet_szoras": 0.224,
     "t": 0.3,
     "nyero%": 54,
-    "netto_bp": 257.2
+    "netto_bp": 255.1
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
     "eset": 60,
     "tobblet_szoras": -0.029,
     "t": -0.0,
-    "nyero%": 42,
-    "netto_bp": -106.2
+    "nyero%": 40,
+    "netto_bp": -107.6
    }
   ],
   "reszveny 5 nap": [
@@ -1124,8 +1124,8 @@
     "eset": 8245,
     "tobblet_szoras": -0.029,
     "t": -0.8,
-    "nyero%": 53,
-    "netto_bp": 6.7
+    "nyero%": 52,
+    "netto_bp": 4.7
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
@@ -1133,15 +1133,15 @@
     "tobblet_szoras": 0.017,
     "t": 0.3,
     "nyero%": 55,
-    "netto_bp": 47.8
+    "netto_bp": 42.5
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
     "eset": 1505,
     "tobblet_szoras": 0.018,
     "t": 0.2,
-    "nyero%": 46,
-    "netto_bp": -46.6
+    "nyero%": 45,
+    "netto_bp": -58.2
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
@@ -1149,7 +1149,7 @@
     "tobblet_szoras": -0.018,
     "t": -0.2,
     "nyero%": 53,
-    "netto_bp": 40.5
+    "netto_bp": 28.9
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
@@ -1157,15 +1157,15 @@
     "tobblet_szoras": -0.073,
     "t": -1.4,
     "nyero%": 42,
-    "netto_bp": -99.0
+    "netto_bp": -102.5
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
     "eset": 2444,
     "tobblet_szoras": 0.033,
     "t": 0.6,
-    "nyero%": 48,
-    "netto_bp": -16.3
+    "nyero%": 47,
+    "netto_bp": -20.1
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
@@ -1173,7 +1173,7 @@
     "tobblet_szoras": 0.183,
     "t": 1.2,
     "nyero%": 58,
-    "netto_bp": 93.5
+    "netto_bp": 89.8
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
@@ -1181,7 +1181,7 @@
     "tobblet_szoras": -0.032,
     "t": -0.5,
     "nyero%": 53,
-    "netto_bp": -4.1
+    "netto_bp": 2.2
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
@@ -1189,7 +1189,7 @@
     "tobblet_szoras": 0.025,
     "t": 0.2,
     "nyero%": 47,
-    "netto_bp": -33.1
+    "netto_bp": -36.8
    }
   ],
   "reszveny 20 nap": [
@@ -1199,7 +1199,7 @@
     "tobblet_szoras": -0.019,
     "t": -0.3,
     "nyero%": 56,
-    "netto_bp": 103.4
+    "netto_bp": 101.5
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
@@ -1207,7 +1207,7 @@
     "tobblet_szoras": -0.017,
     "t": -0.2,
     "nyero%": 58,
-    "netto_bp": 125.0
+    "netto_bp": 121.4
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
@@ -1215,7 +1215,7 @@
     "tobblet_szoras": -0.081,
     "t": -0.5,
     "nyero%": 40,
-    "netto_bp": -240.8
+    "netto_bp": -244.5
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
@@ -1223,7 +1223,7 @@
     "tobblet_szoras": 0.081,
     "t": 0.5,
     "nyero%": 59,
-    "netto_bp": 234.8
+    "netto_bp": 231.1
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
@@ -1231,7 +1231,7 @@
     "tobblet_szoras": -0.053,
     "t": -0.5,
     "nyero%": 39,
-    "netto_bp": -254.8
+    "netto_bp": -258.6
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
@@ -1239,7 +1239,7 @@
     "tobblet_szoras": 0.041,
     "t": 0.3,
     "nyero%": 45,
-    "netto_bp": -111.0
+    "netto_bp": -117.1
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
@@ -1247,7 +1247,7 @@
     "tobblet_szoras": 0.147,
     "t": 0.5,
     "nyero%": 56,
-    "netto_bp": 132.8
+    "netto_bp": 129.2
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
@@ -1255,7 +1255,7 @@
     "tobblet_szoras": -0.03,
     "t": -0.2,
     "nyero%": 58,
-    "netto_bp": 93.4
+    "netto_bp": 99.7
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
@@ -1263,7 +1263,7 @@
     "tobblet_szoras": 0.106,
     "t": 0.5,
     "nyero%": 48,
-    "netto_bp": -77.1
+    "netto_bp": -80.7
    }
   ],
   "MIND, egzotikus deviza és részvény nélkül 5 nap": [
@@ -1272,56 +1272,56 @@
     "eset": 9264,
     "tobblet_szoras": 0.018,
     "t": 0.5,
-    "nyero%": 52,
-    "netto_bp": 7.3
+    "nyero%": 51,
+    "netto_bp": 4.1
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
     "eset": 4471,
     "tobblet_szoras": 0.041,
     "t": 0.8,
-    "nyero%": 56,
-    "netto_bp": 24.2
+    "nyero%": 55,
+    "netto_bp": 20.7
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
     "eset": 2157,
     "tobblet_szoras": -0.009,
     "t": -0.1,
-    "nyero%": 48,
-    "netto_bp": 8.5
+    "nyero%": 47,
+    "netto_bp": 5.1
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
     "eset": 2157,
     "tobblet_szoras": 0.009,
     "t": 0.1,
-    "nyero%": 51,
-    "netto_bp": -13.4
+    "nyero%": 49,
+    "netto_bp": -16.9
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
     "eset": 6178,
     "tobblet_szoras": -0.018,
     "t": -0.4,
-    "nyero%": 46,
-    "netto_bp": -23.1
+    "nyero%": 45,
+    "netto_bp": -27.0
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
     "eset": 4219,
     "tobblet_szoras": 0.068,
     "t": 1.5,
-    "nyero%": 51,
-    "netto_bp": 7.4
+    "nyero%": 50,
+    "netto_bp": 3.9
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
     "eset": 1466,
     "tobblet_szoras": 0.115,
     "t": 1.1,
-    "nyero%": 56,
-    "netto_bp": 52.9
+    "nyero%": 54,
+    "netto_bp": 49.2
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
@@ -1329,15 +1329,15 @@
     "tobblet_szoras": -0.001,
     "t": -0.0,
     "nyero%": 50,
-    "netto_bp": -1.0
+    "netto_bp": -3.7
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
     "eset": 569,
     "tobblet_szoras": 0.06,
     "t": 0.5,
-    "nyero%": 51,
-    "netto_bp": -13.4
+    "nyero%": 50,
+    "netto_bp": -17.2
    }
   ],
   "MIND, egzotikus deviza és részvény nélkül 20 nap": [
@@ -1346,8 +1346,8 @@
     "eset": 9222,
     "tobblet_szoras": -0.016,
     "t": -0.2,
-    "nyero%": 52,
-    "netto_bp": 18.8
+    "nyero%": 51,
+    "netto_bp": 15.6
    },
    {
     "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
@@ -1355,7 +1355,7 @@
     "tobblet_szoras": 0.076,
     "t": 0.8,
     "nyero%": 60,
-    "netto_bp": 85.4
+    "netto_bp": 81.9
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
@@ -1363,15 +1363,15 @@
     "tobblet_szoras": 0.066,
     "t": 0.4,
     "nyero%": 51,
-    "netto_bp": -25.3
+    "netto_bp": -28.6
    },
    {
     "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
     "eset": 2155,
     "tobblet_szoras": -0.066,
     "t": -0.4,
-    "nyero%": 49,
-    "netto_bp": 20.3
+    "nyero%": 48,
+    "netto_bp": 16.9
    },
    {
     "alakzat": "eső trend, új 55 napos mélypont -> short",
@@ -1379,15 +1379,15 @@
     "tobblet_szoras": -0.063,
     "t": -0.7,
     "nyero%": 43,
-    "netto_bp": -69.8
+    "netto_bp": -73.6
    },
    {
     "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
     "eset": 4219,
     "tobblet_szoras": 0.108,
     "t": 1.2,
-    "nyero%": 52,
-    "netto_bp": 15.8
+    "nyero%": 51,
+    "netto_bp": 12.3
    },
    {
     "alakzat": "eső trend, zuhanó kés -> vétel",
@@ -1395,7 +1395,7 @@
     "tobblet_szoras": 0.145,
     "t": 0.8,
     "nyero%": 57,
-    "netto_bp": 110.6
+    "netto_bp": 107.0
    },
    {
     "alakzat": "nyugodt sáv után kitörés fel -> vétel",
@@ -1403,15 +1403,15 @@
     "tobblet_szoras": -0.06,
     "t": -0.4,
     "nyero%": 52,
-    "netto_bp": 13.8
+    "netto_bp": 11.1
    },
    {
     "alakzat": "nyugodt sáv után kitörés le -> short",
     "eset": 569,
     "tobblet_szoras": 0.07,
     "t": 0.4,
-    "nyero%": 49,
-    "netto_bp": -33.9
+    "nyero%": 47,
+    "netto_bp": -37.6
    }
   ]
  },
@@ -3097,8 +3097,8 @@
    -0.3
   ],
   "EURMXN": [
-   -13.2,
-   4.3
+   -12.9,
+   4.2
   ],
   "EURNOK": [
    0.0,
@@ -3345,8 +3345,8 @@
    0.0
   ],
   "ZARJPY": [
-   32.8,
-   -200.2
+   0.0,
+   -20.0
   ],
   "AAPL": [
    0.0,

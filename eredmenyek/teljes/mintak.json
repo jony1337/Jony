@@ -59,1130 +59,749 @@
   ],
   "idoszakok": [
    "1998-04-15",
-   "2022-06-03",
-   "2024-08-21",
+   "2022-06-24",
+   "2024-09-02",
    "2026-12-24"
   ],
-  "kiprobalt": 1632,
-  "kereses_utan": 42,
-  "megerositve": 36,
+  "kiprobalt": 1635,
+  "kereses_utan": 41,
+  "megerositve": 38,
   "veletlen_atlag": 0.0,
   "veletlen_max": 0,
-  "nyertes": [
+  "nyertes": [],
+  "elbukott_zaron": [
    {
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "esetek": 2870,
-    "t_zaro": 5.5,
-    "t_kesleltetve": -4.7,
-    "talalat%": 63.9,
-    "alap%": 50.5,
-    "brutto_bp": 13.9,
-    "netto_bp": 4.5
-   },
-   {
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "esetek": 2770,
-    "t_zaro": 5.4,
-    "t_kesleltetve": -4.5,
-    "talalat%": 62.7,
-    "alap%": 50.5,
-    "brutto_bp": 11.8,
-    "netto_bp": 1.4
-   },
-   {
-    "minta": "túladott (RSI2 < 10) ÉS péntek zárása után",
+    "minta": "nagy esés 5 nap alatt ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 733,
-    "t_zaro": 5.3,
-    "t_kesleltetve": 0.1,
-    "talalat%": 63.4,
-    "alap%": 49.3,
-    "brutto_bp": 15.9,
-    "netto_bp": 8.3
-   },
-   {
-    "minta": "3 vagy több eső gyertya ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 675,
-    "t_zaro": 5.3,
-    "t_kesleltetve": -0.0,
-    "talalat%": 62.5,
-    "alap%": 49.3,
-    "brutto_bp": 12.9,
-    "netto_bp": 6.0
-   },
-   {
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "esetek": 1484,
-    "t_zaro": 5.3,
-    "t_kesleltetve": -6.0,
-    "talalat%": 64.4,
-    "alap%": 50.5,
-    "brutto_bp": 13.2,
-    "netto_bp": 1.1
-   },
-   {
-    "minta": "a 200-as átlag alatt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 2985,
-    "t_zaro": 5.2,
-    "t_kesleltetve": 0.4,
-    "talalat%": 57.4,
-    "alap%": 49.3,
-    "brutto_bp": 11.6,
-    "netto_bp": 4.6
-   },
-   {
-    "minta": "az 50-es átlag alatt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 2869,
-    "t_zaro": 5.2,
-    "t_kesleltetve": 0.7,
-    "talalat%": 57.4,
-    "alap%": 49.3,
-    "brutto_bp": 11.8,
-    "netto_bp": 4.3
-   },
-   {
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 1621,
-    "t_zaro": 5.1,
-    "t_kesleltetve": 0.2,
-    "talalat%": 58.0,
-    "alap%": 49.3,
-    "brutto_bp": 10.9,
-    "netto_bp": 2.9
-   },
-   {
-    "minta": "külső gyertya ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "esetek": 792,
-    "t_zaro": 5.0,
-    "t_kesleltetve": -3.4,
-    "talalat%": 65.7,
-    "alap%": 50.5,
-    "brutto_bp": 14.3,
-    "netto_bp": 4.1
-   },
-   {
-    "minta": "péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 5293,
-    "t_zaro": 5.0,
-    "t_kesleltetve": 1.2,
-    "talalat%": 57.9,
-    "alap%": 49.3,
-    "brutto_bp": 10.3,
-    "netto_bp": 1.6
-   },
-   {
-    "minta": "külső gyertya ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 714,
-    "t_zaro": 4.8,
-    "t_kesleltetve": 0.5,
-    "talalat%": 57.8,
-    "alap%": 49.3,
-    "brutto_bp": 15.2,
-    "netto_bp": 7.1
-   },
-   {
-    "minta": "a gyertya alján zárt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 1065,
-    "t_zaro": 4.3,
-    "t_kesleltetve": -0.7,
-    "talalat%": 59.9,
-    "alap%": 49.3,
-    "brutto_bp": 13.7,
-    "netto_bp": 5.9
-   },
-   {
-    "minta": "esés 60 nap alatt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 1673,
+    "esetek": 297,
     "t_zaro": 3.9,
-    "t_kesleltetve": 0.3,
-    "talalat%": 56.5,
-    "alap%": 49.3,
-    "brutto_bp": 10.9,
-    "netto_bp": 3.7
+    "t_kesleltetve": -0.9,
+    "talalat%": 61.3,
+    "alap%": 49.1,
+    "brutto_bp": 11.3,
+    "netto_bp": -38.0,
+    "nyero_piac%": 0
    },
    {
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "esetek": 1766,
-    "t_zaro": 3.9,
-    "t_kesleltetve": -3.5,
-    "talalat%": 62.3,
-    "alap%": 50.5,
-    "brutto_bp": 9.7,
-    "netto_bp": 4.1
-   },
-   {
-    "minta": "átszúrta az előző csúcsot, de visszazárt ÉS péntek zárása után",
+    "minta": "nagy emelkedés 5 nap alatt ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 1535,
-    "t_zaro": 3.8,
-    "t_kesleltetve": 1.7,
-    "talalat%": 58.6,
-    "alap%": 49.3,
-    "brutto_bp": 12.1,
-    "netto_bp": 3.3
-   },
-   {
-    "minta": "esés 60 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "esetek": 1630,
-    "t_zaro": 3.7,
-    "t_kesleltetve": -3.2,
-    "talalat%": 62.3,
-    "alap%": 50.5,
-    "brutto_bp": 11.0,
-    "netto_bp": 2.1
-   },
-   {
-    "minta": "emelkedés 250 nap alatt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 1252,
-    "t_zaro": 3.5,
-    "t_kesleltetve": 1.0,
-    "talalat%": 60.4,
-    "alap%": 49.3,
-    "brutto_bp": 10.3,
-    "netto_bp": 0.5
-   },
-   {
-    "minta": "esés 250 nap alatt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 1821,
-    "t_zaro": 3.4,
-    "t_kesleltetve": 0.0,
-    "talalat%": 55.8,
-    "alap%": 49.3,
-    "brutto_bp": 8.3,
-    "netto_bp": 2.5
+    "esetek": 264,
+    "t_zaro": 0.3,
+    "t_kesleltetve": 1.1,
+    "talalat%": 50.8,
+    "alap%": 49.1,
+    "brutto_bp": 3.0,
+    "netto_bp": -44.5,
+    "nyero_piac%": 0
    },
    {
     "minta": "esés 20 nap alatt ÉS csütörtök zárása után",
     "irany": "le",
     "tav": 1,
-    "esetek": 720,
-    "t_zaro": 3.1,
+    "esetek": 712,
+    "t_zaro": 2.9,
     "t_kesleltetve": -2.9,
-    "talalat%": 63.2,
-    "alap%": 50.5,
-    "brutto_bp": 11.2,
-    "netto_bp": 2.4
+    "talalat%": 62.8,
+    "alap%": 50.7,
+    "brutto_bp": 9.1,
+    "netto_bp": -40.7,
+    "nyero_piac%": 3
    },
    {
     "minta": "esés 20 nap alatt ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 767,
+    "esetek": 765,
     "t_zaro": 3.1,
-    "t_kesleltetve": -0.1,
-    "talalat%": 55.9,
-    "alap%": 49.3,
-    "brutto_bp": 8.7,
-    "netto_bp": 1.4
-   },
-   {
-    "minta": "belső gyertya ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 795,
-    "t_zaro": 2.7,
-    "t_kesleltetve": 0.7,
-    "talalat%": 57.1,
-    "alap%": 49.3,
-    "brutto_bp": 9.3,
-    "netto_bp": 1.9
-   }
-  ],
-  "elbukott_zaron": [
-   {
-    "minta": "nagy emelkedés 5 nap alatt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 262,
-    "t_zaro": 0.4,
-    "t_kesleltetve": 1.1,
-    "talalat%": 51.1,
-    "alap%": 49.3,
-    "brutto_bp": 4.0,
-    "netto_bp": -1.6
+    "t_kesleltetve": 0.0,
+    "talalat%": 55.4,
+    "alap%": 49.1,
+    "brutto_bp": 8.8,
+    "netto_bp": -41.3,
+    "nyero_piac%": 2
    },
    {
     "minta": "emelkedés 20 nap alatt ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 668,
-    "t_zaro": 1.4,
-    "t_kesleltetve": -0.4,
-    "talalat%": 59.4,
-    "alap%": 49.3,
-    "brutto_bp": 8.0,
-    "netto_bp": -2.7
+    "esetek": 670,
+    "t_zaro": 1.8,
+    "t_kesleltetve": -0.3,
+    "talalat%": 59.1,
+    "alap%": 49.1,
+    "brutto_bp": 7.6,
+    "netto_bp": -43.0,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "esés 60 nap alatt ÉS csütörtök zárása után",
+    "irany": "le",
+    "tav": 1,
+    "esetek": 1636,
+    "t_zaro": 3.4,
+    "t_kesleltetve": -3.2,
+    "talalat%": 61.9,
+    "alap%": 50.7,
+    "brutto_bp": 9.7,
+    "netto_bp": -39.3,
+    "nyero_piac%": 2
+   },
+   {
+    "minta": "esés 60 nap alatt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 1675,
+    "t_zaro": 3.9,
+    "t_kesleltetve": 0.3,
+    "talalat%": 55.6,
+    "alap%": 49.1,
+    "brutto_bp": 9.5,
+    "netto_bp": -39.4,
+    "nyero_piac%": 2
    },
    {
     "minta": "emelkedés 60 nap alatt ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 1357,
-    "t_zaro": 2.0,
+    "esetek": 1363,
+    "t_zaro": 2.3,
     "t_kesleltetve": 1.2,
-    "talalat%": 57.1,
-    "alap%": 49.3,
-    "brutto_bp": 7.3,
-    "netto_bp": -4.3
+    "talalat%": 56.6,
+    "alap%": 49.1,
+    "brutto_bp": 6.4,
+    "netto_bp": -44.7,
+    "nyero_piac%": 2
+   },
+   {
+    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
+    "irany": "le",
+    "tav": 1,
+    "esetek": 1770,
+    "t_zaro": 3.7,
+    "t_kesleltetve": -3.4,
+    "talalat%": 61.6,
+    "alap%": 50.7,
+    "brutto_bp": 8.3,
+    "netto_bp": -38.3,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "esés 250 nap alatt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 1824,
+    "t_zaro": 3.7,
+    "t_kesleltetve": 0.0,
+    "talalat%": 55.4,
+    "alap%": 49.1,
+    "brutto_bp": 7.8,
+    "netto_bp": -38.9,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "emelkedés 250 nap alatt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 1248,
+    "t_zaro": 3.7,
+    "t_kesleltetve": 1.7,
+    "talalat%": 60.2,
+    "alap%": 49.1,
+    "brutto_bp": 9.6,
+    "netto_bp": -37.7,
+    "nyero_piac%": 3
    },
    {
     "minta": "a 200-as átlag fölött ÉS csütörtök zárása után",
     "irany": "le",
     "tav": 1,
-    "esetek": 2337,
+    "esetek": 2343,
     "t_zaro": 3.8,
-    "t_kesleltetve": -3.4,
-    "talalat%": 59.7,
-    "alap%": 50.5,
-    "brutto_bp": 8.1,
-    "netto_bp": -8.3
+    "t_kesleltetve": -3.3,
+    "talalat%": 59.2,
+    "alap%": 50.7,
+    "brutto_bp": 7.6,
+    "netto_bp": -43.4,
+    "nyero_piac%": 2
    },
    {
     "minta": "a 200-as átlag fölött ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 2308,
-    "t_zaro": 2.9,
+    "esetek": 2317,
+    "t_zaro": 3.1,
     "t_kesleltetve": 1.2,
-    "talalat%": 58.4,
-    "alap%": 49.3,
-    "brutto_bp": 8.7,
-    "netto_bp": -2.4
+    "talalat%": 58.0,
+    "alap%": 49.1,
+    "brutto_bp": 8.2,
+    "netto_bp": -42.6,
+    "nyero_piac%": 2
+   },
+   {
+    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
+    "irany": "le",
+    "tav": 1,
+    "esetek": 2894,
+    "t_zaro": 5.5,
+    "t_kesleltetve": -5.0,
+    "talalat%": 63.3,
+    "alap%": 50.7,
+    "brutto_bp": 12.6,
+    "netto_bp": -36.7,
+    "nyero_piac%": 2
+   },
+   {
+    "minta": "a 200-as átlag alatt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 3007,
+    "t_zaro": 5.6,
+    "t_kesleltetve": 0.5,
+    "talalat%": 56.4,
+    "alap%": 49.1,
+    "brutto_bp": 10.0,
+    "netto_bp": -39.3,
+    "nyero_piac%": 2
    },
    {
     "minta": "az 50-es átlag fölött ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 2424,
-    "t_zaro": 2.8,
-    "t_kesleltetve": 0.9,
-    "talalat%": 58.4,
-    "alap%": 49.3,
-    "brutto_bp": 8.6,
-    "netto_bp": -1.7
+    "esetek": 2450,
+    "t_zaro": 3.2,
+    "t_kesleltetve": 0.7,
+    "talalat%": 57.9,
+    "alap%": 49.1,
+    "brutto_bp": 7.6,
+    "netto_bp": -43.3,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
+    "irany": "le",
+    "tav": 1,
+    "esetek": 2777,
+    "t_zaro": 5.4,
+    "t_kesleltetve": -4.8,
+    "talalat%": 62.2,
+    "alap%": 50.7,
+    "brutto_bp": 10.6,
+    "netto_bp": -38.6,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "az 50-es átlag alatt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 2874,
+    "t_zaro": 5.2,
+    "t_kesleltetve": 0.7,
+    "talalat%": 56.4,
+    "alap%": 49.1,
+    "brutto_bp": 10.6,
+    "netto_bp": -38.5,
+    "nyero_piac%": 2
    },
    {
     "minta": "túladott (RSI2 < 10) ÉS csütörtök zárása után",
     "irany": "le",
     "tav": 1,
-    "esetek": 636,
-    "t_zaro": 3.4,
-    "t_kesleltetve": -3.8,
-    "talalat%": 60.8,
-    "alap%": 50.5,
-    "brutto_bp": 9.6,
-    "netto_bp": -1.9
+    "esetek": 654,
+    "t_zaro": 2.7,
+    "t_kesleltetve": -4.3,
+    "talalat%": 60.1,
+    "alap%": 50.7,
+    "brutto_bp": 7.9,
+    "netto_bp": -44.3,
+    "nyero_piac%": 2
+   },
+   {
+    "minta": "túladott (RSI2 < 10) ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 742,
+    "t_zaro": 5.4,
+    "t_kesleltetve": 0.1,
+    "talalat%": 62.4,
+    "alap%": 49.1,
+    "brutto_bp": 14.2,
+    "netto_bp": -34.9,
+    "nyero_piac%": 2
    },
    {
     "minta": "túlvett (RSI2 > 90) ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 569,
-    "t_zaro": 0.5,
-    "t_kesleltetve": 1.1,
-    "talalat%": 50.8,
-    "alap%": 49.3,
-    "brutto_bp": 2.0,
-    "netto_bp": -9.2
+    "esetek": 572,
+    "t_zaro": 0.3,
+    "t_kesleltetve": 1.5,
+    "talalat%": 50.2,
+    "alap%": 49.1,
+    "brutto_bp": 1.3,
+    "netto_bp": -49.2,
+    "nyero_piac%": 0
    },
    {
     "minta": "nyugodt piac ÉS csütörtök zárása után",
     "irany": "le",
     "tav": 1,
-    "esetek": 650,
-    "t_zaro": 3.1,
+    "esetek": 668,
+    "t_zaro": 3.5,
     "t_kesleltetve": -2.3,
-    "talalat%": 60.3,
-    "alap%": 50.5,
-    "brutto_bp": 7.5,
-    "netto_bp": -10.9
+    "talalat%": 59.0,
+    "alap%": 50.7,
+    "brutto_bp": 5.2,
+    "netto_bp": -52.4,
+    "nyero_piac%": 3
    },
    {
     "minta": "nyugodt piac ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 659,
-    "t_zaro": 2.6,
-    "t_kesleltetve": 2.0,
-    "talalat%": 58.6,
-    "alap%": 49.3,
-    "brutto_bp": 8.9,
-    "netto_bp": -5.9
+    "esetek": 675,
+    "t_zaro": 2.9,
+    "t_kesleltetve": 1.7,
+    "talalat%": 57.2,
+    "alap%": 49.1,
+    "brutto_bp": 7.1,
+    "netto_bp": -49.9,
+    "nyero_piac%": 0
    },
    {
     "minta": "3 vagy több eső gyertya ÉS csütörtök zárása után",
     "irany": "le",
     "tav": 1,
-    "esetek": 539,
-    "t_zaro": 2.9,
-    "t_kesleltetve": -3.3,
-    "talalat%": 59.2,
-    "alap%": 50.5,
-    "brutto_bp": 9.9,
-    "netto_bp": -4.0
+    "esetek": 551,
+    "t_zaro": 2.4,
+    "t_kesleltetve": -3.5,
+    "talalat%": 58.4,
+    "alap%": 50.7,
+    "brutto_bp": 7.9,
+    "netto_bp": -46.3,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "3 vagy több eső gyertya ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 683,
+    "t_zaro": 5.1,
+    "t_kesleltetve": 0.0,
+    "talalat%": 61.5,
+    "alap%": 49.1,
+    "brutto_bp": 11.5,
+    "netto_bp": -37.0,
+    "nyero_piac%": 5
    },
    {
     "minta": "3 vagy több emelkedő gyertya ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
     "esetek": 524,
-    "t_zaro": 1.4,
-    "t_kesleltetve": 0.4,
-    "talalat%": 53.2,
-    "alap%": 49.3,
-    "brutto_bp": 2.7,
-    "netto_bp": -8.1
+    "t_zaro": 1.1,
+    "t_kesleltetve": 0.6,
+    "talalat%": 53.1,
+    "alap%": 49.1,
+    "brutto_bp": 2.4,
+    "netto_bp": -48.3,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "a gyertya alján zárt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 1084,
+    "t_zaro": 4.3,
+    "t_kesleltetve": -0.4,
+    "talalat%": 58.5,
+    "alap%": 49.1,
+    "brutto_bp": 10.5,
+    "netto_bp": -41.5,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "a gyertya tetején zárt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 497,
+    "t_zaro": 3.8,
+    "t_kesleltetve": 1.2,
+    "talalat%": 57.5,
+    "alap%": 49.1,
+    "brutto_bp": 10.1,
+    "netto_bp": -43.9,
+    "nyero_piac%": 5
    },
    {
     "minta": "belső gyertya ÉS csütörtök zárása után",
     "irany": "le",
     "tav": 1,
-    "esetek": 766,
-    "t_zaro": 5.0,
-    "t_kesleltetve": -3.7,
-    "talalat%": 61.5,
-    "alap%": 50.5,
-    "brutto_bp": 10.8,
-    "netto_bp": -0.1
+    "esetek": 767,
+    "t_zaro": 4.9,
+    "t_kesleltetve": -3.2,
+    "talalat%": 61.7,
+    "alap%": 50.7,
+    "brutto_bp": 11.0,
+    "netto_bp": -37.6,
+    "nyero_piac%": 2
+   },
+   {
+    "minta": "belső gyertya ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 790,
+    "t_zaro": 3.0,
+    "t_kesleltetve": 0.7,
+    "talalat%": 56.2,
+    "alap%": 49.1,
+    "brutto_bp": 8.8,
+    "netto_bp": -38.9,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "külső gyertya ÉS csütörtök zárása után",
+    "irany": "le",
+    "tav": 1,
+    "esetek": 791,
+    "t_zaro": 5.1,
+    "t_kesleltetve": -3.5,
+    "talalat%": 65.1,
+    "alap%": 50.7,
+    "brutto_bp": 13.2,
+    "netto_bp": -33.7,
+    "nyero_piac%": 2
+   },
+   {
+    "minta": "külső gyertya ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 711,
+    "t_zaro": 4.3,
+    "t_kesleltetve": 0.3,
+    "talalat%": 57.1,
+    "alap%": 49.1,
+    "brutto_bp": 13.7,
+    "netto_bp": -34.0,
+    "nyero_piac%": 7
+   },
+   {
+    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
+    "irany": "le",
+    "tav": 1,
+    "esetek": 1482,
+    "t_zaro": 4.8,
+    "t_kesleltetve": -5.9,
+    "talalat%": 63.6,
+    "alap%": 50.7,
+    "brutto_bp": 11.5,
+    "netto_bp": -36.1,
+    "nyero_piac%": 2
+   },
+   {
+    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 1613,
+    "t_zaro": 5.4,
+    "t_kesleltetve": -0.1,
+    "talalat%": 57.3,
+    "alap%": 49.1,
+    "brutto_bp": 9.8,
+    "netto_bp": -37.7,
+    "nyero_piac%": 2
    },
    {
     "minta": "átszúrta az előző csúcsot, de visszazárt ÉS csütörtök zárása után",
     "irany": "le",
     "tav": 1,
     "esetek": 1561,
-    "t_zaro": 4.7,
-    "t_kesleltetve": -2.5,
-    "talalat%": 63.0,
-    "alap%": 50.5,
-    "brutto_bp": 11.8,
-    "netto_bp": -1.3
+    "t_zaro": 4.9,
+    "t_kesleltetve": -2.4,
+    "talalat%": 62.8,
+    "alap%": 50.7,
+    "brutto_bp": 11.6,
+    "netto_bp": -37.0,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "átszúrta az előző csúcsot, de visszazárt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 1538,
+    "t_zaro": 3.6,
+    "t_kesleltetve": 1.8,
+    "talalat%": 58.0,
+    "alap%": 49.1,
+    "brutto_bp": 11.2,
+    "netto_bp": -37.7,
+    "nyero_piac%": 4
    },
    {
     "minta": "csütörtök zárása után",
     "irany": "le",
     "tav": 1,
-    "esetek": 5207,
-    "t_zaro": 6.0,
-    "t_kesleltetve": -5.3,
-    "talalat%": 62.0,
-    "alap%": 50.5,
-    "brutto_bp": 11.3,
-    "netto_bp": -1.3
+    "esetek": 5237,
+    "t_zaro": 5.9,
+    "t_kesleltetve": -5.0,
+    "talalat%": 61.5,
+    "alap%": 50.7,
+    "brutto_bp": 10.4,
+    "netto_bp": -39.7,
+    "nyero_piac%": 0
+   },
+   {
+    "minta": "péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 5324,
+    "t_zaro": 5.1,
+    "t_kesleltetve": 1.0,
+    "talalat%": 57.1,
+    "alap%": 49.1,
+    "brutto_bp": 9.2,
+    "netto_bp": -40.7,
+    "nyero_piac%": 0
    }
   ],
   "modell": [
    {
     "tav": 1,
-    "jelzesek": 24974,
-    "talalat%": 58.7,
+    "jelzesek": 25223,
+    "talalat%": 58.5,
     "t": 11.1,
-    "brutto_bp": 10.0,
-    "netto_bp": 1.4
+    "brutto_bp": 9.6,
+    "netto_bp": -35.3
    },
    {
     "tav": 5,
-    "jelzesek": 24934,
-    "talalat%": 49.5,
-    "t": -0.9,
-    "brutto_bp": 0.8,
-    "netto_bp": -8.9
+    "jelzesek": 25181,
+    "talalat%": 49.3,
+    "t": -1.0,
+    "brutto_bp": -3.2,
+    "netto_bp": -39.1
    },
    {
     "tav": 20,
-    "jelzesek": 24764,
+    "jelzesek": 25014,
     "talalat%": 48.0,
     "t": -1.3,
-    "brutto_bp": -0.1,
-    "netto_bp": -14.9
+    "brutto_bp": -4.9,
+    "netto_bp": -45.8
    }
   ],
-  "most_aktiv": [
-   {
-    "piac": "EURHKD",
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.9
-   },
-   {
-    "piac": "EURNOK",
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.9
-   },
-   {
-    "piac": "EURSGD",
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.9
-   },
-   {
-    "piac": "GBPNOK",
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.9
-   },
-   {
-    "piac": "GBPSGD",
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.9
-   },
-   {
-    "piac": "NZDSGD",
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.9
-   },
-   {
-    "piac": "USDCNH",
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.9
-   },
-   {
-    "piac": "USDHKD",
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.9
-   },
-   {
-    "piac": "USDRMB",
-    "minta": "a 200-as átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.9
-   },
-   {
-    "piac": "EURHKD",
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.7
-   },
-   {
-    "piac": "EURHUF",
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.7
-   },
-   {
-    "piac": "EURSGD",
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.7
-   },
-   {
-    "piac": "GBPDKK",
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.7
-   },
-   {
-    "piac": "GBPHUF",
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.7
-   },
-   {
-    "piac": "GBPPLN",
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.7
-   },
-   {
-    "piac": "GBPSGD",
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.7
-   },
-   {
-    "piac": "NZDSGD",
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.7
-   },
-   {
-    "piac": "USDHKD",
-    "minta": "az 50-es átlag alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.7
-   },
-   {
-    "piac": "EURDKK",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "EURHKD",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "EURSEK",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "EURSGD",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "GBPDKK",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "GBPMXN",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "GBPSEK",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "GBPSGD",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "GBPZAR",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "NOKSEK",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "NZDSGD",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "USDDKK",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "USDMXN",
-    "minta": "átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 64.4
-   },
-   {
-    "piac": "EURHKD",
-    "minta": "külső gyertya ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 65.7
-   },
-   {
-    "piac": "GBPDKK",
-    "minta": "külső gyertya ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 65.7
-   },
-   {
-    "piac": "NZDSGD",
-    "minta": "külső gyertya ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 65.7
-   },
-   {
-    "piac": "EURRUB",
-    "minta": "péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 57.9
-   },
-   {
-    "piac": "USDRUB",
-    "minta": "péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 57.9
-   },
-   {
-    "piac": "USDRUR",
-    "minta": "péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 57.9
-   },
-   {
-    "piac": "USDTRY",
-    "minta": "péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 57.9
-   },
-   {
-    "piac": "EURRUB",
-    "minta": "a gyertya alján zárt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 59.9
-   },
-   {
-    "piac": "USDRUR",
-    "minta": "a gyertya alján zárt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 59.9
-   },
-   {
-    "piac": "EURHKD",
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "EURHUF",
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "EURNOK",
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "EURSGD",
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "GBPNOK",
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "GBPSGD",
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "NZDSGD",
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "USDCNH",
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "USDRMB",
-    "minta": "esés 250 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "EURHKD",
-    "minta": "esés 60 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "EURNOK",
-    "minta": "esés 60 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "EURSGD",
-    "minta": "esés 60 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "GBPSGD",
-    "minta": "esés 60 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "NZDSGD",
-    "minta": "esés 60 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "USDCNH",
-    "minta": "esés 60 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "USDRMB",
-    "minta": "esés 60 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 62.3
-   },
-   {
-    "piac": "EURRUB",
-    "minta": "emelkedés 250 nap alatt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 60.4
-   },
-   {
-    "piac": "USDRUR",
-    "minta": "emelkedés 250 nap alatt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 60.4
-   },
-   {
-    "piac": "USDTRY",
-    "minta": "emelkedés 250 nap alatt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 60.4
-   },
-   {
-    "piac": "EURHKD",
-    "minta": "esés 20 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.2
-   },
-   {
-    "piac": "EURSGD",
-    "minta": "esés 20 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.2
-   },
-   {
-    "piac": "GBPHUF",
-    "minta": "esés 20 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.2
-   },
-   {
-    "piac": "GBPSGD",
-    "minta": "esés 20 nap alatt ÉS csütörtök zárása után",
-    "irany": "le",
-    "tav": 1,
-    "talalat%": 63.2
-   }
-  ],
+  "most_aktiv": [],
   "egyszeru": [
    {
     "feltetel": "nagy esés 1 nap alatt",
     "kereses": 2.1,
-    "megerosites": 1.5,
-    "zaro": 2.1
+    "megerosites": 0.7,
+    "zaro": 1.9
    },
    {
     "feltetel": "nagy emelkedés 1 nap alatt",
-    "kereses": 0.8,
-    "megerosites": -0.6,
+    "kereses": 0.7,
+    "megerosites": 0.3,
     "zaro": -3.1
    },
    {
     "feltetel": "nagy esés 5 nap alatt",
     "kereses": 1.2,
-    "megerosites": 3.3,
-    "zaro": 2.2
+    "megerosites": 2.2,
+    "zaro": 2.3
    },
    {
     "feltetel": "nagy emelkedés 5 nap alatt",
-    "kereses": 1.3,
-    "megerosites": -4.7,
-    "zaro": -1.2
+    "kereses": 1.1,
+    "megerosites": -3.6,
+    "zaro": -2.0
    },
    {
     "feltetel": "esés 20 nap alatt",
-    "kereses": 1.6,
-    "megerosites": 1.5,
-    "zaro": 1.3
+    "kereses": 1.5,
+    "megerosites": 1.3,
+    "zaro": 1.1
    },
    {
     "feltetel": "emelkedés 20 nap alatt",
-    "kereses": 1.8,
-    "megerosites": -5.3,
-    "zaro": 0.5
+    "kereses": 1.6,
+    "megerosites": -4.9,
+    "zaro": 0.6
    },
    {
     "feltetel": "esés 60 nap alatt",
-    "kereses": 0.6,
-    "megerosites": 1.8,
+    "kereses": 0.5,
+    "megerosites": 1.9,
     "zaro": -0.6
    },
    {
     "feltetel": "emelkedés 60 nap alatt",
-    "kereses": 0.2,
-    "megerosites": -0.8,
-    "zaro": 2.2
+    "kereses": 0.3,
+    "megerosites": -0.4,
+    "zaro": 2.1
    },
    {
     "feltetel": "esés 250 nap alatt",
-    "kereses": -1.4,
-    "megerosites": -1.5,
-    "zaro": -1.8
+    "kereses": -1.5,
+    "megerosites": -0.8,
+    "zaro": -1.6
    },
    {
     "feltetel": "emelkedés 250 nap alatt",
     "kereses": 0.4,
-    "megerosites": 0.5,
-    "zaro": 2.4
+    "megerosites": 0.1,
+    "zaro": 2.6
    },
    {
     "feltetel": "a 200-as átlag fölött",
-    "kereses": 0.2,
-    "megerosites": -0.7,
-    "zaro": 2.2
+    "kereses": 0.3,
+    "megerosites": -0.8,
+    "zaro": 2.1
    },
    {
     "feltetel": "a 200-as átlag alatt",
-    "kereses": -0.3,
+    "kereses": -0.4,
     "megerosites": 1.0,
-    "zaro": -1.8
+    "zaro": -1.6
    },
    {
     "feltetel": "az 50-es átlag fölött",
     "kereses": 0.3,
-    "megerosites": -1.0,
-    "zaro": 0.3
+    "megerosites": -0.9,
+    "zaro": 0.4
    },
    {
     "feltetel": "az 50-es átlag alatt",
-    "kereses": -0.3,
-    "megerosites": 1.2,
-    "zaro": -0.2
+    "kereses": -0.4,
+    "megerosites": 1.0,
+    "zaro": -0.3
    },
    {
     "feltetel": "új 250-es csúcs",
-    "kereses": -0.1,
-    "megerosites": -2.8,
-    "zaro": 0.8
+    "kereses": 0.0,
+    "megerosites": -2.5,
+    "zaro": 0.6
    },
    {
     "feltetel": "új 250-es mélypont",
-    "kereses": -0.3,
-    "megerosites": 2.0,
-    "zaro": 3.6
+    "kereses": -0.4,
+    "megerosites": 0.3,
+    "zaro": 2.7
    },
    {
     "feltetel": "túladott (RSI2 < 10)",
     "kereses": 1.2,
-    "megerosites": 0.2,
-    "zaro": 3.0
+    "megerosites": 0.1,
+    "zaro": 2.7
    },
    {
     "feltetel": "túlvett (RSI2 > 90)",
-    "kereses": 0.0,
-    "megerosites": -1.2,
+    "kereses": 0.1,
+    "megerosites": -1.0,
     "zaro": -3.7
    },
    {
     "feltetel": "nyugodt piac",
-    "kereses": -1.3,
-    "megerosites": 0.1,
-    "zaro": 0.4
-   },
-   {
-    "feltetel": "vad piac",
-    "kereses": 5.0,
-    "megerosites": -2.5,
+    "kereses": -1.2,
+    "megerosites": 0.3,
     "zaro": 0.2
    },
    {
+    "feltetel": "vad piac",
+    "kereses": 4.9,
+    "megerosites": -4.4,
+    "zaro": -0.4
+   },
+   {
     "feltetel": "3 vagy több eső gyertya",
-    "kereses": 0.3,
-    "megerosites": 0.8,
-    "zaro": 3.0
+    "kereses": 0.4,
+    "megerosites": 0.5,
+    "zaro": 2.7
    },
    {
     "feltetel": "3 vagy több emelkedő gyertya",
-    "kereses": -0.6,
-    "megerosites": -1.5,
-    "zaro": -3.6
+    "kereses": -0.5,
+    "megerosites": -1.2,
+    "zaro": -3.4
    },
    {
     "feltetel": "a gyertya alján zárt",
     "kereses": 0.6,
-    "megerosites": -0.7,
-    "zaro": 0.9
+    "megerosites": -1.4,
+    "zaro": 0.7
    },
    {
     "feltetel": "a gyertya tetején zárt",
     "kereses": -1.0,
-    "megerosites": 1.3,
-    "zaro": -2.0
+    "megerosites": 1.6,
+    "zaro": -1.8
    },
    {
     "feltetel": "belső gyertya",
-    "kereses": -0.4,
+    "kereses": -0.5,
     "megerosites": -0.7,
     "zaro": -0.1
    },
    {
     "feltetel": "külső gyertya",
     "kereses": 1.2,
-    "megerosites": 0.8,
+    "megerosites": 1.2,
     "zaro": 0.4
    },
    {
     "feltetel": "átszúrta az előző mélypontot, de visszazárt",
     "kereses": -0.1,
     "megerosites": 0.8,
-    "zaro": 0.5
+    "zaro": 0.4
    },
    {
     "feltetel": "átszúrta az előző csúcsot, de visszazárt",
-    "kereses": 0.6,
-    "megerosites": 0.1,
-    "zaro": -0.1
+    "kereses": 0.5,
+    "megerosites": 0.3,
+    "zaro": 0.1
    },
    {
     "feltetel": "hétfő zárása után",
     "kereses": -0.7,
-    "megerosites": -0.4,
+    "megerosites": -0.6,
     "zaro": 0.6
    },
    {
     "feltetel": "kedd zárása után",
-    "kereses": 0.3,
+    "kereses": 0.2,
     "megerosites": 0.3,
     "zaro": -0.4
    },
    {
     "feltetel": "szerda zárása után",
-    "kereses": -0.0,
+    "kereses": -0.1,
     "megerosites": 0.2,
     "zaro": -0.3
    },
    {
     "feltetel": "csütörtök zárása után",
     "kereses": 0.2,
-    "megerosites": -0.2,
-    "zaro": -0.3
+    "megerosites": -0.0,
+    "zaro": -0.1
    },
    {
     "feltetel": "péntek zárása után",
     "kereses": 0.6,
-    "megerosites": 0.2,
-    "zaro": 0.4
+    "megerosites": 0.1,
+    "zaro": 0.3
    },
    {
     "feltetel": "hónap vége (27-től)",
-    "kereses": -0.4,
-    "megerosites": 0.2,
-    "zaro": -2.3
+    "kereses": -0.6,
+    "megerosites": 0.9,
+    "zaro": -1.9
    },
    {
     "feltetel": "hónap eleje (1-3.)",
-    "kereses": -0.7,
-    "megerosites": -0.7,
-    "zaro": -0.6
+    "kereses": -0.5,
+    "megerosites": -0.8,
+    "zaro": -0.7
    }
   ]
  },
@@ -1237,7 +856,7 @@
     "talalat%": 53.5,
     "t": 6.2,
     "brutto_bp": 4.2,
-    "netto_bp": 1.6
+    "netto_bp": -3.9
    },
    {
     "tav": 5,
@@ -1245,7 +864,7 @@
     "talalat%": 49.1,
     "t": -1.2,
     "brutto_bp": -4.6,
-    "netto_bp": -8.7
+    "netto_bp": -13.0
    },
    {
     "tav": 20,
@@ -1253,7 +872,7 @@
     "talalat%": 47.9,
     "t": -0.8,
     "brutto_bp": -12.6,
-    "netto_bp": -21.2
+    "netto_bp": -25.5
    }
   ],
   "most_aktiv": [],
@@ -1512,7 +1131,7 @@
     "talalat%": 49.5,
     "t": 0.5,
     "brutto_bp": 0.2,
-    "netto_bp": -2.9
+    "netto_bp": -4.2
    },
    {
     "tav": 5,
@@ -1520,7 +1139,7 @@
     "talalat%": 52.1,
     "t": 0.2,
     "brutto_bp": 4.1,
-    "netto_bp": -1.5
+    "netto_bp": -2.8
    },
    {
     "tav": 20,
@@ -1528,7 +1147,7 @@
     "talalat%": 57.2,
     "t": 1.6,
     "brutto_bp": 124.4,
-    "netto_bp": 109.6
+    "netto_bp": 108.3
    }
   ],
   "most_aktiv": [],
@@ -1775,7 +1394,7 @@
     "talalat%": 51.1,
     "t": 1.1,
     "brutto_bp": -0.6,
-    "netto_bp": -7.2
+    "netto_bp": -8.9
    },
    {
     "tav": 5,
@@ -1783,7 +1402,7 @@
     "talalat%": 51.1,
     "t": 0.7,
     "brutto_bp": 8.9,
-    "netto_bp": 1.8
+    "netto_bp": 0.3
    },
    {
     "tav": 20,
@@ -1791,7 +1410,7 @@
     "talalat%": 48.2,
     "t": -0.3,
     "brutto_bp": 6.4,
-    "netto_bp": -2.4
+    "netto_bp": -3.9
    }
   ],
   "most_aktiv": [],
@@ -2064,7 +1683,8 @@
     "talalat%": 52.8,
     "alap%": 51.6,
     "brutto_bp": 28.5,
-    "netto_bp": 25.5
+    "netto_bp": 21.9,
+    "nyero_piac%": 69
    }
   ],
   "modell": [
@@ -2074,7 +1694,7 @@
     "talalat%": 49.5,
     "t": 1.2,
     "brutto_bp": 5.2,
-    "netto_bp": -1.9
+    "netto_bp": -5.6
    },
    {
     "tav": 5,
@@ -2082,7 +1702,7 @@
     "talalat%": 50.4,
     "t": 1.0,
     "brutto_bp": 11.3,
-    "netto_bp": 7.2
+    "netto_bp": 3.5
    },
    {
     "tav": 20,
@@ -2090,7 +1710,7 @@
     "talalat%": 49.1,
     "t": 0.4,
     "brutto_bp": 19.5,
-    "netto_bp": 14.8
+    "netto_bp": 11.1
    }
   ],
   "most_aktiv": [],
@@ -2451,239 +2071,227 @@
   ],
   "idoszakok": [
    "1996-02-21",
-   "2020-06-08",
-   "2023-08-16",
+   "2020-06-17",
+   "2023-08-23",
    "2026-12-24"
   ],
   "kiprobalt": 1698,
-  "kereses_utan": 4,
+  "kereses_utan": 3,
   "megerositve": 3,
   "veletlen_atlag": 0.05,
   "veletlen_max": 1,
-  "nyertes": [
-   {
-    "minta": "3 vagy több eső gyertya ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 2443,
-    "t_zaro": 6.2,
-    "t_kesleltetve": 0.7,
-    "talalat%": 60.5,
-    "alap%": 51.1,
-    "brutto_bp": 50.1,
-    "netto_bp": 38.4
-   },
-   {
-    "minta": "a gyertya alján zárt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "esetek": 3692,
-    "t_zaro": 5.7,
-    "t_kesleltetve": -0.8,
-    "talalat%": 57.9,
-    "alap%": 51.1,
-    "brutto_bp": 63.5,
-    "netto_bp": 57.1
-   },
+  "nyertes": [],
+  "elbukott_zaron": [
    {
     "minta": "túladott (RSI2 < 10) ÉS péntek zárása után",
     "irany": "fel",
     "tav": 1,
-    "esetek": 2763,
-    "t_zaro": 5.6,
-    "t_kesleltetve": -0.0,
-    "talalat%": 61.7,
-    "alap%": 51.1,
-    "brutto_bp": 85.5,
-    "netto_bp": 81.2
+    "esetek": 2751,
+    "t_zaro": 5.3,
+    "t_kesleltetve": 0.0,
+    "talalat%": 61.1,
+    "alap%": 51.0,
+    "brutto_bp": 22.9,
+    "netto_bp": -0.3,
+    "nyero_piac%": 46
+   },
+   {
+    "minta": "3 vagy több eső gyertya ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 2435,
+    "t_zaro": 5.9,
+    "t_kesleltetve": 0.6,
+    "talalat%": 60.0,
+    "alap%": 51.0,
+    "brutto_bp": 16.0,
+    "netto_bp": -15.3,
+    "nyero_piac%": 40
+   },
+   {
+    "minta": "a gyertya alján zárt ÉS péntek zárása után",
+    "irany": "fel",
+    "tav": 1,
+    "esetek": 3736,
+    "t_zaro": 4.8,
+    "t_kesleltetve": -0.8,
+    "talalat%": 57.4,
+    "alap%": 51.0,
+    "brutto_bp": 16.5,
+    "netto_bp": -10.1,
+    "nyero_piac%": 42
    }
   ],
-  "elbukott_zaron": [],
   "modell": [
    {
     "tav": 1,
-    "jelzesek": 88637,
+    "jelzesek": 88889,
     "talalat%": 53.1,
-    "t": 7.1,
-    "brutto_bp": 5.5,
-    "netto_bp": -1.6
+    "t": 7.0,
+    "brutto_bp": 5.6,
+    "netto_bp": -13.4
    },
    {
     "tav": 5,
-    "jelzesek": 88526,
+    "jelzesek": 88777,
     "talalat%": 51.1,
     "t": 0.5,
-    "brutto_bp": 4.4,
-    "netto_bp": -1.3
+    "brutto_bp": 2.7,
+    "netto_bp": -12.2
    },
    {
     "tav": 20,
-    "jelzesek": 88109,
+    "jelzesek": 88359,
     "talalat%": 50.0,
     "t": -1.3,
-    "brutto_bp": -2.5,
-    "netto_bp": -11.5
+    "brutto_bp": -4.2,
+    "netto_bp": -21.7
    }
   ],
-  "most_aktiv": [
-   {
-    "piac": "EURRUB",
-    "minta": "a gyertya alján zárt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 57.9
-   },
-   {
-    "piac": "USDRUR",
-    "minta": "a gyertya alján zárt ÉS péntek zárása után",
-    "irany": "fel",
-    "tav": 1,
-    "talalat%": 57.9
-   }
-  ],
+  "most_aktiv": [],
   "egyszeru": [
    {
     "feltetel": "nagy esés 1 nap alatt",
     "kereses": 0.3,
-    "megerosites": 1.5,
-    "zaro": -0.1
+    "megerosites": 1.3,
+    "zaro": -0.0
    },
    {
     "feltetel": "nagy emelkedés 1 nap alatt",
     "kereses": -0.8,
-    "megerosites": -2.2,
+    "megerosites": -2.0,
     "zaro": -1.9
    },
    {
     "feltetel": "nagy esés 5 nap alatt",
     "kereses": 0.5,
-    "megerosites": 4.6,
-    "zaro": 2.8
+    "megerosites": 4.4,
+    "zaro": 2.9
    },
    {
     "feltetel": "nagy emelkedés 5 nap alatt",
-    "kereses": 0.6,
-    "megerosites": -1.0,
+    "kereses": 0.5,
+    "megerosites": -0.9,
     "zaro": -0.2
    },
    {
     "feltetel": "esés 20 nap alatt",
     "kereses": 1.4,
-    "megerosites": 3.3,
-    "zaro": 3.1
+    "megerosites": 2.9,
+    "zaro": 2.9
    },
    {
     "feltetel": "emelkedés 20 nap alatt",
     "kereses": 0.6,
-    "megerosites": -0.6,
-    "zaro": -1.9
+    "megerosites": -0.2,
+    "zaro": -1.7
    },
    {
     "feltetel": "esés 60 nap alatt",
     "kereses": -0.0,
-    "megerosites": 0.7,
+    "megerosites": 0.5,
     "zaro": 0.6
    },
    {
     "feltetel": "emelkedés 60 nap alatt",
-    "kereses": 0.0,
-    "megerosites": 0.3,
-    "zaro": -0.3
+    "kereses": -0.0,
+    "megerosites": 0.5,
+    "zaro": -0.2
    },
    {
     "feltetel": "esés 250 nap alatt",
     "kereses": -1.3,
-    "megerosites": -1.0,
+    "megerosites": -0.9,
     "zaro": -2.4
    },
    {
     "feltetel": "emelkedés 250 nap alatt",
     "kereses": 1.2,
-    "megerosites": 0.4,
-    "zaro": 0.7
+    "megerosites": 0.3,
+    "zaro": 0.8
    },
    {
     "feltetel": "a 200-as átlag fölött",
     "kereses": 0.1,
     "megerosites": 0.7,
-    "zaro": 0.5
+    "zaro": 0.6
    },
    {
     "feltetel": "a 200-as átlag alatt",
     "kereses": -0.2,
-    "megerosites": -0.9,
+    "megerosites": -1.0,
     "zaro": -0.8
    },
    {
     "feltetel": "az 50-es átlag fölött",
     "kereses": -0.1,
-    "megerosites": -0.5,
-    "zaro": -0.4
+    "megerosites": -0.4,
+    "zaro": -0.3
    },
    {
     "feltetel": "az 50-es átlag alatt",
-    "kereses": 0.2,
-    "megerosites": 0.6,
-    "zaro": 0.5
+    "kereses": 0.1,
+    "megerosites": 0.5,
+    "zaro": 0.4
    },
    {
     "feltetel": "új 250-es csúcs",
     "kereses": 1.1,
-    "megerosites": -0.8,
-    "zaro": 0.7
+    "megerosites": -0.7,
+    "zaro": 0.9
    },
    {
     "feltetel": "új 250-es mélypont",
     "kereses": 0.6,
-    "megerosites": 1.8,
-    "zaro": 3.1
+    "megerosites": 1.5,
+    "zaro": 2.8
    },
    {
     "feltetel": "túladott (RSI2 < 10)",
     "kereses": 0.8,
-    "megerosites": 2.0,
-    "zaro": 1.8
+    "megerosites": 1.7,
+    "zaro": 1.7
    },
    {
     "feltetel": "túlvett (RSI2 > 90)",
     "kereses": -0.5,
-    "megerosites": -2.1,
-    "zaro": -0.8
+    "megerosites": -1.8,
+    "zaro": -0.7
    },
    {
     "feltetel": "nyugodt piac",
-    "kereses": -0.3,
-    "megerosites": -1.4,
-    "zaro": 0.4
+    "kereses": -0.2,
+    "megerosites": -1.2,
+    "zaro": 0.2
    },
    {
     "feltetel": "vad piac",
     "kereses": 1.3,
-    "megerosites": 2.1,
-    "zaro": 4.2
+    "megerosites": 1.7,
+    "zaro": 4.1
    },
    {
     "feltetel": "3 vagy több eső gyertya",
     "kereses": 0.7,
-    "megerosites": 1.7,
+    "megerosites": 1.4,
     "zaro": 1.4
    },
    {
     "feltetel": "3 vagy több emelkedő gyertya",
     "kereses": -0.8,
-    "megerosites": -1.7,
+    "megerosites": -1.5,
     "zaro": -0.7
    },
    {
     "feltetel": "a gyertya alján zárt",
-    "kereses": 1.0,
-    "megerosites": 0.6,
-    "zaro": 0.3
+    "kereses": 0.9,
+    "megerosites": 0.4,
+    "zaro": 0.2
    },
    {
     "feltetel": "a gyertya tetején zárt",
-    "kereses": 0.0,
-    "megerosites": -1.4,
+    "kereses": 0.1,
+    "megerosites": -1.2,
     "zaro": -0.2
    },
    {
@@ -2707,49 +2315,49 @@
    {
     "feltetel": "átszúrta az előző csúcsot, de visszazárt",
     "kereses": -0.1,
-    "megerosites": 0.8,
+    "megerosites": 0.9,
     "zaro": 0.3
    },
    {
     "feltetel": "hétfő zárása után",
     "kereses": -0.2,
-    "megerosites": -0.4,
+    "megerosites": -0.3,
     "zaro": 0.5
    },
    {
     "feltetel": "kedd zárása után",
-    "kereses": 0.3,
-    "megerosites": -0.2,
+    "kereses": 0.4,
+    "megerosites": -0.1,
     "zaro": -0.2
    },
    {
     "feltetel": "szerda zárása után",
-    "kereses": 0.0,
-    "megerosites": 0.5,
+    "kereses": -0.0,
+    "megerosites": 0.6,
     "zaro": -0.2
    },
    {
     "feltetel": "csütörtök zárása után",
     "kereses": -0.1,
-    "megerosites": 0.1,
-    "zaro": -0.2
+    "megerosites": -0.0,
+    "zaro": -0.1
    },
    {
     "feltetel": "péntek zárása után",
     "kereses": 0.0,
-    "megerosites": -0.1,
-    "zaro": 0.0
+    "megerosites": -0.2,
+    "zaro": -0.0
    },
    {
     "feltetel": "hónap vége (27-től)",
     "kereses": 0.5,
     "megerosites": 1.1,
-    "zaro": -1.8
+    "zaro": -1.6
    },
    {
     "feltetel": "hónap eleje (1-3.)",
-    "kereses": -1.4,
-    "megerosites": -0.1,
+    "kereses": -1.3,
+    "megerosites": -0.0,
     "zaro": 0.9
    }
   ]
@@ -2796,7 +2404,8 @@
     "talalat%": 55.7,
     "alap%": 51.3,
     "brutto_bp": 0.6,
-    "netto_bp": -1.0
+    "netto_bp": -1.0,
+    "nyero_piac%": 0
    },
    {
     "minta": "emelkedés 60 óra alatt ÉS 3 vagy több eső gyertya",
@@ -2808,7 +2417,8 @@
     "talalat%": 54.4,
     "alap%": 51.3,
     "brutto_bp": 0.4,
-    "netto_bp": -1.3
+    "netto_bp": -1.3,
+    "nyero_piac%": 0
    },
    {
     "minta": "a 200-as átlag fölött ÉS 3 vagy több eső gyertya",
@@ -2820,7 +2430,8 @@
     "talalat%": 53.3,
     "alap%": 51.3,
     "brutto_bp": 0.1,
-    "netto_bp": -1.6
+    "netto_bp": -1.6,
+    "nyero_piac%": 0
    },
    {
     "minta": "a 200-as átlag alatt ÉS a gyertya tetején zárt",
@@ -2832,7 +2443,8 @@
     "talalat%": 50.0,
     "alap%": 48.1,
     "brutto_bp": 0.3,
-    "netto_bp": -1.3
+    "netto_bp": -1.3,
+    "nyero_piac%": 0
    },
    {
     "minta": "az 50-es átlag fölött ÉS 3 vagy több eső gyertya",
@@ -2844,7 +2456,8 @@
     "talalat%": 53.8,
     "alap%": 51.3,
     "brutto_bp": 0.3,
-    "netto_bp": -1.5
+    "netto_bp": -1.5,
+    "nyero_piac%": 0
    },
    {
     "minta": "3 vagy több eső gyertya",
@@ -2856,7 +2469,8 @@
     "talalat%": 53.2,
     "alap%": 51.3,
     "brutto_bp": 0.1,
-    "netto_bp": -1.6
+    "netto_bp": -1.6,
+    "nyero_piac%": 0
    },
    {
     "minta": "a 200-as átlag fölött ÉS New York-i órák",
@@ -2868,7 +2482,8 @@
     "talalat%": 54.1,
     "alap%": 48.6,
     "brutto_bp": 1.1,
-    "netto_bp": -1.0
+    "netto_bp": -1.0,
+    "nyero_piac%": 0
    },
    {
     "minta": "az 50-es átlag fölött ÉS New York-i órák",
@@ -2880,7 +2495,8 @@
     "talalat%": 53.7,
     "alap%": 48.6,
     "brutto_bp": 0.8,
-    "netto_bp": -1.4
+    "netto_bp": -1.4,
+    "nyero_piac%": 0
    },
    {
     "minta": "belső gyertya ÉS New York-i órák",
@@ -2892,7 +2508,8 @@
     "talalat%": 53.9,
     "alap%": 48.6,
     "brutto_bp": 1.4,
-    "netto_bp": -1.1
+    "netto_bp": -1.1,
+    "nyero_piac%": 25
    },
    {
     "minta": "átszúrta az előző mélypontot, de visszazárt ÉS New York-i órák",
@@ -2904,7 +2521,8 @@
     "talalat%": 52.8,
     "alap%": 48.6,
     "brutto_bp": 1.1,
-    "netto_bp": -1.0
+    "netto_bp": -1.0,
+    "nyero_piac%": 0
    },
    {
     "minta": "New York-i órák",
@@ -2916,7 +2534,8 @@
     "talalat%": 52.9,
     "alap%": 48.6,
     "brutto_bp": 0.8,
-    "netto_bp": -1.4
+    "netto_bp": -1.4,
+    "nyero_piac%": 0
    }
   ],
   "modell": [
@@ -3402,7 +3021,8 @@
     "talalat%": 49.1,
     "alap%": 50.9,
     "brutto_bp": -6.0,
-    "netto_bp": -8.6
+    "netto_bp": -8.6,
+    "nyero_piac%": 0
    },
    {
     "minta": "az 50-es átlag fölött ÉS a gyertya alján zárt",
@@ -3414,7 +3034,8 @@
     "talalat%": 54.2,
     "alap%": 50.9,
     "brutto_bp": 1.7,
-    "netto_bp": -1.6
+    "netto_bp": -1.6,
+    "nyero_piac%": 0
    },
    {
     "minta": "3 vagy több emelkedő gyertya ÉS a gyertya tetején zárt",
@@ -3426,7 +3047,8 @@
     "talalat%": 48.4,
     "alap%": 48.9,
     "brutto_bp": -3.3,
-    "netto_bp": -6.5
+    "netto_bp": -6.5,
+    "nyero_piac%": 0
    }
   ],
   "modell": [
@@ -3688,7 +3310,8 @@
     "talalat%": 54.9,
     "alap%": 51.1,
     "brutto_bp": 1.6,
-    "netto_bp": -0.4
+    "netto_bp": -0.4,
+    "nyero_piac%": 31
    },
    {
     "minta": "emelkedés 60 óra alatt ÉS 3 vagy több eső gyertya",
@@ -3700,7 +3323,8 @@
     "talalat%": 53.1,
     "alap%": 51.1,
     "brutto_bp": 0.5,
-    "netto_bp": -1.6
+    "netto_bp": -1.6,
+    "nyero_piac%": 12
    },
    {
     "minta": "esés 250 óra alatt ÉS a gyertya tetején zárt",
@@ -3712,7 +3336,8 @@
     "talalat%": 49.5,
     "alap%": 48.2,
     "brutto_bp": 0.3,
-    "netto_bp": -1.7
+    "netto_bp": -1.7,
+    "nyero_piac%": 12
    },
    {
     "minta": "emelkedés 250 óra alatt ÉS 3 vagy több eső gyertya",
@@ -3724,7 +3349,8 @@
     "talalat%": 52.1,
     "alap%": 51.1,
     "brutto_bp": -0.3,
-    "netto_bp": -2.4
+    "netto_bp": -2.4,
+    "nyero_piac%": 0
    },
    {
     "minta": "a 200-as átlag fölött ÉS 3 vagy több eső gyertya",
@@ -3736,7 +3362,8 @@
     "talalat%": 52.3,
     "alap%": 51.1,
     "brutto_bp": 0.1,
-    "netto_bp": -2.0
+    "netto_bp": -2.0,
+    "nyero_piac%": 0
    },
    {
     "minta": "3 vagy több emelkedő gyertya ÉS a gyertya tetején zárt",
@@ -3748,7 +3375,8 @@
     "talalat%": 50.3,
     "alap%": 48.2,
     "brutto_bp": -0.0,
-    "netto_bp": -2.0
+    "netto_bp": -2.0,
+    "nyero_piac%": 6
    },
    {
     "minta": "emelkedés 60 óra alatt ÉS túladott (RSI2 < 10)",
@@ -3760,7 +3388,8 @@
     "talalat%": 54.1,
     "alap%": 51.4,
     "brutto_bp": 2.2,
-    "netto_bp": 0.2
+    "netto_bp": 0.2,
+    "nyero_piac%": 50
    }
   ],
   "modell": [

@@ -1,61 +1,41 @@
 
-######## D1: 139 piac, kihagyva: AUDHKD (745 jó gyertya, 0% mozdulatlan), AUDNOK (1146 jó gyertya, 0% mozdulatlan), AUDPLN (842 jó gyertya, 0% mozdulatlan), AUDTHB (437 jó gyertya, 0% mozdulatlan), AUDZAR (810 jó gyertya, 0% mozdulatlan), CADMXN (877 jó gyertya, 0% mozdulatlan), CADSGD (986 jó gyertya, 0% mozdulatlan), CHFSEK (984 jó gyertya, 0% mozdulatlan), DKKSEK (995 jó gyertya, 0% mozdulatlan), EURCNH (990 jó gyertya, 0% mozdulatlan), GBPCZK (991 jó gyertya, 0% mozdulatlan), GBPHKD (626 jó gyertya, 0% mozdulatlan), GBPTRY (985 jó gyertya, 0% mozdulatlan), MXNJPY (1189 jó gyertya, 0% mozdulatlan), NZDDKK (994 jó gyertya, 0% mozdulatlan), NZDHUF (1424 jó gyertya, 0% mozdulatlan), NZDSEK (993 jó gyertya, 0% mozdulatlan), PLNJPY (1118 jó gyertya, 0% mozdulatlan), SEKNOK (1125 jó gyertya, 0% mozdulatlan), SGDHKD (993 jó gyertya, 0% mozdulatlan), TRYJPY (1304 jó gyertya, 0% mozdulatlan), USDARS (1160 jó gyertya, 3% mozdulatlan), USDCLP (1936 jó gyertya, 8% mozdulatlan), USDCOP (941 jó gyertya, 0% mozdulatlan), USDILS (984 jó gyertya, 0% mozdulatlan), NVDA (5851 jó gyertya, 7% mozdulatlan), USDINR (950 jó gyertya, 1% mozdulatlan), USDNGN (623 jó gyertya, 1% mozdulatlan), USDIDR (767 jó gyertya, 0% mozdulatlan), UK100 (568 jó gyertya, 1% mozdulatlan), US30M (1304 jó gyertya, 0% mozdulatlan), USTEC (782 jó gyertya, 0% mozdulatlan), CA60 (1293 jó gyertya, 2% mozdulatlan), NOR25 (1301 jó gyertya, 2% mozdulatlan), SA40 (1308 jó gyertya, 2% mozdulatlan), SE30 (1308 jó gyertya, 1% mozdulatlan), ALUMINIUM (921 jó gyertya, 0% mozdulatlan), COPPER (921 jó gyertya, 0% mozdulatlan), LEAD (921 jó gyertya, 0% mozdulatlan), NICKEL (921 jó gyertya, 0% mozdulatlan)
+######## D1: 139 piac, kihagyva: AUDHKD (745 jó gyertya, 0% mozdulatlan), AUDNOK (1146 jó gyertya, 0% mozdulatlan), AUDPLN (842 jó gyertya, 0% mozdulatlan), AUDTHB (437 jó gyertya, 0% mozdulatlan), AUDZAR (810 jó gyertya, 0% mozdulatlan), CADMXN (877 jó gyertya, 0% mozdulatlan), CADSGD (986 jó gyertya, 0% mozdulatlan), CHFSEK (984 jó gyertya, 0% mozdulatlan), DKKSEK (995 jó gyertya, 0% mozdulatlan), EURCNH (990 jó gyertya, 0% mozdulatlan), GBPCZK (991 jó gyertya, 0% mozdulatlan), GBPHKD (626 jó gyertya, 0% mozdulatlan), GBPTRY (985 jó gyertya, 0% mozdulatlan), MXNJPY (1189 jó gyertya, 0% mozdulatlan), NZDDKK (994 jó gyertya, 0% mozdulatlan), NZDHUF (1424 jó gyertya, 0% mozdulatlan), NZDSEK (993 jó gyertya, 0% mozdulatlan), PLNJPY (1118 jó gyertya, 0% mozdulatlan), SEKNOK (1125 jó gyertya, 0% mozdulatlan), SGDHKD (993 jó gyertya, 0% mozdulatlan), TRYJPY (1304 jó gyertya, 0% mozdulatlan), USDARS (1160 jó gyertya, 3% mozdulatlan), USDCLP (1936 jó gyertya, 8% mozdulatlan), USDCOP (970 jó gyertya, 1% mozdulatlan), USDILS (984 jó gyertya, 0% mozdulatlan), NVDA (5851 jó gyertya, 7% mozdulatlan), USDINR (950 jó gyertya, 1% mozdulatlan), USDNGN (623 jó gyertya, 1% mozdulatlan), USDIDR (767 jó gyertya, 0% mozdulatlan), UK100 (568 jó gyertya, 1% mozdulatlan), US30M (1304 jó gyertya, 0% mozdulatlan), USTEC (782 jó gyertya, 0% mozdulatlan), CA60 (1293 jó gyertya, 2% mozdulatlan), NOR25 (1301 jó gyertya, 2% mozdulatlan), SA40 (1308 jó gyertya, 2% mozdulatlan), SE30 (1308 jó gyertya, 1% mozdulatlan), ALUMINIUM (921 jó gyertya, 0% mozdulatlan), COPPER (921 jó gyertya, 0% mozdulatlan), LEAD (921 jó gyertya, 0% mozdulatlan), NICKEL (921 jó gyertya, 0% mozdulatlan)
 
-=== D1 deviza-egzotikus | 55 piac | keresés 1998-04-15-tól, megerősítés 2022-06-03-tól, záróvizsga 2024-08-21-tól 2026-12-24-ig ===
-kipróbált minta: 1632 | keresésen átment: 42 | megerősítésen is: 36 | ugyanez értelmetlen (eltolt) adaton átlagosan: 0.0 (legtöbb: 0) | záróvizsgán és költség után is nyerő: 21
-  a 200-as átlag alatt ÉS csütörtök zárása után -> le 1 napn belül: 63.9% (alap 50.5%), 2870 eset, nettó 4.5 bp, t 5.5
-  az 50-es átlag alatt ÉS csütörtök zárása után -> le 1 napn belül: 62.7% (alap 50.5%), 2770 eset, nettó 1.4 bp, t 5.4
-  túladott (RSI2 < 10) ÉS péntek zárása után -> fel 1 napn belül: 63.4% (alap 49.3%), 733 eset, nettó 8.3 bp, t 5.3
-  3 vagy több eső gyertya ÉS péntek zárása után -> fel 1 napn belül: 62.5% (alap 49.3%), 675 eset, nettó 6.0 bp, t 5.3
-  átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után -> le 1 napn belül: 64.4% (alap 50.5%), 1484 eset, nettó 1.1 bp, t 5.3
-  a 200-as átlag alatt ÉS péntek zárása után -> fel 1 napn belül: 57.4% (alap 49.3%), 2985 eset, nettó 4.6 bp, t 5.2
-  az 50-es átlag alatt ÉS péntek zárása után -> fel 1 napn belül: 57.4% (alap 49.3%), 2869 eset, nettó 4.3 bp, t 5.2
-  átszúrta az előző mélypontot, de visszazárt ÉS péntek zárása után -> fel 1 napn belül: 58.0% (alap 49.3%), 1621 eset, nettó 2.9 bp, t 5.1
-  külső gyertya ÉS csütörtök zárása után -> le 1 napn belül: 65.7% (alap 50.5%), 792 eset, nettó 4.1 bp, t 5.0
-  péntek zárása után -> fel 1 napn belül: 57.9% (alap 49.3%), 5293 eset, nettó 1.6 bp, t 5.0
-  külső gyertya ÉS péntek zárása után -> fel 1 napn belül: 57.8% (alap 49.3%), 714 eset, nettó 7.1 bp, t 4.8
-  a gyertya alján zárt ÉS péntek zárása után -> fel 1 napn belül: 59.9% (alap 49.3%), 1065 eset, nettó 5.9 bp, t 4.3
-  esés 60 nap alatt ÉS péntek zárása után -> fel 1 napn belül: 56.5% (alap 49.3%), 1673 eset, nettó 3.7 bp, t 3.9
-  esés 250 nap alatt ÉS csütörtök zárása után -> le 1 napn belül: 62.3% (alap 50.5%), 1766 eset, nettó 4.1 bp, t 3.9
-  átszúrta az előző csúcsot, de visszazárt ÉS péntek zárása után -> fel 1 napn belül: 58.6% (alap 49.3%), 1535 eset, nettó 3.3 bp, t 3.8
-  tanuló algoritmus, 1 nap: 24974 jelzés, 58.7% találat, bruttó 10.0 bp, nettó 1.4 bp, t 11.1
-  tanuló algoritmus, 5 nap: 24934 jelzés, 49.5% találat, bruttó 0.8 bp, nettó -8.9 bp, t -0.9
-  tanuló algoritmus, 20 nap: 24764 jelzés, 48.0% találat, bruttó -0.1 bp, nettó -14.9 bp, t -1.3
-  MOST AKTÍV: EURHKD le (a 200-as átlag alatt ÉS csütörtök zárása után, 1 nap); EURNOK le (a 200-as átlag alatt ÉS csütörtök zárása után, 1 nap); EURSGD le (a 200-as átlag alatt ÉS csütörtök zárása után, 1 nap); GBPNOK le (a 200-as átlag alatt ÉS csütörtök zárása után, 1 nap); GBPSGD le (a 200-as átlag alatt ÉS csütörtök zárása után, 1 nap); NZDSGD le (a 200-as átlag alatt ÉS csütörtök zárása után, 1 nap); USDCNH le (a 200-as átlag alatt ÉS csütörtök zárása után, 1 nap); USDHKD le (a 200-as átlag alatt ÉS csütörtök zárása után, 1 nap); USDRMB le (a 200-as átlag alatt ÉS csütörtök zárása után, 1 nap); EURHKD le (az 50-es átlag alatt ÉS csütörtök zárása után, 1 nap); EURHUF le (az 50-es átlag alatt ÉS csütörtök zárása után, 1 nap); EURSGD le (az 50-es átlag alatt ÉS csütörtök zárása után, 1 nap); GBPDKK le (az 50-es átlag alatt ÉS csütörtök zárása után, 1 nap); GBPHUF le (az 50-es átlag alatt ÉS csütörtök zárása után, 1 nap); GBPPLN le (az 50-es átlag alatt ÉS csütörtök zárása után, 1 nap); GBPSGD le (az 50-es átlag alatt ÉS csütörtök zárása után, 1 nap); NZDSGD le (az 50-es átlag alatt ÉS csütörtök zárása után, 1 nap); USDHKD le (az 50-es átlag alatt ÉS csütörtök zárása után, 1 nap); EURDKK le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); EURHKD le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); EURSEK le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); EURSGD le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); GBPDKK le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); GBPMXN le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); GBPSEK le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); GBPSGD le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); GBPZAR le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); NOKSEK le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); NZDSGD le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap); USDDKK le (átszúrta az előző mélypontot, de visszazárt ÉS csütörtök zárása után, 1 nap)
+=== D1 deviza-egzotikus | 55 piac | keresés 1998-04-15-tól, megerősítés 2022-06-24-tól, záróvizsga 2024-09-02-tól 2026-12-24-ig ===
+kipróbált minta: 1635 | keresésen átment: 41 | megerősítésen is: 38 | ugyanez értelmetlen (eltolt) adaton átlagosan: 0.0 (legtöbb: 0) | záróvizsgán és költség után is nyerő: 0
+  tanuló algoritmus, 1 nap: 25223 jelzés, 58.5% találat, bruttó 9.6 bp, nettó -35.3 bp, t 11.1
+  tanuló algoritmus, 5 nap: 25181 jelzés, 49.3% találat, bruttó -3.2 bp, nettó -39.1 bp, t -1.0
+  tanuló algoritmus, 20 nap: 25014 jelzés, 48.0% találat, bruttó -4.9 bp, nettó -45.8 bp, t -1.3
 
 === D1 deviza-fo | 28 piac | keresés 1996-02-21-tól, megerősítés 2017-12-11-tól, záróvizsga 2022-07-05-tól 2026-12-24-ig ===
 kipróbált minta: 1641 | keresésen átment: 0 | megerősítésen is: 0 | ugyanez értelmetlen (eltolt) adaton átlagosan: 0.0 (legtöbb: 0) | záróvizsgán és költség után is nyerő: 0
-  tanuló algoritmus, 1 nap: 24865 jelzés, 53.5% találat, bruttó 4.2 bp, nettó 1.6 bp, t 6.2
-  tanuló algoritmus, 5 nap: 24843 jelzés, 49.1% találat, bruttó -4.6 bp, nettó -8.7 bp, t -1.2
-  tanuló algoritmus, 20 nap: 24763 jelzés, 47.9% találat, bruttó -12.6 bp, nettó -21.2 bp, t -0.8
+  tanuló algoritmus, 1 nap: 24865 jelzés, 53.5% találat, bruttó 4.2 bp, nettó -3.9 bp, t 6.2
+  tanuló algoritmus, 5 nap: 24843 jelzés, 49.1% találat, bruttó -4.6 bp, nettó -13.0 bp, t -1.2
+  tanuló algoritmus, 20 nap: 24763 jelzés, 47.9% találat, bruttó -12.6 bp, nettó -25.5 bp, t -0.8
 
 === D1 index | 19 piac | keresés 2010-08-20-tól, megerősítés 2022-06-13-tól, záróvizsga 2024-04-05-tól 2026-12-23-ig ===
 kipróbált minta: 1521 | keresésen átment: 12 | megerősítésen is: 0 | ugyanez értelmetlen (eltolt) adaton átlagosan: 0.0 (legtöbb: 0) | záróvizsgán és költség után is nyerő: 0
-  tanuló algoritmus, 1 nap: 7027 jelzés, 49.5% találat, bruttó 0.2 bp, nettó -2.9 bp, t 0.5
-  tanuló algoritmus, 5 nap: 7012 jelzés, 52.1% találat, bruttó 4.1 bp, nettó -1.5 bp, t 0.2
-  tanuló algoritmus, 20 nap: 6956 jelzés, 57.2% találat, bruttó 124.4 bp, nettó 109.6 bp, t 1.6
+  tanuló algoritmus, 1 nap: 7027 jelzés, 49.5% találat, bruttó 0.2 bp, nettó -4.2 bp, t 0.5
+  tanuló algoritmus, 5 nap: 7012 jelzés, 52.1% találat, bruttó 4.1 bp, nettó -2.8 bp, t 0.2
+  tanuló algoritmus, 20 nap: 6956 jelzés, 57.2% találat, bruttó 124.4 bp, nettó 108.3 bp, t 1.6
 
 === D1 nemesfem | 7 piac | keresés 2004-06-11-tól, megerősítés 2021-10-28-tól, záróvizsga 2024-05-27-tól 2026-12-24-ig ===
 kipróbált minta: 1341 | keresésen átment: 1 | megerősítésen is: 0 | ugyanez értelmetlen (eltolt) adaton átlagosan: 0.0 (legtöbb: 0) | záróvizsgán és költség után is nyerő: 0
-  tanuló algoritmus, 1 nap: 3729 jelzés, 51.1% találat, bruttó -0.6 bp, nettó -7.2 bp, t 1.1
-  tanuló algoritmus, 5 nap: 3724 jelzés, 51.1% találat, bruttó 8.9 bp, nettó 1.8 bp, t 0.7
-  tanuló algoritmus, 20 nap: 3703 jelzés, 48.2% találat, bruttó 6.4 bp, nettó -2.4 bp, t -0.3
+  tanuló algoritmus, 1 nap: 3729 jelzés, 51.1% találat, bruttó -0.6 bp, nettó -8.9 bp, t 1.1
+  tanuló algoritmus, 5 nap: 3724 jelzés, 51.1% találat, bruttó 8.9 bp, nettó 0.3 bp, t 0.7
+  tanuló algoritmus, 20 nap: 3703 jelzés, 48.2% találat, bruttó 6.4 bp, nettó -3.9 bp, t -0.3
 
 === D1 reszveny | 30 piac | keresés 2003-09-10-tól, megerősítés 2018-01-25-tól, záróvizsga 2022-06-29-tól 2026-12-23-ig ===
 kipróbált minta: 1638 | keresésen átment: 34 | megerősítésen is: 1 | ugyanez értelmetlen (eltolt) adaton átlagosan: 0.0 (legtöbb: 0) | záróvizsgán és költség után is nyerő: 0
-  tanuló algoritmus, 1 nap: 20356 jelzés, 49.5% találat, bruttó 5.2 bp, nettó -1.9 bp, t 1.2
-  tanuló algoritmus, 5 nap: 20332 jelzés, 50.4% találat, bruttó 11.3 bp, nettó 7.2 bp, t 1.0
-  tanuló algoritmus, 20 nap: 20243 jelzés, 49.1% találat, bruttó 19.5 bp, nettó 14.8 bp, t 0.4
+  tanuló algoritmus, 1 nap: 20356 jelzés, 49.5% találat, bruttó 5.2 bp, nettó -5.6 bp, t 1.2
+  tanuló algoritmus, 5 nap: 20332 jelzés, 50.4% találat, bruttó 11.3 bp, nettó 3.5 bp, t 1.0
+  tanuló algoritmus, 20 nap: 20243 jelzés, 49.1% találat, bruttó 19.5 bp, nettó 11.1 bp, t 0.4
 
-=== D1 MINDEN piac | 139 piac | keresés 1996-02-21-tól, megerősítés 2020-06-08-tól, záróvizsga 2023-08-16-tól 2026-12-24-ig ===
-kipróbált minta: 1698 | keresésen átment: 4 | megerősítésen is: 3 | ugyanez értelmetlen (eltolt) adaton átlagosan: 0.1 (legtöbb: 1) | záróvizsgán és költség után is nyerő: 3
-  3 vagy több eső gyertya ÉS péntek zárása után -> fel 1 napn belül: 60.5% (alap 51.1%), 2443 eset, nettó 38.4 bp, t 6.2
-  a gyertya alján zárt ÉS péntek zárása után -> fel 1 napn belül: 57.9% (alap 51.1%), 3692 eset, nettó 57.1 bp, t 5.7
-  túladott (RSI2 < 10) ÉS péntek zárása után -> fel 1 napn belül: 61.7% (alap 51.1%), 2763 eset, nettó 81.2 bp, t 5.6
-  tanuló algoritmus, 1 nap: 88637 jelzés, 53.1% találat, bruttó 5.5 bp, nettó -1.6 bp, t 7.1
-  tanuló algoritmus, 5 nap: 88526 jelzés, 51.1% találat, bruttó 4.4 bp, nettó -1.3 bp, t 0.5
-  tanuló algoritmus, 20 nap: 88109 jelzés, 50.0% találat, bruttó -2.5 bp, nettó -11.5 bp, t -1.3
-  MOST AKTÍV: EURRUB fel (a gyertya alján zárt ÉS péntek zárása után, 1 nap); USDRUR fel (a gyertya alján zárt ÉS péntek zárása után, 1 nap)
+=== D1 MINDEN piac | 139 piac | keresés 1996-02-21-tól, megerősítés 2020-06-17-tól, záróvizsga 2023-08-23-tól 2026-12-24-ig ===
+kipróbált minta: 1698 | keresésen átment: 3 | megerősítésen is: 3 | ugyanez értelmetlen (eltolt) adaton átlagosan: 0.1 (legtöbb: 1) | záróvizsgán és költség után is nyerő: 0
+  tanuló algoritmus, 1 nap: 88889 jelzés, 53.1% találat, bruttó 5.6 bp, nettó -13.4 bp, t 7.0
+  tanuló algoritmus, 5 nap: 88777 jelzés, 51.1% találat, bruttó 2.7 bp, nettó -12.2 bp, t 0.5
+  tanuló algoritmus, 20 nap: 88359 jelzés, 50.0% találat, bruttó -4.2 bp, nettó -21.7 bp, t -1.3
 
 === D1 MELYIK PIAC KÖVETI A MÁSIKAT | 20 vezető ===
 kipróbált kapcsolat: 11388 | keresésen átment: 3 | megerősítésen is: 0 | értelmetlen adaton átlagosan: 0.0 (legtöbb: 0) | záróvizsgán, költség után nyerő: 0
