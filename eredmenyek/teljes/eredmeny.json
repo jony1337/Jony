@@ -1,0 +1,3548 @@
+{
+ "D1": {
+  "deviza-egzotikus": {
+   "sima tartás (long)": {
+    "evek": 27.7,
+    "sharpe": 0.43,
+    "t": 2.2,
+    "hozam10": 3.9,
+    "dd10": 40.8,
+    "nyers_szoras": 11.4,
+    "sharpe_1fele": -0.28,
+    "sharpe_2fele": 0.72,
+    "sharpe_swap_nelkul": 0.53
+   },
+   "200 napos szűrő (long)": {
+    "evek": 27.7,
+    "sharpe": 0.4,
+    "t": 2.1,
+    "hozam10": 3.6,
+    "dd10": 18.2,
+    "nyers_szoras": 6.7,
+    "sharpe_1fele": 0.29,
+    "sharpe_2fele": 0.47,
+    "sharpe_swap_nelkul": 0.48
+   },
+   "trendkövetés 1/3/12 hó (long+short)": {
+    "evek": 27.6,
+    "sharpe": 0.09,
+    "t": 0.5,
+    "hozam10": 0.4,
+    "dd10": 47.1,
+    "nyers_szoras": 6.5,
+    "sharpe_1fele": 0.53,
+    "sharpe_2fele": -0.18,
+    "sharpe_swap_nelkul": 0.19
+   },
+   "  ebből csak a long oldal": {
+    "evek": 27.6,
+    "sharpe": 0.35,
+    "t": 1.8,
+    "hozam10": 3.1,
+    "dd10": 31.2,
+    "nyers_szoras": 4.0,
+    "sharpe_1fele": 0.11,
+    "sharpe_2fele": 0.59,
+    "sharpe_swap_nelkul": 0.44
+   },
+   "  ebből csak a short oldal": {
+    "evek": 27.4,
+    "sharpe": -0.17,
+    "t": -0.9,
+    "hozam10": -2.2,
+    "dd10": 71.3,
+    "nyers_szoras": 5.0,
+    "sharpe_1fele": 0.66,
+    "sharpe_2fele": -0.65,
+    "sharpe_swap_nelkul": -0.11
+   },
+   "visszaesés vétele emelkedő trendben": {
+    "evek": 27.6,
+    "sharpe": 0.21,
+    "t": 1.1,
+    "hozam10": 1.7,
+    "dd10": 14.0,
+    "nyers_szoras": 4.3,
+    "sharpe_1fele": 0.05,
+    "sharpe_2fele": 0.31,
+    "sharpe_swap_nelkul": 0.23
+   },
+   "felpattanás shortolása eső trendben": {
+    "evek": 27.2,
+    "sharpe": -0.21,
+    "t": -1.1,
+    "hozam10": -2.7,
+    "dd10": 63.9,
+    "nyers_szoras": 3.8,
+    "sharpe_1fele": 0.16,
+    "sharpe_2fele": -0.39,
+    "sharpe_swap_nelkul": -0.19
+   },
+   "hónapforduló (long)": {
+    "evek": 27.7,
+    "sharpe": -0.22,
+    "t": -1.2,
+    "hozam10": -2.7,
+    "dd10": 61.8,
+    "nyers_szoras": 4.4,
+    "sharpe_1fele": -0.6,
+    "sharpe_2fele": -0.03,
+    "sharpe_swap_nelkul": -0.18
+   }
+  },
+  "deviza-fo": {
+   "sima tartás (long)": {
+    "evek": 29.9,
+    "sharpe": 0.02,
+    "t": 0.1,
+    "hozam10": -0.3,
+    "dd10": 50.6,
+    "nyers_szoras": 3.9,
+    "sharpe_1fele": 0.03,
+    "sharpe_2fele": 0.02,
+    "sharpe_swap_nelkul": 0.06
+   },
+   "200 napos szűrő (long)": {
+    "evek": 29.8,
+    "sharpe": 0.01,
+    "t": 0.1,
+    "hozam10": -0.4,
+    "dd10": 49.7,
+    "nyers_szoras": 3.1,
+    "sharpe_1fele": 0.27,
+    "sharpe_2fele": -0.25,
+    "sharpe_swap_nelkul": 0.04
+   },
+   "trendkövetés 1/3/12 hó (long+short)": {
+    "evek": 29.8,
+    "sharpe": -0.13,
+    "t": -0.7,
+    "hozam10": -1.8,
+    "dd10": 59.3,
+    "nyers_szoras": 4.0,
+    "sharpe_1fele": 0.21,
+    "sharpe_2fele": -0.49,
+    "sharpe_swap_nelkul": 0.04
+   },
+   "  ebből csak a long oldal": {
+    "evek": 29.8,
+    "sharpe": 0.06,
+    "t": 0.3,
+    "hozam10": 0.1,
+    "dd10": 48.4,
+    "nyers_szoras": 2.4,
+    "sharpe_1fele": 0.29,
+    "sharpe_2fele": -0.18,
+    "sharpe_swap_nelkul": 0.08
+   },
+   "  ebből csak a short oldal": {
+    "evek": 29.7,
+    "sharpe": -0.26,
+    "t": -1.4,
+    "hozam10": -3.1,
+    "dd10": 69.2,
+    "nyers_szoras": 2.5,
+    "sharpe_1fele": 0.13,
+    "sharpe_2fele": -0.68,
+    "sharpe_swap_nelkul": -0.02
+   },
+   "visszaesés vétele emelkedő trendben": {
+    "evek": 29.8,
+    "sharpe": 0.08,
+    "t": 0.5,
+    "hozam10": 0.3,
+    "dd10": 35.7,
+    "nyers_szoras": 1.2,
+    "sharpe_1fele": 0.11,
+    "sharpe_2fele": 0.06,
+    "sharpe_swap_nelkul": 0.1
+   },
+   "felpattanás shortolása eső trendben": {
+    "evek": 29.9,
+    "sharpe": -0.09,
+    "t": -0.5,
+    "hozam10": -1.4,
+    "dd10": 57.3,
+    "nyers_szoras": 1.1,
+    "sharpe_1fele": 0.13,
+    "sharpe_2fele": -0.29,
+    "sharpe_swap_nelkul": 0.07
+   },
+   "hónapforduló (long)": {
+    "evek": 29.8,
+    "sharpe": -0.25,
+    "t": -1.3,
+    "hozam10": -2.9,
+    "dd10": 60.3,
+    "nyers_szoras": 1.6,
+    "sharpe_1fele": -0.16,
+    "sharpe_2fele": -0.33,
+    "sharpe_swap_nelkul": -0.23
+   }
+  },
+  "index": {
+   "sima tartás (long)": {
+    "evek": 15.3,
+    "sharpe": 0.45,
+    "t": 1.8,
+    "hozam10": 4.1,
+    "dd10": 22.7,
+    "nyers_szoras": 8.0,
+    "sharpe_1fele": 0.46,
+    "sharpe_2fele": 0.45,
+    "sharpe_swap_nelkul": 0.57
+   },
+   "200 napos szűrő (long)": {
+    "evek": 14.8,
+    "sharpe": 0.41,
+    "t": 1.6,
+    "hozam10": 3.7,
+    "dd10": 22.3,
+    "nyers_szoras": 6.1,
+    "sharpe_1fele": 0.4,
+    "sharpe_2fele": 0.42,
+    "sharpe_swap_nelkul": 0.52
+   },
+   "trendkövetés 1/3/12 hó (long+short)": {
+    "evek": 15.3,
+    "sharpe": -0.19,
+    "t": -0.8,
+    "hozam10": -2.4,
+    "dd10": 46.0,
+    "nyers_szoras": 4.8,
+    "sharpe_1fele": -0.27,
+    "sharpe_2fele": -0.11,
+    "sharpe_swap_nelkul": -0.07
+   },
+   "  ebből csak a long oldal": {
+    "evek": 14.8,
+    "sharpe": 0.23,
+    "t": 0.9,
+    "hozam10": 1.8,
+    "dd10": 23.8,
+    "nyers_szoras": 4.5,
+    "sharpe_1fele": 0.1,
+    "sharpe_2fele": 0.37,
+    "sharpe_swap_nelkul": 0.33
+   },
+   "  ebből csak a short oldal": {
+    "evek": 15.3,
+    "sharpe": -0.76,
+    "t": -3.0,
+    "hozam10": -7.7,
+    "dd10": 75.8,
+    "nyers_szoras": 2.6,
+    "sharpe_1fele": -0.6,
+    "sharpe_2fele": -0.93,
+    "sharpe_swap_nelkul": -0.7
+   },
+   "visszaesés vétele emelkedő trendben": {
+    "evek": 14.6,
+    "sharpe": 0.38,
+    "t": 1.4,
+    "hozam10": 3.3,
+    "dd10": 26.0,
+    "nyers_szoras": 2.7,
+    "sharpe_1fele": 0.26,
+    "sharpe_2fele": 0.5,
+    "sharpe_swap_nelkul": 0.42
+   },
+   "felpattanás shortolása eső trendben": {
+    "evek": 15.2,
+    "sharpe": -0.33,
+    "t": -1.3,
+    "hozam10": -3.7,
+    "dd10": 48.7,
+    "nyers_szoras": 1.1,
+    "sharpe_1fele": -0.4,
+    "sharpe_2fele": -0.24,
+    "sharpe_swap_nelkul": -0.29
+   },
+   "hónapforduló (long)": {
+    "evek": 15.3,
+    "sharpe": 0.15,
+    "t": 0.6,
+    "hozam10": 1.0,
+    "dd10": 33.9,
+    "nyers_szoras": 3.4,
+    "sharpe_1fele": -0.31,
+    "sharpe_2fele": 0.64,
+    "sharpe_swap_nelkul": 0.2
+   }
+  },
+  "nemesfem": {
+   "sima tartás (long)": {
+    "evek": 21.5,
+    "sharpe": 0.7,
+    "t": 3.2,
+    "hozam10": 6.7,
+    "dd10": 26.2,
+    "nyers_szoras": 9.5,
+    "sharpe_1fele": 0.66,
+    "sharpe_2fele": 0.75,
+    "sharpe_swap_nelkul": 0.75
+   },
+   "200 napos szűrő (long)": {
+    "evek": 21.5,
+    "sharpe": 0.76,
+    "t": 3.5,
+    "hozam10": 7.4,
+    "dd10": 25.8,
+    "nyers_szoras": 7.6,
+    "sharpe_1fele": 1.03,
+    "sharpe_2fele": 0.54,
+    "sharpe_swap_nelkul": 0.81
+   },
+   "trendkövetés 1/3/12 hó (long+short)": {
+    "evek": 21.5,
+    "sharpe": 0.39,
+    "t": 1.8,
+    "hozam10": 3.5,
+    "dd10": 45.1,
+    "nyers_szoras": 7.0,
+    "sharpe_1fele": 0.59,
+    "sharpe_2fele": 0.19,
+    "sharpe_swap_nelkul": 0.42
+   },
+   "  ebből csak a long oldal": {
+    "evek": 21.5,
+    "sharpe": 0.63,
+    "t": 2.9,
+    "hozam10": 6.0,
+    "dd10": 35.5,
+    "nyers_szoras": 6.2,
+    "sharpe_1fele": 0.84,
+    "sharpe_2fele": 0.46,
+    "sharpe_swap_nelkul": 0.67
+   },
+   "  ebből csak a short oldal": {
+    "evek": 20.3,
+    "sharpe": -0.36,
+    "t": -1.6,
+    "hozam10": -4.0,
+    "dd10": 61.7,
+    "nyers_szoras": 3.6,
+    "sharpe_1fele": -0.26,
+    "sharpe_2fele": -0.5,
+    "sharpe_swap_nelkul": -0.35
+   },
+   "visszaesés vétele emelkedő trendben": {
+    "evek": 21.5,
+    "sharpe": 0.3,
+    "t": 1.4,
+    "hozam10": 2.6,
+    "dd10": 27.5,
+    "nyers_szoras": 2.8,
+    "sharpe_1fele": 0.51,
+    "sharpe_2fele": 0.09,
+    "sharpe_swap_nelkul": 0.32
+   },
+   "felpattanás shortolása eső trendben": {
+    "evek": 20.2,
+    "sharpe": -0.34,
+    "t": -1.5,
+    "hozam10": -3.8,
+    "dd10": 65.2,
+    "nyers_szoras": 1.7,
+    "sharpe_1fele": -0.29,
+    "sharpe_2fele": -0.44,
+    "sharpe_swap_nelkul": -0.34
+   },
+   "hónapforduló (long)": {
+    "evek": 21.5,
+    "sharpe": 0.39,
+    "t": 1.8,
+    "hozam10": 3.4,
+    "dd10": 28.8,
+    "nyers_szoras": 4.3,
+    "sharpe_1fele": 0.33,
+    "sharpe_2fele": 0.44,
+    "sharpe_swap_nelkul": 0.41
+   }
+  },
+  "reszveny": {
+   "sima tartás (long)": {
+    "evek": 22.3,
+    "sharpe": 0.9,
+    "t": 4.2,
+    "hozam10": 8.8,
+    "dd10": 18.8,
+    "nyers_szoras": 6.5,
+    "sharpe_1fele": 0.95,
+    "sharpe_2fele": 0.85,
+    "sharpe_swap_nelkul": 0.9
+   },
+   "200 napos szűrő (long)": {
+    "evek": 22.3,
+    "sharpe": 0.82,
+    "t": 3.9,
+    "hozam10": 8.0,
+    "dd10": 16.0,
+    "nyers_szoras": 4.4,
+    "sharpe_1fele": 0.77,
+    "sharpe_2fele": 0.87,
+    "sharpe_swap_nelkul": 0.82
+   },
+   "trendkövetés 1/3/12 hó (long+short)": {
+    "evek": 22.2,
+    "sharpe": 0.2,
+    "t": 0.9,
+    "hozam10": 1.5,
+    "dd10": 27.5,
+    "nyers_szoras": 3.3,
+    "sharpe_1fele": 0.28,
+    "sharpe_2fele": 0.11,
+    "sharpe_swap_nelkul": 0.2
+   },
+   "  ebből csak a long oldal": {
+    "evek": 22.2,
+    "sharpe": 0.71,
+    "t": 3.4,
+    "hozam10": 6.9,
+    "dd10": 15.7,
+    "nyers_szoras": 3.2,
+    "sharpe_1fele": 0.73,
+    "sharpe_2fele": 0.7,
+    "sharpe_swap_nelkul": 0.71
+   },
+   "  ebből csak a short oldal": {
+    "evek": 22.2,
+    "sharpe": -0.74,
+    "t": -3.5,
+    "hozam10": -7.6,
+    "dd10": 83.1,
+    "nyers_szoras": 2.2,
+    "sharpe_1fele": -0.53,
+    "sharpe_2fele": -0.98,
+    "sharpe_swap_nelkul": -0.74
+   },
+   "visszaesés vétele emelkedő trendben": {
+    "evek": 22.3,
+    "sharpe": 0.73,
+    "t": 3.4,
+    "hozam10": 7.0,
+    "dd10": 23.7,
+    "nyers_szoras": 1.5,
+    "sharpe_1fele": 1.04,
+    "sharpe_2fele": 0.46,
+    "sharpe_swap_nelkul": 0.73
+   },
+   "felpattanás shortolása eső trendben": {
+    "evek": 22.3,
+    "sharpe": 0.2,
+    "t": 1.0,
+    "hozam10": 1.5,
+    "dd10": 28.3,
+    "nyers_szoras": 0.8,
+    "sharpe_1fele": 0.37,
+    "sharpe_2fele": 0.02,
+    "sharpe_swap_nelkul": 0.2
+   },
+   "hónapforduló (long)": {
+    "evek": 22.2,
+    "sharpe": 0.39,
+    "t": 1.9,
+    "hozam10": 3.5,
+    "dd10": 32.6,
+    "nyers_szoras": 2.8,
+    "sharpe_1fele": 0.3,
+    "sharpe_2fele": 0.49,
+    "sharpe_swap_nelkul": 0.39
+   }
+  },
+  "MIND, egzotikus deviza és részvény nélkül": {
+   "sima tartás (long)": {
+    "evek": 29.9,
+    "sharpe": 0.27,
+    "t": 1.5,
+    "hozam10": 2.2,
+    "dd10": 34.1,
+    "nyers_szoras": 4.0,
+    "sharpe_1fele": 0.1,
+    "sharpe_2fele": 0.44,
+    "sharpe_swap_nelkul": 0.33
+   },
+   "200 napos szűrő (long)": {
+    "evek": 29.8,
+    "sharpe": 0.31,
+    "t": 1.7,
+    "hozam10": 2.6,
+    "dd10": 29.3,
+    "nyers_szoras": 3.1,
+    "sharpe_1fele": 0.39,
+    "sharpe_2fele": 0.22,
+    "sharpe_swap_nelkul": 0.35
+   },
+   "trendkövetés 1/3/12 hó (long+short)": {
+    "evek": 29.8,
+    "sharpe": -0.02,
+    "t": -0.1,
+    "hozam10": -0.7,
+    "dd10": 54.9,
+    "nyers_szoras": 3.6,
+    "sharpe_1fele": 0.3,
+    "sharpe_2fele": -0.36,
+    "sharpe_swap_nelkul": 0.13
+   },
+   "  ebből csak a long oldal": {
+    "evek": 29.8,
+    "sharpe": 0.28,
+    "t": 1.6,
+    "hozam10": 2.4,
+    "dd10": 31.6,
+    "nyers_szoras": 2.4,
+    "sharpe_1fele": 0.43,
+    "sharpe_2fele": 0.13,
+    "sharpe_swap_nelkul": 0.32
+   },
+   "  ebből csak a short oldal": {
+    "evek": 29.7,
+    "sharpe": -0.33,
+    "t": -1.8,
+    "hozam10": -3.8,
+    "dd10": 76.0,
+    "nyers_szoras": 2.3,
+    "sharpe_1fele": 0.06,
+    "sharpe_2fele": -0.74,
+    "sharpe_swap_nelkul": -0.13
+   },
+   "visszaesés vétele emelkedő trendben": {
+    "evek": 29.8,
+    "sharpe": 0.22,
+    "t": 1.2,
+    "hozam10": 1.8,
+    "dd10": 26.0,
+    "nyers_szoras": 1.2,
+    "sharpe_1fele": 0.16,
+    "sharpe_2fele": 0.3,
+    "sharpe_swap_nelkul": 0.25
+   },
+   "felpattanás shortolása eső trendben": {
+    "evek": 29.9,
+    "sharpe": -0.13,
+    "t": -0.7,
+    "hozam10": -1.8,
+    "dd10": 62.5,
+    "nyers_szoras": 0.9,
+    "sharpe_1fele": 0.23,
+    "sharpe_2fele": -0.51,
+    "sharpe_swap_nelkul": 0.0
+   },
+   "hónapforduló (long)": {
+    "evek": 29.8,
+    "sharpe": -0.05,
+    "t": -0.3,
+    "hozam10": -1.0,
+    "dd10": 44.3,
+    "nyers_szoras": 1.6,
+    "sharpe_1fele": -0.09,
+    "sharpe_2fele": -0.02,
+    "sharpe_swap_nelkul": -0.03
+   }
+  }
+ },
+ "gorbek": {
+  "deviza-egzotikus 5 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 4296,
+    "tobblet_szoras": -0.002,
+    "t": -0.0,
+    "nyero%": 47,
+    "netto_bp": 2.2
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 2672,
+    "tobblet_szoras": -0.096,
+    "t": -1.5,
+    "nyero%": 49,
+    "netto_bp": -2.9
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 1296,
+    "tobblet_szoras": -0.095,
+    "t": -0.7,
+    "nyero%": 49,
+    "netto_bp": -9.8
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 1296,
+    "tobblet_szoras": 0.095,
+    "t": 0.7,
+    "nyero%": 47,
+    "netto_bp": -4.7
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 3868,
+    "tobblet_szoras": -0.083,
+    "t": -0.4,
+    "nyero%": 44,
+    "netto_bp": -43.1
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 2011,
+    "tobblet_szoras": -0.052,
+    "t": -0.6,
+    "nyero%": 47,
+    "netto_bp": -9.2
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 686,
+    "tobblet_szoras": 0.063,
+    "t": 0.5,
+    "nyero%": 51,
+    "netto_bp": 12.8
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 435,
+    "tobblet_szoras": 0.142,
+    "t": 0.9,
+    "nyero%": 49,
+    "netto_bp": 4.4
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 726,
+    "tobblet_szoras": 0.003,
+    "t": 0.0,
+    "nyero%": 46,
+    "netto_bp": -16.5
+   }
+  ],
+  "deviza-egzotikus 20 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 4238,
+    "tobblet_szoras": 0.026,
+    "t": 0.2,
+    "nyero%": 50,
+    "netto_bp": 30.7
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 2672,
+    "tobblet_szoras": -0.024,
+    "t": -0.2,
+    "nyero%": 51,
+    "netto_bp": 15.6
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 1276,
+    "tobblet_szoras": -0.209,
+    "t": -0.8,
+    "nyero%": 46,
+    "netto_bp": -45.9
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 1276,
+    "tobblet_szoras": 0.209,
+    "t": 0.8,
+    "nyero%": 51,
+    "netto_bp": 32.1
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 3846,
+    "tobblet_szoras": -0.018,
+    "t": -0.1,
+    "nyero%": 46,
+    "netto_bp": -46.6
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 2003,
+    "tobblet_szoras": -0.111,
+    "t": -0.7,
+    "nyero%": 47,
+    "netto_bp": -27.3
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 686,
+    "tobblet_szoras": 0.195,
+    "t": 0.7,
+    "nyero%": 55,
+    "netto_bp": 54.9
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 435,
+    "tobblet_szoras": 0.073,
+    "t": 0.3,
+    "nyero%": 54,
+    "netto_bp": 39.7
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 726,
+    "tobblet_szoras": 0.017,
+    "t": 0.1,
+    "nyero%": 44,
+    "netto_bp": -42.8
+   }
+  ],
+  "deviza-fo 5 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 5311,
+    "tobblet_szoras": -0.015,
+    "t": -0.3,
+    "nyero%": 49,
+    "netto_bp": -3.7
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 2931,
+    "tobblet_szoras": 0.039,
+    "t": 0.7,
+    "nyero%": 52,
+    "netto_bp": 2.2
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 1216,
+    "tobblet_szoras": -0.016,
+    "t": -0.2,
+    "nyero%": 49,
+    "netto_bp": 3.3
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 1216,
+    "tobblet_szoras": 0.016,
+    "t": 0.2,
+    "nyero%": 50,
+    "netto_bp": -7.4
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 4892,
+    "tobblet_szoras": -0.005,
+    "t": -0.1,
+    "nyero%": 47,
+    "netto_bp": -14.1
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 3190,
+    "tobblet_szoras": 0.076,
+    "t": 1.5,
+    "nyero%": 53,
+    "netto_bp": 12.4
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 1187,
+    "tobblet_szoras": 0.047,
+    "t": 0.4,
+    "nyero%": 53,
+    "netto_bp": 26.1
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 750,
+    "tobblet_szoras": 0.023,
+    "t": 0.3,
+    "nyero%": 52,
+    "netto_bp": -1.1
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 474,
+    "tobblet_szoras": 0.063,
+    "t": 0.5,
+    "nyero%": 53,
+    "netto_bp": -0.2
+   }
+  ],
+  "deviza-fo 20 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 5288,
+    "tobblet_szoras": -0.044,
+    "t": -0.5,
+    "nyero%": 48,
+    "netto_bp": -4.7
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 2930,
+    "tobblet_szoras": 0.038,
+    "t": 0.4,
+    "nyero%": 54,
+    "netto_bp": 17.1
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 1214,
+    "tobblet_szoras": 0.086,
+    "t": 0.5,
+    "nyero%": 53,
+    "netto_bp": 8.2
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 1214,
+    "tobblet_szoras": -0.086,
+    "t": -0.5,
+    "nyero%": 47,
+    "netto_bp": -12.3
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 4853,
+    "tobblet_szoras": -0.025,
+    "t": -0.3,
+    "nyero%": 46,
+    "netto_bp": -21.6
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 3190,
+    "tobblet_szoras": 0.091,
+    "t": 0.9,
+    "nyero%": 53,
+    "netto_bp": 19.4
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 1183,
+    "tobblet_szoras": 0.116,
+    "t": 0.6,
+    "nyero%": 56,
+    "netto_bp": 57.0
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 748,
+    "tobblet_szoras": -0.023,
+    "t": -0.1,
+    "nyero%": 52,
+    "netto_bp": -4.1
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 474,
+    "tobblet_szoras": 0.097,
+    "t": 0.5,
+    "nyero%": 51,
+    "netto_bp": -11.3
+   }
+  ],
+  "index 5 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 2833,
+    "tobblet_szoras": 0.018,
+    "t": 0.3,
+    "nyero%": 55,
+    "netto_bp": 11.8
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 1065,
+    "tobblet_szoras": 0.08,
+    "t": 0.6,
+    "nyero%": 63,
+    "netto_bp": 63.5
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 431,
+    "tobblet_szoras": 0.028,
+    "t": 0.2,
+    "nyero%": 49,
+    "netto_bp": 9.8
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 431,
+    "tobblet_szoras": -0.028,
+    "t": -0.2,
+    "nyero%": 50,
+    "netto_bp": -13.9
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 787,
+    "tobblet_szoras": -0.154,
+    "t": -0.9,
+    "nyero%": 41,
+    "netto_bp": -60.8
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 628,
+    "tobblet_szoras": -0.049,
+    "t": -0.5,
+    "nyero%": 40,
+    "netto_bp": -35.2
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 175,
+    "tobblet_szoras": 0.466,
+    "t": 1.1,
+    "nyero%": 74,
+    "netto_bp": 142.8
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 920,
+    "tobblet_szoras": -0.073,
+    "t": -0.9,
+    "nyero%": 47,
+    "netto_bp": -12.3
+   }
+  ],
+  "index 20 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 2814,
+    "tobblet_szoras": -0.094,
+    "t": -0.6,
+    "nyero%": 57,
+    "netto_bp": 5.7
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 1061,
+    "tobblet_szoras": 0.203,
+    "t": 0.8,
+    "nyero%": 70,
+    "netto_bp": 194.3
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 431,
+    "tobblet_szoras": 0.248,
+    "t": 0.7,
+    "nyero%": 54,
+    "netto_bp": 55.3
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 431,
+    "tobblet_szoras": -0.248,
+    "t": -0.7,
+    "nyero%": 46,
+    "netto_bp": -59.4
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 787,
+    "tobblet_szoras": -0.396,
+    "t": -1.0,
+    "nyero%": 32,
+    "netto_bp": -314.9
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 628,
+    "tobblet_szoras": -0.017,
+    "t": -0.1,
+    "nyero%": 40,
+    "netto_bp": -73.4
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 175,
+    "tobblet_szoras": 0.297,
+    "t": 0.4,
+    "nyero%": 62,
+    "netto_bp": 317.5
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 902,
+    "tobblet_szoras": -0.183,
+    "t": -1.2,
+    "nyero%": 52,
+    "netto_bp": -18.0
+   }
+  ],
+  "nemesfem 5 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 1120,
+    "tobblet_szoras": 0.164,
+    "t": 1.4,
+    "nyero%": 57,
+    "netto_bp": 48.0
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 475,
+    "tobblet_szoras": 0.072,
+    "t": 0.6,
+    "nyero%": 63,
+    "netto_bp": 72.6
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 510,
+    "tobblet_szoras": -0.049,
+    "t": -0.2,
+    "nyero%": 45,
+    "netto_bp": 19.7
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 510,
+    "tobblet_szoras": 0.049,
+    "t": 0.2,
+    "nyero%": 54,
+    "netto_bp": -27.4
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 499,
+    "tobblet_szoras": -0.037,
+    "t": -0.3,
+    "nyero%": 41,
+    "netto_bp": -52.6
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 401,
+    "tobblet_szoras": 0.202,
+    "t": 1.6,
+    "nyero%": 55,
+    "netto_bp": 34.2
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 104,
+    "tobblet_szoras": 0.363,
+    "t": 1.1,
+    "nyero%": 63,
+    "netto_bp": 207.9
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 173,
+    "tobblet_szoras": 0.138,
+    "t": 0.5,
+    "nyero%": 60,
+    "netto_bp": 58.9
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 60,
+    "tobblet_szoras": 0.038,
+    "t": 0.1,
+    "nyero%": 43,
+    "netto_bp": -84.9
+   }
+  ],
+  "nemesfem 20 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 1120,
+    "tobblet_szoras": 0.161,
+    "t": 0.6,
+    "nyero%": 54,
+    "netto_bp": 162.9
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 475,
+    "tobblet_szoras": 0.199,
+    "t": 1.0,
+    "nyero%": 73,
+    "netto_bp": 263.4
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 510,
+    "tobblet_szoras": -0.146,
+    "t": -0.4,
+    "nyero%": 45,
+    "netto_bp": -172.9
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 510,
+    "tobblet_szoras": 0.146,
+    "t": 0.4,
+    "nyero%": 55,
+    "netto_bp": 165.2
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 499,
+    "tobblet_szoras": -0.079,
+    "t": -0.3,
+    "nyero%": 38,
+    "netto_bp": -152.3
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 401,
+    "tobblet_szoras": 0.34,
+    "t": 1.4,
+    "nyero%": 57,
+    "netto_bp": 126.6
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 104,
+    "tobblet_szoras": 0.358,
+    "t": 0.5,
+    "nyero%": 64,
+    "netto_bp": 372.3
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 173,
+    "tobblet_szoras": 0.224,
+    "t": 0.3,
+    "nyero%": 54,
+    "netto_bp": 257.2
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 60,
+    "tobblet_szoras": -0.029,
+    "t": -0.0,
+    "nyero%": 42,
+    "netto_bp": -106.2
+   }
+  ],
+  "reszveny 5 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 8245,
+    "tobblet_szoras": -0.029,
+    "t": -0.8,
+    "nyero%": 53,
+    "netto_bp": 6.7
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 3698,
+    "tobblet_szoras": 0.017,
+    "t": 0.3,
+    "nyero%": 55,
+    "netto_bp": 47.8
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 1505,
+    "tobblet_szoras": 0.018,
+    "t": 0.2,
+    "nyero%": 46,
+    "netto_bp": -46.6
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 1505,
+    "tobblet_szoras": -0.018,
+    "t": -0.2,
+    "nyero%": 53,
+    "netto_bp": 40.5
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 3583,
+    "tobblet_szoras": -0.073,
+    "t": -1.4,
+    "nyero%": 42,
+    "netto_bp": -99.0
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 2444,
+    "tobblet_szoras": 0.033,
+    "t": 0.6,
+    "nyero%": 48,
+    "netto_bp": -16.3
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 337,
+    "tobblet_szoras": 0.183,
+    "t": 1.2,
+    "nyero%": 58,
+    "netto_bp": 93.5
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 1949,
+    "tobblet_szoras": -0.032,
+    "t": -0.5,
+    "nyero%": 53,
+    "netto_bp": -4.1
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 405,
+    "tobblet_szoras": 0.025,
+    "t": 0.2,
+    "nyero%": 47,
+    "netto_bp": -33.1
+   }
+  ],
+  "reszveny 20 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 8233,
+    "tobblet_szoras": -0.019,
+    "t": -0.3,
+    "nyero%": 56,
+    "netto_bp": 103.4
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 3687,
+    "tobblet_szoras": -0.017,
+    "t": -0.2,
+    "nyero%": 58,
+    "netto_bp": 125.0
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 1504,
+    "tobblet_szoras": -0.081,
+    "t": -0.5,
+    "nyero%": 40,
+    "netto_bp": -240.8
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 1504,
+    "tobblet_szoras": 0.081,
+    "t": 0.5,
+    "nyero%": 59,
+    "netto_bp": 234.8
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 3572,
+    "tobblet_szoras": -0.053,
+    "t": -0.5,
+    "nyero%": 39,
+    "netto_bp": -254.8
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 2442,
+    "tobblet_szoras": 0.041,
+    "t": 0.3,
+    "nyero%": 45,
+    "netto_bp": -111.0
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 337,
+    "tobblet_szoras": 0.147,
+    "t": 0.5,
+    "nyero%": 56,
+    "netto_bp": 132.8
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 1949,
+    "tobblet_szoras": -0.03,
+    "t": -0.2,
+    "nyero%": 58,
+    "netto_bp": 93.4
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 405,
+    "tobblet_szoras": 0.106,
+    "t": 0.5,
+    "nyero%": 48,
+    "netto_bp": -77.1
+   }
+  ],
+  "MIND, egzotikus deviza és részvény nélkül 5 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 9264,
+    "tobblet_szoras": 0.018,
+    "t": 0.5,
+    "nyero%": 52,
+    "netto_bp": 7.3
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 4471,
+    "tobblet_szoras": 0.041,
+    "t": 0.8,
+    "nyero%": 56,
+    "netto_bp": 24.2
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 2157,
+    "tobblet_szoras": -0.009,
+    "t": -0.1,
+    "nyero%": 48,
+    "netto_bp": 8.5
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 2157,
+    "tobblet_szoras": 0.009,
+    "t": 0.1,
+    "nyero%": 51,
+    "netto_bp": -13.4
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 6178,
+    "tobblet_szoras": -0.018,
+    "t": -0.4,
+    "nyero%": 46,
+    "netto_bp": -23.1
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 4219,
+    "tobblet_szoras": 0.068,
+    "t": 1.5,
+    "nyero%": 51,
+    "netto_bp": 7.4
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 1466,
+    "tobblet_szoras": 0.115,
+    "t": 1.1,
+    "nyero%": 56,
+    "netto_bp": 52.9
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 1843,
+    "tobblet_szoras": -0.001,
+    "t": -0.0,
+    "nyero%": 50,
+    "netto_bp": -1.0
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 569,
+    "tobblet_szoras": 0.06,
+    "t": 0.5,
+    "nyero%": 51,
+    "netto_bp": -13.4
+   }
+  ],
+  "MIND, egzotikus deviza és részvény nélkül 20 nap": [
+   {
+    "alakzat": "emelkedő trend, új 55 napos csúcs -> vétel",
+    "eset": 9222,
+    "tobblet_szoras": -0.016,
+    "t": -0.2,
+    "nyero%": 52,
+    "netto_bp": 18.8
+   },
+   {
+    "alakzat": "emelkedő trend, visszahúzódás a 20 napos átlag alá -> vétel",
+    "eset": 4466,
+    "tobblet_szoras": 0.076,
+    "t": 0.8,
+    "nyero%": 60,
+    "netto_bp": 85.4
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> short",
+    "eset": 2155,
+    "tobblet_szoras": 0.066,
+    "t": 0.4,
+    "nyero%": 51,
+    "netto_bp": -25.3
+   },
+   {
+    "alakzat": "emelkedő trend, túlnyúlt (parabolikus) -> vétel",
+    "eset": 2155,
+    "tobblet_szoras": -0.066,
+    "t": -0.4,
+    "nyero%": 49,
+    "netto_bp": 20.3
+   },
+   {
+    "alakzat": "eső trend, új 55 napos mélypont -> short",
+    "eset": 6139,
+    "tobblet_szoras": -0.063,
+    "t": -0.7,
+    "nyero%": 43,
+    "netto_bp": -69.8
+   },
+   {
+    "alakzat": "eső trend, felpattanás a 20 napos átlag fölé -> short",
+    "eset": 4219,
+    "tobblet_szoras": 0.108,
+    "t": 1.2,
+    "nyero%": 52,
+    "netto_bp": 15.8
+   },
+   {
+    "alakzat": "eső trend, zuhanó kés -> vétel",
+    "eset": 1462,
+    "tobblet_szoras": 0.145,
+    "t": 0.8,
+    "nyero%": 57,
+    "netto_bp": 110.6
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés fel -> vétel",
+    "eset": 1823,
+    "tobblet_szoras": -0.06,
+    "t": -0.4,
+    "nyero%": 52,
+    "netto_bp": 13.8
+   },
+   {
+    "alakzat": "nyugodt sáv után kitörés le -> short",
+    "eset": 569,
+    "tobblet_szoras": 0.07,
+    "t": 0.4,
+    "nyero%": 49,
+    "netto_bp": -33.9
+   }
+  ]
+ },
+ "H1": {
+  "likviditás-söprés (smart money)": {
+   "AUDUSD": {
+    "kotes": 1541,
+    "brutto_bp": 1.4,
+    "netto_bp": -0.52,
+    "t_netto": -0.5,
+    "nyero%": 48,
+    "netto_1fele": 0.14,
+    "netto_2fele": -1.19
+   },
+   "EURJPY": {
+    "kotes": 1590,
+    "brutto_bp": -0.02,
+    "netto_bp": -1.63,
+    "t_netto": -2.0,
+    "nyero%": 46,
+    "netto_1fele": -2.5,
+    "netto_2fele": -0.76
+   },
+   "EURUSD": {
+    "kotes": 1524,
+    "brutto_bp": 0.69,
+    "netto_bp": -0.82,
+    "t_netto": -1.2,
+    "nyero%": 49,
+    "netto_1fele": -1.21,
+    "netto_2fele": -0.43
+   },
+   "GBPJPY": {
+    "kotes": 1503,
+    "brutto_bp": -0.5,
+    "netto_bp": -2.17,
+    "t_netto": -2.2,
+    "nyero%": 48,
+    "netto_1fele": -3.67,
+    "netto_2fele": -0.67
+   },
+   "GBPUSD": {
+    "kotes": 1502,
+    "brutto_bp": -0.08,
+    "netto_bp": -1.7,
+    "t_netto": -1.9,
+    "nyero%": 49,
+    "netto_1fele": -3.49,
+    "netto_2fele": 0.08
+   },
+   "USDCAD": {
+    "kotes": 1607,
+    "brutto_bp": 0.89,
+    "netto_bp": -0.78,
+    "t_netto": -1.3,
+    "nyero%": 46,
+    "netto_1fele": -0.3,
+    "netto_2fele": -1.27
+   },
+   "USDCHF": {
+    "kotes": 1603,
+    "brutto_bp": 1.09,
+    "netto_bp": -0.74,
+    "t_netto": -1.1,
+    "nyero%": 48,
+    "netto_1fele": -0.46,
+    "netto_2fele": -1.01
+   },
+   "USDJPY": {
+    "kotes": 1436,
+    "brutto_bp": 0.0,
+    "netto_bp": -1.37,
+    "t_netto": -1.5,
+    "nyero%": 47,
+    "netto_1fele": -1.72,
+    "netto_2fele": -1.01
+   },
+   "XAUUSD": {
+    "kotes": 1550,
+    "brutto_bp": -2.11,
+    "netto_bp": -4.65,
+    "t_netto": -2.8,
+    "nyero%": 48,
+    "netto_1fele": -2.03,
+    "netto_2fele": -7.27
+   },
+   "XAGUSD": {
+    "kotes": 1562,
+    "brutto_bp": -3.3,
+    "netto_bp": -10.71,
+    "t_netto": -3.6,
+    "nyero%": 47,
+    "netto_1fele": -18.09,
+    "netto_2fele": -3.33
+   },
+   "UK100": {
+    "kotes": 420,
+    "brutto_bp": 1.91,
+    "netto_bp": -0.63,
+    "t_netto": -0.2,
+    "nyero%": 51,
+    "netto_1fele": -0.63,
+    "netto_2fele": -0.63
+   },
+   "EUSTX50": {
+    "kotes": 1434,
+    "brutto_bp": 3.57,
+    "netto_bp": -0.04,
+    "t_netto": -0.0,
+    "nyero%": 48,
+    "netto_1fele": 3.38,
+    "netto_2fele": -3.45
+   },
+   "JPN225": {
+    "kotes": 1375,
+    "brutto_bp": -1.75,
+    "netto_bp": -4.07,
+    "t_netto": -1.8,
+    "nyero%": 50,
+    "netto_1fele": -3.24,
+    "netto_2fele": -4.91
+   },
+   "US500": {
+    "kotes": 1316,
+    "brutto_bp": 2.53,
+    "netto_bp": 0.22,
+    "t_netto": 0.1,
+    "nyero%": 50,
+    "netto_1fele": 0.37,
+    "netto_2fele": 0.07
+   },
+   "DE40": {
+    "kotes": 1362,
+    "brutto_bp": 1.99,
+    "netto_bp": -0.45,
+    "t_netto": -0.2,
+    "nyero%": 49,
+    "netto_1fele": 1.62,
+    "netto_2fele": -2.53
+   },
+   "US30": {
+    "kotes": 1325,
+    "brutto_bp": 3.86,
+    "netto_bp": 1.77,
+    "t_netto": 0.9,
+    "nyero%": 49,
+    "netto_1fele": 3.79,
+    "netto_2fele": -0.25
+   },
+   "USTEC": {
+    "kotes": 540,
+    "brutto_bp": 2.86,
+    "netto_bp": 0.74,
+    "t_netto": 0.2,
+    "nyero%": 48,
+    "netto_1fele": -0.3,
+    "netto_2fele": 1.78
+   },
+   "deviza-fo": {
+    "kotes": 12306,
+    "brutto_bp": 0.45,
+    "netto_bp": -1.21,
+    "t_netto": -3.3,
+    "nyero%": 48,
+    "netto_1fele": -1.66,
+    "netto_2fele": -0.76
+   },
+   "mind": {
+    "kotes": 23190,
+    "brutto_bp": 0.57,
+    "netto_bp": -1.82,
+    "t_netto": -3.4,
+    "nyero%": 48,
+    "netto_1fele": -2.34,
+    "netto_2fele": -1.37
+   },
+   "nemesfem": {
+    "kotes": 3112,
+    "brutto_bp": -2.71,
+    "netto_bp": -7.69,
+    "t_netto": -4.7,
+    "nyero%": 47,
+    "netto_1fele": -9.72,
+    "netto_2fele": -5.66
+   },
+   "index": {
+    "kotes": 7772,
+    "brutto_bp": 2.09,
+    "netto_bp": -0.45,
+    "t_netto": -2.0,
+    "nyero%": 49,
+    "netto_1fele": 0.14,
+    "netto_2fele": -1.03
+   }
+  },
+  "fair value gap (smart money)": {
+   "AUDUSD": {
+    "kotes": 2704,
+    "brutto_bp": -0.02,
+    "netto_bp": -2.09,
+    "t_netto": -2.5,
+    "nyero%": 47,
+    "netto_1fele": -1.92,
+    "netto_2fele": -2.25
+   },
+   "EURJPY": {
+    "kotes": 2662,
+    "brutto_bp": -0.04,
+    "netto_bp": -1.62,
+    "t_netto": -2.5,
+    "nyero%": 46,
+    "netto_1fele": -0.28,
+    "netto_2fele": -2.93
+   },
+   "EURUSD": {
+    "kotes": 2501,
+    "brutto_bp": -0.18,
+    "netto_bp": -1.8,
+    "t_netto": -2.3,
+    "nyero%": 45,
+    "netto_1fele": -2.01,
+    "netto_2fele": -1.58
+   },
+   "GBPJPY": {
+    "kotes": 2541,
+    "brutto_bp": 0.36,
+    "netto_bp": -1.42,
+    "t_netto": -1.4,
+    "nyero%": 46,
+    "netto_1fele": 0.17,
+    "netto_2fele": -3.0
+   },
+   "GBPUSD": {
+    "kotes": 2476,
+    "brutto_bp": -0.01,
+    "netto_bp": -1.68,
+    "t_netto": -2.6,
+    "nyero%": 46,
+    "netto_1fele": -1.97,
+    "netto_2fele": -1.41
+   },
+   "USDCAD": {
+    "kotes": 2464,
+    "brutto_bp": -0.93,
+    "netto_bp": -2.62,
+    "t_netto": -4.8,
+    "nyero%": 45,
+    "netto_1fele": -3.17,
+    "netto_2fele": -2.05
+   },
+   "USDCHF": {
+    "kotes": 2446,
+    "brutto_bp": -0.01,
+    "netto_bp": -1.82,
+    "t_netto": -2.9,
+    "nyero%": 46,
+    "netto_1fele": -2.0,
+    "netto_2fele": -1.65
+   },
+   "USDJPY": {
+    "kotes": 2599,
+    "brutto_bp": -0.44,
+    "netto_bp": -1.92,
+    "t_netto": -2.6,
+    "nyero%": 48,
+    "netto_1fele": -0.35,
+    "netto_2fele": -3.46
+   },
+   "XAUUSD": {
+    "kotes": 2545,
+    "brutto_bp": 2.89,
+    "netto_bp": 0.12,
+    "t_netto": 0.5,
+    "nyero%": 47,
+    "netto_1fele": -1.18,
+    "netto_2fele": 1.41
+   },
+   "XAGUSD": {
+    "kotes": 2563,
+    "brutto_bp": 9.37,
+    "netto_bp": 1.83,
+    "t_netto": 1.0,
+    "nyero%": 46,
+    "netto_1fele": -3.12,
+    "netto_2fele": 6.71
+   },
+   "UK100": {
+    "kotes": 656,
+    "brutto_bp": -0.26,
+    "netto_bp": -3.14,
+    "t_netto": -1.5,
+    "nyero%": 47,
+    "netto_1fele": -4.03,
+    "netto_2fele": -2.23
+   },
+   "EUSTX50": {
+    "kotes": 2489,
+    "brutto_bp": -1.27,
+    "netto_bp": -5.32,
+    "t_netto": -3.3,
+    "nyero%": 43,
+    "netto_1fele": -7.27,
+    "netto_2fele": -3.32
+   },
+   "JPN225": {
+    "kotes": 2561,
+    "brutto_bp": 2.93,
+    "netto_bp": 0.47,
+    "t_netto": 0.6,
+    "nyero%": 49,
+    "netto_1fele": -1.88,
+    "netto_2fele": 2.91
+   },
+   "US500": {
+    "kotes": 2385,
+    "brutto_bp": -2.61,
+    "netto_bp": -5.05,
+    "t_netto": -1.9,
+    "nyero%": 45,
+    "netto_1fele": -5.78,
+    "netto_2fele": -4.34
+   },
+   "DE40": {
+    "kotes": 2293,
+    "brutto_bp": 0.45,
+    "netto_bp": -2.41,
+    "t_netto": -1.6,
+    "nyero%": 48,
+    "netto_1fele": -3.6,
+    "netto_2fele": -1.2
+   },
+   "US30": {
+    "kotes": 2363,
+    "brutto_bp": -1.37,
+    "netto_bp": -3.73,
+    "t_netto": -1.5,
+    "nyero%": 46,
+    "netto_1fele": -5.1,
+    "netto_2fele": -2.35
+   },
+   "USTEC": {
+    "kotes": 970,
+    "brutto_bp": -2.27,
+    "netto_bp": -4.6,
+    "t_netto": -1.3,
+    "nyero%": 45,
+    "netto_1fele": -4.0,
+    "netto_2fele": -5.14
+   },
+   "deviza-fo": {
+    "kotes": 20393,
+    "brutto_bp": -0.16,
+    "netto_bp": -1.87,
+    "t_netto": -5.2,
+    "nyero%": 46,
+    "netto_1fele": -1.4,
+    "netto_2fele": -2.34
+   },
+   "mind": {
+    "kotes": 39218,
+    "brutto_bp": 0.55,
+    "netto_bp": -1.99,
+    "t_netto": -4.2,
+    "nyero%": 46,
+    "netto_1fele": -2.38,
+    "netto_2fele": -1.64
+   },
+   "nemesfem": {
+    "kotes": 5108,
+    "brutto_bp": 6.14,
+    "netto_bp": 0.98,
+    "t_netto": 1.2,
+    "nyero%": 47,
+    "netto_1fele": -2.19,
+    "netto_2fele": 4.05
+   },
+   "index": {
+    "kotes": 13717,
+    "brutto_bp": -0.47,
+    "netto_bp": -3.28,
+    "t_netto": -1.8,
+    "nyero%": 46,
+    "netto_1fele": -3.87,
+    "netto_2fele": -2.67
+   }
+  },
+  "ázsiai sáv kitörése": {
+   "AUDUSD": {
+    "kotes": 1126,
+    "brutto_bp": 1.75,
+    "netto_bp": 0.56,
+    "t_netto": 0.4,
+    "nyero%": 51,
+    "netto_1fele": 0.55,
+    "netto_2fele": 0.58
+   },
+   "EURJPY": {
+    "kotes": 1240,
+    "brutto_bp": 2.42,
+    "netto_bp": 1.38,
+    "t_netto": 1.3,
+    "nyero%": 53,
+    "netto_1fele": 1.61,
+    "netto_2fele": 1.16
+   },
+   "EURUSD": {
+    "kotes": 1478,
+    "brutto_bp": 1.08,
+    "netto_bp": 0.08,
+    "t_netto": 0.1,
+    "nyero%": 51,
+    "netto_1fele": -0.13,
+    "netto_2fele": 0.3
+   },
+   "GBPJPY": {
+    "kotes": 1349,
+    "brutto_bp": -0.12,
+    "netto_bp": -1.3,
+    "t_netto": -1.1,
+    "nyero%": 48,
+    "netto_1fele": -2.32,
+    "netto_2fele": -0.27
+   },
+   "GBPUSD": {
+    "kotes": 1541,
+    "brutto_bp": -0.3,
+    "netto_bp": -1.32,
+    "t_netto": -1.2,
+    "nyero%": 49,
+    "netto_1fele": -1.9,
+    "netto_2fele": -0.73
+   },
+   "USDCAD": {
+    "kotes": 1301,
+    "brutto_bp": -0.23,
+    "netto_bp": -1.29,
+    "t_netto": -1.4,
+    "nyero%": 48,
+    "netto_1fele": -0.4,
+    "netto_2fele": -2.18
+   },
+   "USDCHF": {
+    "kotes": 1401,
+    "brutto_bp": -0.69,
+    "netto_bp": -1.79,
+    "t_netto": -1.7,
+    "nyero%": 49,
+    "netto_1fele": -1.18,
+    "netto_2fele": -2.41
+   },
+   "USDJPY": {
+    "kotes": 1106,
+    "brutto_bp": 3.04,
+    "netto_bp": 2.04,
+    "t_netto": 1.7,
+    "nyero%": 52,
+    "netto_1fele": 1.65,
+    "netto_2fele": 2.42
+   },
+   "XAUUSD": {
+    "kotes": 1287,
+    "brutto_bp": 3.3,
+    "netto_bp": 1.3,
+    "t_netto": 0.6,
+    "nyero%": 50,
+    "netto_1fele": 0.12,
+    "netto_2fele": 2.48
+   },
+   "XAGUSD": {
+    "kotes": 1276,
+    "brutto_bp": 7.22,
+    "netto_bp": 0.3,
+    "t_netto": 0.1,
+    "nyero%": 46,
+    "netto_1fele": 1.23,
+    "netto_2fele": -0.62
+   },
+   "UK100": {
+    "kotes": 417,
+    "brutto_bp": -5.66,
+    "netto_bp": -7.16,
+    "t_netto": -2.0,
+    "nyero%": 45,
+    "netto_1fele": -4.69,
+    "netto_2fele": -9.64
+   },
+   "EUSTX50": {
+    "kotes": 1492,
+    "brutto_bp": 1.15,
+    "netto_bp": -1.23,
+    "t_netto": -0.5,
+    "nyero%": 48,
+    "netto_1fele": -1.68,
+    "netto_2fele": -0.78
+   },
+   "JPN225": {
+    "kotes": 751,
+    "brutto_bp": 5.99,
+    "netto_bp": 3.8,
+    "t_netto": 1.2,
+    "nyero%": 51,
+    "netto_1fele": 2.49,
+    "netto_2fele": 5.11
+   },
+   "US500": {
+    "kotes": 1094,
+    "brutto_bp": 1.39,
+    "netto_bp": -0.22,
+    "t_netto": -0.1,
+    "nyero%": 49,
+    "netto_1fele": 1.25,
+    "netto_2fele": -1.7
+   },
+   "DE40": {
+    "kotes": 1471,
+    "brutto_bp": 3.5,
+    "netto_bp": 1.93,
+    "t_netto": 0.9,
+    "nyero%": 51,
+    "netto_1fele": 2.41,
+    "netto_2fele": 1.46
+   },
+   "US30": {
+    "kotes": 1127,
+    "brutto_bp": 0.32,
+    "netto_bp": -1.18,
+    "t_netto": -0.5,
+    "nyero%": 48,
+    "netto_1fele": -1.18,
+    "netto_2fele": -1.19
+   },
+   "USTEC": {
+    "kotes": 486,
+    "brutto_bp": 3.6,
+    "netto_bp": 2.07,
+    "t_netto": 0.5,
+    "nyero%": 51,
+    "netto_1fele": 0.97,
+    "netto_2fele": 3.18
+   },
+   "deviza-fo": {
+    "kotes": 10542,
+    "brutto_bp": 0.76,
+    "netto_bp": -0.31,
+    "t_netto": -1.8,
+    "nyero%": 50,
+    "netto_1fele": -0.44,
+    "netto_2fele": -0.17
+   },
+   "mind": {
+    "kotes": 19943,
+    "brutto_bp": 1.71,
+    "netto_bp": -0.04,
+    "t_netto": -0.8,
+    "nyero%": 49,
+    "netto_1fele": -0.28,
+    "netto_2fele": 0.17
+   },
+   "nemesfem": {
+    "kotes": 2563,
+    "brutto_bp": 5.25,
+    "netto_bp": 0.8,
+    "t_netto": 0.0,
+    "nyero%": 48,
+    "netto_1fele": 0.57,
+    "netto_2fele": 1.04
+   },
+   "index": {
+    "kotes": 6838,
+    "brutto_bp": 1.85,
+    "netto_bp": 0.05,
+    "t_netto": -0.6,
+    "nyero%": 49,
+    "netto_1fele": -0.33,
+    "netto_2fele": 0.41
+   }
+  },
+  "csak éjszaka long (23->09)": {
+   "AUDUSD": {
+    "kotes": 2049,
+    "brutto_bp": 0.99,
+    "netto_bp": -0.77,
+    "t_netto": -1.0,
+    "nyero%": 50,
+    "netto_1fele": -1.26,
+    "netto_2fele": -0.29
+   },
+   "EURJPY": {
+    "kotes": 2050,
+    "brutto_bp": 0.43,
+    "netto_bp": -2.6,
+    "t_netto": -4.2,
+    "nyero%": 45,
+    "netto_1fele": -2.06,
+    "netto_2fele": -3.15
+   },
+   "EURUSD": {
+    "kotes": 2051,
+    "brutto_bp": 0.87,
+    "netto_bp": -2.22,
+    "t_netto": -5.6,
+    "nyero%": 42,
+    "netto_1fele": -2.46,
+    "netto_2fele": -1.98
+   },
+   "GBPJPY": {
+    "kotes": 2051,
+    "brutto_bp": -0.19,
+    "netto_bp": -3.26,
+    "t_netto": -4.7,
+    "nyero%": 47,
+    "netto_1fele": -2.34,
+    "netto_2fele": -4.18
+   },
+   "GBPUSD": {
+    "kotes": 2050,
+    "brutto_bp": 0.24,
+    "netto_bp": -2.8,
+    "t_netto": -6.0,
+    "nyero%": 41,
+    "netto_1fele": -2.62,
+    "netto_2fele": -2.97
+   },
+   "USDCAD": {
+    "kotes": 2050,
+    "brutto_bp": -0.14,
+    "netto_bp": -3.24,
+    "t_netto": -8.9,
+    "nyero%": 39,
+    "netto_1fele": -3.51,
+    "netto_2fele": -2.98
+   },
+   "USDCHF": {
+    "kotes": 2050,
+    "brutto_bp": -0.17,
+    "netto_bp": -3.22,
+    "t_netto": -8.1,
+    "nyero%": 42,
+    "netto_1fele": -2.56,
+    "netto_2fele": -3.88
+   },
+   "USDJPY": {
+    "kotes": 2050,
+    "brutto_bp": -0.38,
+    "netto_bp": -3.39,
+    "t_netto": -4.9,
+    "nyero%": 45,
+    "netto_1fele": -2.52,
+    "netto_2fele": -4.26
+   },
+   "XAUUSD": {
+    "kotes": 1791,
+    "brutto_bp": 5.4,
+    "netto_bp": -1.09,
+    "t_netto": -0.9,
+    "nyero%": 46,
+    "netto_1fele": -3.37,
+    "netto_2fele": 1.19
+   },
+   "XAGUSD": {
+    "kotes": 1900,
+    "brutto_bp": 5.26,
+    "netto_bp": -5.15,
+    "t_netto": -2.0,
+    "nyero%": 46,
+    "netto_1fele": -11.04,
+    "netto_2fele": 0.74
+   },
+   "UK100": {},
+   "EUSTX50": {
+    "kotes": 1632,
+    "brutto_bp": 3.08,
+    "netto_bp": -3.54,
+    "t_netto": -2.7,
+    "nyero%": 48,
+    "netto_1fele": -2.87,
+    "netto_2fele": -4.21
+   },
+   "JPN225": {
+    "kotes": 1619,
+    "brutto_bp": -0.76,
+    "netto_bp": -5.59,
+    "t_netto": -2.2,
+    "nyero%": 47,
+    "netto_1fele": -6.02,
+    "netto_2fele": -5.16
+   },
+   "US500": {
+    "kotes": 1601,
+    "brutto_bp": 1.18,
+    "netto_bp": -4.07,
+    "t_netto": -2.9,
+    "nyero%": 46,
+    "netto_1fele": -4.04,
+    "netto_2fele": -4.11
+   },
+   "DE40": {
+    "kotes": 897,
+    "brutto_bp": 1.88,
+    "netto_bp": -3.16,
+    "t_netto": -1.5,
+    "nyero%": 49,
+    "netto_1fele": -4.38,
+    "netto_2fele": -1.95
+   },
+   "US30": {
+    "kotes": 1599,
+    "brutto_bp": 0.92,
+    "netto_bp": -4.22,
+    "t_netto": -3.1,
+    "nyero%": 45,
+    "netto_1fele": -3.24,
+    "netto_2fele": -5.2
+   },
+   "USTEC": {
+    "kotes": 564,
+    "brutto_bp": 2.49,
+    "netto_bp": -2.4,
+    "t_netto": -1.1,
+    "nyero%": 46,
+    "netto_1fele": -2.73,
+    "netto_2fele": -2.06
+   },
+   "deviza-fo": {
+    "kotes": 16401,
+    "brutto_bp": 0.21,
+    "netto_bp": -2.69,
+    "t_netto": -9.4,
+    "nyero%": 44,
+    "netto_1fele": -2.42,
+    "netto_2fele": -2.95
+   },
+   "mind": {
+    "kotes": 28004,
+    "brutto_bp": 1.19,
+    "netto_bp": -3.15,
+    "t_netto": -5.0,
+    "nyero%": 45,
+    "netto_1fele": -3.57,
+    "netto_2fele": -2.75
+   },
+   "nemesfem": {
+    "kotes": 3691,
+    "brutto_bp": 5.33,
+    "netto_bp": -3.18,
+    "t_netto": -2.0,
+    "nyero%": 46,
+    "netto_1fele": -7.16,
+    "netto_2fele": 1.04
+   },
+   "index": {
+    "kotes": 7912,
+    "brutto_bp": 1.29,
+    "netto_bp": -4.08,
+    "t_netto": -3.4,
+    "nyero%": 47,
+    "netto_1fele": -4.04,
+    "netto_2fele": -4.13
+   }
+  },
+  "csak Ázsia long, swap nélkül (01->09)": {
+   "AUDUSD": {
+    "kotes": 2081,
+    "brutto_bp": 3.66,
+    "netto_bp": 0.56,
+    "t_netto": 0.7,
+    "nyero%": 52,
+    "netto_1fele": 0.61,
+    "netto_2fele": 0.51
+   },
+   "EURJPY": {
+    "kotes": 2080,
+    "brutto_bp": 2.49,
+    "netto_bp": -0.53,
+    "t_netto": -0.9,
+    "nyero%": 50,
+    "netto_1fele": -0.72,
+    "netto_2fele": -0.35
+   },
+   "EURUSD": {
+    "kotes": 2081,
+    "brutto_bp": 1.3,
+    "netto_bp": -1.7,
+    "t_netto": -4.6,
+    "nyero%": 43,
+    "netto_1fele": -1.77,
+    "netto_2fele": -1.62
+   },
+   "GBPJPY": {
+    "kotes": 2080,
+    "brutto_bp": 2.96,
+    "netto_bp": -0.13,
+    "t_netto": -0.2,
+    "nyero%": 52,
+    "netto_1fele": -0.18,
+    "netto_2fele": -0.07
+   },
+   "GBPUSD": {
+    "kotes": 2081,
+    "brutto_bp": 1.57,
+    "netto_bp": -1.44,
+    "t_netto": -3.4,
+    "nyero%": 45,
+    "netto_1fele": -1.12,
+    "netto_2fele": -1.76
+   },
+   "USDCAD": {
+    "kotes": 2081,
+    "brutto_bp": 1.07,
+    "netto_bp": -1.96,
+    "t_netto": -5.9,
+    "nyero%": 44,
+    "netto_1fele": -2.52,
+    "netto_2fele": -1.39
+   },
+   "USDCHF": {
+    "kotes": 2081,
+    "brutto_bp": 2.87,
+    "netto_bp": -0.19,
+    "t_netto": -0.5,
+    "nyero%": 51,
+    "netto_1fele": 0.15,
+    "netto_2fele": -0.53
+   },
+   "USDJPY": {
+    "kotes": 2080,
+    "brutto_bp": 1.24,
+    "netto_bp": -1.76,
+    "t_netto": -2.8,
+    "nyero%": 48,
+    "netto_1fele": -1.93,
+    "netto_2fele": -1.59
+   },
+   "XAUUSD": {
+    "kotes": 2188,
+    "brutto_bp": 4.15,
+    "netto_bp": -1.85,
+    "t_netto": -1.7,
+    "nyero%": 46,
+    "netto_1fele": -5.14,
+    "netto_2fele": 1.43
+   },
+   "XAGUSD": {
+    "kotes": 2179,
+    "brutto_bp": 4.16,
+    "netto_bp": -5.51,
+    "t_netto": -3.0,
+    "nyero%": 46,
+    "netto_1fele": -13.61,
+    "netto_2fele": 2.17
+   },
+   "UK100": {
+    "kotes": 548,
+    "brutto_bp": 2.1,
+    "netto_bp": -3.79,
+    "t_netto": -2.2,
+    "nyero%": 45,
+    "netto_1fele": -5.58,
+    "netto_2fele": -2.0
+   },
+   "EUSTX50": {
+    "kotes": 1696,
+    "brutto_bp": 6.84,
+    "netto_bp": -1.51,
+    "t_netto": -1.2,
+    "nyero%": 48,
+    "netto_1fele": 0.52,
+    "netto_2fele": -3.54
+   },
+   "JPN225": {
+    "kotes": 1638,
+    "brutto_bp": 4.72,
+    "netto_bp": -0.09,
+    "t_netto": -0.0,
+    "nyero%": 49,
+    "netto_1fele": 1.16,
+    "netto_2fele": -1.34
+   },
+   "US500": {
+    "kotes": 1853,
+    "brutto_bp": 1.41,
+    "netto_bp": -3.2,
+    "t_netto": -3.1,
+    "nyero%": 45,
+    "netto_1fele": -1.88,
+    "netto_2fele": -4.52
+   },
+   "DE40": {
+    "kotes": 1853,
+    "brutto_bp": 1.73,
+    "netto_bp": -2.99,
+    "t_netto": -2.5,
+    "nyero%": 47,
+    "netto_1fele": -1.53,
+    "netto_2fele": -4.52
+   },
+   "US30": {
+    "kotes": 1855,
+    "brutto_bp": 0.95,
+    "netto_bp": -3.56,
+    "t_netto": -3.5,
+    "nyero%": 43,
+    "netto_1fele": -2.03,
+    "netto_2fele": -5.11
+   },
+   "USTEC": {
+    "kotes": 780,
+    "brutto_bp": 0.53,
+    "netto_bp": -4.0,
+    "t_netto": -2.7,
+    "nyero%": 44,
+    "netto_1fele": -5.84,
+    "netto_2fele": -2.31
+   },
+   "deviza-fo": {
+    "kotes": 16645,
+    "brutto_bp": 2.15,
+    "netto_bp": -0.89,
+    "t_netto": -3.4,
+    "nyero%": 48,
+    "netto_1fele": -0.94,
+    "netto_2fele": -0.85
+   },
+   "mind": {
+    "kotes": 31235,
+    "brutto_bp": 2.64,
+    "netto_bp": -1.82,
+    "t_netto": -4.4,
+    "nyero%": 47,
+    "netto_1fele": -2.38,
+    "netto_2fele": -1.35
+   },
+   "nemesfem": {
+    "kotes": 4367,
+    "brutto_bp": 4.16,
+    "netto_bp": -3.67,
+    "t_netto": -2.7,
+    "nyero%": 46,
+    "netto_1fele": -9.45,
+    "netto_2fele": 2.07
+   },
+   "index": {
+    "kotes": 10223,
+    "brutto_bp": 2.79,
+    "netto_bp": -2.54,
+    "t_netto": -2.1,
+    "nyero%": 46,
+    "netto_1fele": -1.67,
+    "netto_2fele": -3.34
+   }
+  },
+  "csak New York short (15->22)": {
+   "AUDUSD": {
+    "kotes": 2086,
+    "brutto_bp": -0.22,
+    "netto_bp": -1.43,
+    "t_netto": -1.5,
+    "nyero%": 48,
+    "netto_1fele": -0.96,
+    "netto_2fele": -1.9
+   },
+   "EURJPY": {
+    "kotes": 2086,
+    "brutto_bp": -1.37,
+    "netto_bp": -2.42,
+    "t_netto": -3.5,
+    "nyero%": 44,
+    "netto_1fele": -2.48,
+    "netto_2fele": -2.36
+   },
+   "EURUSD": {
+    "kotes": 2086,
+    "brutto_bp": -0.4,
+    "netto_bp": -1.4,
+    "t_netto": -2.0,
+    "nyero%": 49,
+    "netto_1fele": -1.44,
+    "netto_2fele": -1.37
+   },
+   "GBPJPY": {
+    "kotes": 2086,
+    "brutto_bp": -1.69,
+    "netto_bp": -2.89,
+    "t_netto": -3.6,
+    "nyero%": 44,
+    "netto_1fele": -2.59,
+    "netto_2fele": -3.18
+   },
+   "GBPUSD": {
+    "kotes": 2086,
+    "brutto_bp": -0.72,
+    "netto_bp": -1.74,
+    "t_netto": -2.1,
+    "nyero%": 49,
+    "netto_1fele": -1.34,
+    "netto_2fele": -2.13
+   },
+   "USDCAD": {
+    "kotes": 2086,
+    "brutto_bp": 0.91,
+    "netto_bp": -0.15,
+    "t_netto": -0.2,
+    "nyero%": 49,
+    "netto_1fele": -0.15,
+    "netto_2fele": -0.16
+   },
+   "USDCHF": {
+    "kotes": 2086,
+    "brutto_bp": 0.6,
+    "netto_bp": -0.52,
+    "t_netto": -0.7,
+    "nyero%": 49,
+    "netto_1fele": -0.16,
+    "netto_2fele": -0.88
+   },
+   "USDJPY": {
+    "kotes": 2086,
+    "brutto_bp": -1.04,
+    "netto_bp": -2.04,
+    "t_netto": -2.5,
+    "nyero%": 44,
+    "netto_1fele": -2.04,
+    "netto_2fele": -2.04
+   },
+   "XAUUSD": {
+    "kotes": 2184,
+    "brutto_bp": 0.93,
+    "netto_bp": -1.08,
+    "t_netto": -0.7,
+    "nyero%": 48,
+    "netto_1fele": -1.46,
+    "netto_2fele": -0.7
+   },
+   "XAGUSD": {
+    "kotes": 2171,
+    "brutto_bp": -0.61,
+    "netto_bp": -7.63,
+    "t_netto": -2.4,
+    "nyero%": 47,
+    "netto_1fele": -12.91,
+    "netto_2fele": -2.35
+   },
+   "UK100": {
+    "kotes": 556,
+    "brutto_bp": -2.3,
+    "netto_bp": -3.81,
+    "t_netto": -1.6,
+    "nyero%": 44,
+    "netto_1fele": -7.99,
+    "netto_2fele": 0.38
+   },
+   "EUSTX50": {
+    "kotes": 1946,
+    "brutto_bp": -1.2,
+    "netto_bp": -3.79,
+    "t_netto": -2.2,
+    "nyero%": 45,
+    "netto_1fele": -2.8,
+    "netto_2fele": -4.77
+   },
+   "JPN225": {
+    "kotes": 1931,
+    "brutto_bp": -4.08,
+    "netto_bp": -6.25,
+    "t_netto": -3.5,
+    "nyero%": 44,
+    "netto_1fele": -5.4,
+    "netto_2fele": -7.1
+   },
+   "US500": {
+    "kotes": 1847,
+    "brutto_bp": -3.51,
+    "netto_bp": -5.15,
+    "t_netto": -2.5,
+    "nyero%": 44,
+    "netto_1fele": -6.84,
+    "netto_2fele": -3.46
+   },
+   "DE40": {
+    "kotes": 1908,
+    "brutto_bp": -2.89,
+    "netto_bp": -4.57,
+    "t_netto": -2.6,
+    "nyero%": 44,
+    "netto_1fele": -2.32,
+    "netto_2fele": -6.81
+   },
+   "US30": {
+    "kotes": 1848,
+    "brutto_bp": -2.09,
+    "netto_bp": -3.62,
+    "t_netto": -1.8,
+    "nyero%": 45,
+    "netto_1fele": -3.77,
+    "netto_2fele": -3.46
+   },
+   "USTEC": {
+    "kotes": 777,
+    "brutto_bp": -5.8,
+    "netto_bp": -7.34,
+    "t_netto": -1.8,
+    "nyero%": 45,
+    "netto_1fele": -10.2,
+    "netto_2fele": -4.47
+   },
+   "deviza-fo": {
+    "kotes": 16688,
+    "brutto_bp": -0.49,
+    "netto_bp": -1.57,
+    "t_netto": -4.9,
+    "nyero%": 47,
+    "netto_1fele": -1.39,
+    "netto_2fele": -1.75
+   },
+   "mind": {
+    "kotes": 31856,
+    "brutto_bp": -1.24,
+    "netto_bp": -3.06,
+    "t_netto": -3.5,
+    "nyero%": 46,
+    "netto_1fele": -2.74,
+    "netto_2fele": -3.32
+   },
+   "nemesfem": {
+    "kotes": 4355,
+    "brutto_bp": 0.16,
+    "netto_bp": -4.34,
+    "t_netto": -1.9,
+    "nyero%": 47,
+    "netto_1fele": -6.6,
+    "netto_2fele": -2.1
+   },
+   "index": {
+    "kotes": 10813,
+    "brutto_bp": -2.95,
+    "netto_bp": -4.82,
+    "t_netto": -2.8,
+    "nyero%": 44,
+    "netto_1fele": -2.81,
+    "netto_2fele": -6.77
+   }
+  }
+ },
+ "nfp": {
+  "AUDUSD": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.9,
+   "atlag_mozgas_bp": 23.5,
+   "kotes": 96,
+   "brutto_bp": -7.36,
+   "netto_bp": -8.56,
+   "t_netto": -1.9,
+   "nyero%": 47,
+   "netto_1fele": -6.99,
+   "netto_2fele": -10.14
+  },
+  "EURJPY": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.6,
+   "atlag_mozgas_bp": 15.0,
+   "kotes": 96,
+   "brutto_bp": -0.56,
+   "netto_bp": -1.6,
+   "t_netto": -0.6,
+   "nyero%": 48,
+   "netto_1fele": -3.5,
+   "netto_2fele": 0.3
+  },
+  "EURUSD": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 2.3,
+   "atlag_mozgas_bp": 22.1,
+   "kotes": 96,
+   "brutto_bp": 0.89,
+   "netto_bp": -0.11,
+   "t_netto": -0.0,
+   "nyero%": 49,
+   "netto_1fele": -2.83,
+   "netto_2fele": 2.62
+  },
+  "GBPJPY": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.6,
+   "atlag_mozgas_bp": 16.4,
+   "kotes": 96,
+   "brutto_bp": 3.96,
+   "netto_bp": 2.76,
+   "t_netto": 0.8,
+   "nyero%": 48,
+   "netto_1fele": 5.75,
+   "netto_2fele": -0.22
+  },
+  "GBPUSD": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 2.1,
+   "atlag_mozgas_bp": 21.7,
+   "kotes": 96,
+   "brutto_bp": -0.58,
+   "netto_bp": -1.6,
+   "t_netto": -0.4,
+   "nyero%": 51,
+   "netto_1fele": -1.16,
+   "netto_2fele": -2.04
+  },
+  "USDCAD": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 2.0,
+   "atlag_mozgas_bp": 19.0,
+   "kotes": 96,
+   "brutto_bp": 5.5,
+   "netto_bp": 4.45,
+   "t_netto": 1.8,
+   "nyero%": 54,
+   "netto_1fele": -0.15,
+   "netto_2fele": 9.05
+  },
+  "USDCHF": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 2.3,
+   "atlag_mozgas_bp": 25.2,
+   "kotes": 96,
+   "brutto_bp": 0.81,
+   "netto_bp": -0.31,
+   "t_netto": -0.1,
+   "nyero%": 48,
+   "netto_1fele": -1.13,
+   "netto_2fele": 0.52
+  },
+  "USDJPY": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 2.6,
+   "atlag_mozgas_bp": 25.9,
+   "kotes": 95,
+   "brutto_bp": 2.51,
+   "netto_bp": 1.51,
+   "t_netto": 0.5,
+   "nyero%": 49,
+   "netto_1fele": 1.04,
+   "netto_2fele": 1.99
+  },
+  "XAUUSD": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.8,
+   "atlag_mozgas_bp": 44.3,
+   "kotes": 98,
+   "brutto_bp": -0.68,
+   "netto_bp": -2.78,
+   "t_netto": -0.4,
+   "nyero%": 54,
+   "netto_1fele": -9.62,
+   "netto_2fele": 4.07
+  },
+  "XAGUSD": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.5,
+   "atlag_mozgas_bp": 71.7,
+   "kotes": 96,
+   "brutto_bp": 7.78,
+   "netto_bp": 0.27,
+   "t_netto": 0.0,
+   "nyero%": 47,
+   "netto_1fele": -10.17,
+   "netto_2fele": 10.72
+  },
+  "UK100": {
+   "hir_oraja": 11,
+   "hanyszoros_mozgas": 1.5,
+   "atlag_mozgas_bp": 22.6
+  },
+  "EUSTX50": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.3,
+   "atlag_mozgas_bp": 24.5,
+   "kotes": 84,
+   "brutto_bp": -9.0,
+   "netto_bp": -11.63,
+   "t_netto": -1.8,
+   "nyero%": 48,
+   "netto_1fele": -9.68,
+   "netto_2fele": -13.57
+  },
+  "JPN225": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.9,
+   "atlag_mozgas_bp": 29.0,
+   "kotes": 88,
+   "brutto_bp": -11.04,
+   "netto_bp": -13.21,
+   "t_netto": -1.8,
+   "nyero%": 41,
+   "netto_1fele": -7.46,
+   "netto_2fele": -18.96
+  },
+  "US500": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.7,
+   "atlag_mozgas_bp": 29.4,
+   "kotes": 82,
+   "brutto_bp": -3.11,
+   "netto_bp": -4.8,
+   "t_netto": -0.5,
+   "nyero%": 50,
+   "netto_1fele": 14.43,
+   "netto_2fele": -24.03
+  },
+  "DE40": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.3,
+   "atlag_mozgas_bp": 24.5,
+   "kotes": 84,
+   "brutto_bp": -2.74,
+   "netto_bp": -4.33,
+   "t_netto": -0.7,
+   "nyero%": 48,
+   "netto_1fele": 4.6,
+   "netto_2fele": -13.26
+  },
+  "US30": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 1.8,
+   "atlag_mozgas_bp": 26.8,
+   "kotes": 82,
+   "brutto_bp": 1.07,
+   "netto_bp": -0.56,
+   "t_netto": -0.1,
+   "nyero%": 48,
+   "netto_1fele": 16.6,
+   "netto_2fele": -17.72
+  },
+  "USTEC": {
+   "hir_oraja": 15,
+   "hanyszoros_mozgas": 2.2,
+   "atlag_mozgas_bp": 50.4
+  }
+ },
+ "orak": {
+  "AUDUSD": {
+   "Ázsia 01-09": {
+    "evi%": 9.6,
+    "t": 4.9
+   },
+   "London 09-15": {
+    "evi%": -2.7,
+    "t": -1.5
+   },
+   "New York 15-23": {
+    "evi%": -0.6,
+    "t": -0.2
+   }
+  },
+  "EURJPY": {
+   "Ázsia 01-09": {
+    "evi%": 6.4,
+    "t": 4.2
+   },
+   "London 09-15": {
+    "evi%": -0.9,
+    "t": -0.5
+   },
+   "New York 15-23": {
+    "evi%": 3.7,
+    "t": 2.0
+   }
+  },
+  "EURUSD": {
+   "Ázsia 01-09": {
+    "evi%": 3.4,
+    "t": 3.4
+   },
+   "London 09-15": {
+    "evi%": -3.5,
+    "t": -2.4
+   },
+   "New York 15-23": {
+    "evi%": 0.6,
+    "t": 0.3
+   }
+  },
+  "GBPJPY": {
+   "Ázsia 01-09": {
+    "evi%": 7.7,
+    "t": 4.5
+   },
+   "London 09-15": {
+    "evi%": 0.6,
+    "t": 0.3
+   },
+   "New York 15-23": {
+    "evi%": 4.7,
+    "t": 2.2
+   }
+  },
+  "GBPUSD": {
+   "Ázsia 01-09": {
+    "evi%": 4.1,
+    "t": 3.5
+   },
+   "London 09-15": {
+    "evi%": -2.1,
+    "t": -1.1
+   },
+   "New York 15-23": {
+    "evi%": 1.7,
+    "t": 0.8
+   }
+  },
+  "USDCAD": {
+   "Ázsia 01-09": {
+    "evi%": 2.7,
+    "t": 2.9
+   },
+   "London 09-15": {
+    "evi%": 2.9,
+    "t": 2.7
+   },
+   "New York 15-23": {
+    "evi%": -1.8,
+    "t": -1.0
+   }
+  },
+  "USDCHF": {
+   "Ázsia 01-09": {
+    "evi%": 7.4,
+    "t": 7.5
+   },
+   "London 09-15": {
+    "evi%": 1.4,
+    "t": 0.9
+   },
+   "New York 15-23": {
+    "evi%": -2.8,
+    "t": -1.4
+   }
+  },
+  "USDJPY": {
+   "Ázsia 01-09": {
+    "evi%": 3.2,
+    "t": 1.9
+   },
+   "London 09-15": {
+    "evi%": 2.6,
+    "t": 1.7
+   },
+   "New York 15-23": {
+    "evi%": 3.2,
+    "t": 1.6
+   }
+  },
+  "XAUUSD": {
+   "Ázsia 01-09": {
+    "evi%": 10.9,
+    "t": 3.6
+   },
+   "London 09-15": {
+    "evi%": 4.2,
+    "t": 1.6
+   },
+   "New York 15-23": {
+    "evi%": -4.2,
+    "t": -1.0
+   }
+  },
+  "XAGUSD": {
+   "Ázsia 01-09": {
+    "evi%": 11.3,
+    "t": 1.7
+   },
+   "London 09-15": {
+    "evi%": 3.7,
+    "t": 0.7
+   },
+   "New York 15-23": {
+    "evi%": 2.4,
+    "t": 0.3
+   }
+  },
+  "UK100": {
+   "Ázsia 01-09": {
+    "evi%": 5.4,
+    "t": 1.2
+   },
+   "London 09-15": {
+    "evi%": 8.2,
+    "t": 1.2
+   },
+   "New York 15-23": {
+    "evi%": -2.1,
+    "t": -0.3
+   }
+  },
+  "EUSTX50": {
+   "Ázsia 01-09": {
+    "evi%": 15.6,
+    "t": 4.7
+   },
+   "London 09-15": {
+    "evi%": 7.7,
+    "t": 1.8
+   },
+   "New York 15-23": {
+    "evi%": -5.3,
+    "t": -1.1
+   }
+  },
+  "JPN225": {
+   "Ázsia 01-09": {
+    "evi%": 7.1,
+    "t": 1.3
+   },
+   "London 09-15": {
+    "evi%": 5.0,
+    "t": 1.4
+   },
+   "New York 15-23": {
+    "evi%": 10.1,
+    "t": 2.2
+   }
+  },
+  "US500": {
+   "Ázsia 01-09": {
+    "evi%": 3.5,
+    "t": 1.3
+   },
+   "London 09-15": {
+    "evi%": 2.6,
+    "t": 0.9
+   },
+   "New York 15-23": {
+    "evi%": 9.2,
+    "t": 1.5
+   }
+  },
+  "DE40": {
+   "Ázsia 01-09": {
+    "evi%": 4.9,
+    "t": 1.5
+   },
+   "London 09-15": {
+    "evi%": 4.5,
+    "t": 1.0
+   },
+   "New York 15-23": {
+    "evi%": 1.9,
+    "t": 0.4
+   }
+  },
+  "US30": {
+   "Ázsia 01-09": {
+    "evi%": 2.4,
+    "t": 0.9
+   },
+   "London 09-15": {
+    "evi%": 1.7,
+    "t": 0.6
+   },
+   "New York 15-23": {
+    "evi%": 7.0,
+    "t": 1.2
+   }
+  },
+  "USTEC": {
+   "Ázsia 01-09": {
+    "evi%": 1.4,
+    "t": 0.4
+   },
+   "London 09-15": {
+    "evi%": 0.4,
+    "t": 0.1
+   },
+   "New York 15-23": {
+    "evi%": 19.9,
+    "t": 1.8
+   }
+  }
+ },
+ "swap_eves%": {
+  "AUDCAD": [
+   2.5,
+   -6.0
+  ],
+  "AUDCHF": [
+   4.6,
+   -10.3
+  ],
+  "AUDHUF": [
+   -15.2,
+   9.9
+  ],
+  "AUDJPY": [
+   1.9,
+   -4.4
+  ],
+  "AUDNZD": [
+   -0.8,
+   -4.6
+  ],
+  "AUDSEK": [
+   0.2,
+   -2.1
+  ],
+  "AUDSGD": [
+   -6.1,
+   -4.9
+  ],
+  "AUDUSD": [
+   3.5,
+   -8.1
+  ],
+  "CADCHF": [
+   0.1,
+   -0.7
+  ],
+  "CADJPY": [
+   -0.4,
+   -0.3
+  ],
+  "CHFDKK": [
+   -0.5,
+   -0.3
+  ],
+  "CHFHUF": [
+   -18.5,
+   12.4
+  ],
+  "CHFJPY": [
+   -0.1,
+   -0.0
+  ],
+  "CHFMXN": [
+   0.0,
+   0.0
+  ],
+  "CHFNOK": [
+   -3.1,
+   0.0
+  ],
+  "CHFPLN": [
+   -11.7,
+   0.2
+  ],
+  "CHFSGD": [
+   -7.5,
+   -3.9
+  ],
+  "EURAUD": [
+   -5.2,
+   2.1
+  ],
+  "EURCAD": [
+   -0.3,
+   -0.2
+  ],
+  "EURCHF": [
+   0.0,
+   -0.5
+  ],
+  "EURCZK": [
+   0.0,
+   0.0
+  ],
+  "EURDKK": [
+   0.0,
+   0.0
+  ],
+  "EURGBP": [
+   -0.5,
+   -0.2
+  ],
+  "EURHKD": [
+   -0.1,
+   -0.6
+  ],
+  "EURHUF": [
+   0.0,
+   0.0
+  ],
+  "EURILS": [
+   -3.6,
+   -0.2
+  ],
+  "EURJPY": [
+   -0.0,
+   -0.3
+  ],
+  "EURMXN": [
+   -13.2,
+   4.3
+  ],
+  "EURNOK": [
+   0.0,
+   0.0
+  ],
+  "EURNZD": [
+   -3.1,
+   1.2
+  ],
+  "EURPLN": [
+   0.0,
+   0.0
+  ],
+  "EURRUB": [
+   0.0,
+   0.0
+  ],
+  "EURRUR": [
+   -0.5,
+   -0.6
+  ],
+  "EURSEK": [
+   0.0,
+   0.0
+  ],
+  "EURSGD": [
+   -4.1,
+   0.5
+  ],
+  "EURTRY": [
+   0.0,
+   0.0
+  ],
+  "EURUSD": [
+   -0.2,
+   -0.3
+  ],
+  "EURZAR": [
+   0.0,
+   0.0
+  ],
+  "GBPAUD": [
+   -3.9,
+   1.3
+  ],
+  "GBPCAD": [
+   -1.3,
+   0.4
+  ],
+  "GBPCHF": [
+   0.3,
+   -1.0
+  ],
+  "GBPDKK": [
+   0.3,
+   -3.1
+  ],
+  "GBPHUF": [
+   -0.6,
+   -2.2
+  ],
+  "GBPJPY": [
+   0.1,
+   -0.4
+  ],
+  "GBPMXN": [
+   -8.1,
+   4.2
+  ],
+  "GBPNOK": [
+   0.0,
+   0.0
+  ],
+  "GBPNZD": [
+   -2.6,
+   0.8
+  ],
+  "GBPPLN": [
+   0.0,
+   0.0
+  ],
+  "GBPSEK": [
+   0.0,
+   0.0
+  ],
+  "GBPSGD": [
+   0.0,
+   0.0
+  ],
+  "GBPUSD": [
+   -0.1,
+   -0.6
+  ],
+  "GBPZAR": [
+   -7.2,
+   4.0
+  ],
+  "HKDJPY": [
+   -0.7,
+   -0.7
+  ],
+  "NOKJPY": [
+   0.0,
+   -14.2
+  ],
+  "NOKSEK": [
+   0.5,
+   -3.0
+  ],
+  "NZDCAD": [
+   -1.4,
+   -3.4
+  ],
+  "NZDCHF": [
+   -2.2,
+   -5.3
+  ],
+  "NZDJPY": [
+   -1.2,
+   -2.6
+  ],
+  "NZDMXN": [
+   0.0,
+   0.0
+  ],
+  "NZDSGD": [
+   -1.8,
+   -4.8
+  ],
+  "NZDUSD": [
+   1.9,
+   -4.5
+  ],
+  "SEKJPY": [
+   -1.4,
+   -0.9
+  ],
+  "SGDJPY": [
+   0.0,
+   -0.2
+  ],
+  "USDCAD": [
+   -0.2,
+   -0.1
+  ],
+  "USDCHF": [
+   0.0,
+   -0.4
+  ],
+  "USDCNH": [
+   0.0,
+   0.0
+  ],
+  "USDCZK": [
+   0.0,
+   0.0
+  ],
+  "USDDKK": [
+   -0.7,
+   -0.4
+  ],
+  "USDHKD": [
+   0.0,
+   -0.3
+  ],
+  "USDHUF": [
+   0.0,
+   0.0
+  ],
+  "USDJPY": [
+   -0.0,
+   -0.1
+  ],
+  "USDMXN": [
+   8.0,
+   3.7
+  ],
+  "USDNOK": [
+   -1.8,
+   0.6
+  ],
+  "USDPLN": [
+   0.0,
+   0.0
+  ],
+  "USDRMB": [
+   -0.4,
+   -0.2
+  ],
+  "USDRUB": [
+   0.0,
+   0.0
+  ],
+  "USDRUR": [
+   0.0,
+   0.0
+  ],
+  "USDSEK": [
+   -0.2,
+   -0.2
+  ],
+  "USDSGD": [
+   -0.8,
+   -1.1
+  ],
+  "USDTHB": [
+   -6.7,
+   -8.9
+  ],
+  "USDTRY": [
+   0.0,
+   0.0
+  ],
+  "USDZAR": [
+   -4.0,
+   1.9
+  ],
+  "XAUUSD": [
+   -1.3,
+   -0.5
+  ],
+  "XAUEUR": [
+   0.1,
+   -0.3
+  ],
+  "XAUAUD": [
+   -0.3,
+   0.0
+  ],
+  "XAGUSD": [
+   -2.0,
+   0.2
+  ],
+  "XAGEUR": [
+   -0.1,
+   -0.2
+  ],
+  "XPDUSD": [
+   0.0,
+   0.0
+  ],
+  "XPTUSD": [
+   0.0,
+   0.0
+  ],
+  "ZARJPY": [
+   32.8,
+   -200.2
+  ],
+  "AAPL": [
+   0.0,
+   0.0
+  ],
+  "ADBE": [
+   0.0,
+   0.0
+  ],
+  "ADP": [
+   0.0,
+   0.0
+  ],
+  "AMAT": [
+   0.0,
+   0.0
+  ],
+  "AMGN": [
+   0.0,
+   0.0
+  ],
+  "AMZN": [
+   0.0,
+   0.0
+  ],
+  "BIDU": [
+   0.0,
+   0.0
+  ],
+  "BIIB": [
+   0.0,
+   0.0
+  ],
+  "CHKP": [
+   0.0,
+   0.0
+  ],
+  "CMCSA": [
+   0.0,
+   0.0
+  ],
+  "COST": [
+   0.0,
+   0.0
+  ],
+  "CSCO": [
+   0.0,
+   0.0
+  ],
+  "CTSH": [
+   0.0,
+   0.0
+  ],
+  "EBAY": [
+   0.0,
+   0.0
+  ],
+  "EXPD": [
+   0.0,
+   0.0
+  ],
+  "FAST": [
+   0.0,
+   0.0
+  ],
+  "GILD": [
+   0.0,
+   0.0
+  ],
+  "GOOG": [
+   0.0,
+   0.0
+  ],
+  "INTC": [
+   0.0,
+   0.0
+  ],
+  "KLAC": [
+   0.0,
+   0.0
+  ],
+  "LRCX": [
+   0.0,
+   0.0
+  ],
+  "MSFT": [
+   0.0,
+   0.0
+  ],
+  "MU": [
+   0.0,
+   0.0
+  ],
+  "ORCL": [
+   0.0,
+   0.0
+  ],
+  "PCAR": [
+   0.0,
+   0.0
+  ],
+  "QCOM": [
+   0.0,
+   0.0
+  ],
+  "SBUX": [
+   0.0,
+   0.0
+  ],
+  "TXN": [
+   0.0,
+   0.0
+  ],
+  "VOD": [
+   0.0,
+   0.0
+  ],
+  "WDC": [
+   0.0,
+   0.0
+  ],
+  "AUS200": [
+   -2.8,
+   -0.2
+  ],
+  "ESP35": [
+   0.0,
+   0.0
+  ],
+  "EUSTX50": [
+   0.0,
+   0.0
+  ],
+  "FRA40": [
+   0.0,
+   0.0
+  ],
+  "HK50": [
+   0.0,
+   0.0
+  ],
+  "JPN225": [
+   0.0,
+   0.0
+  ],
+  "US500": [
+   -1.8,
+   -1.5
+  ],
+  "US500M": [
+   0.0,
+   0.0
+  ],
+  "USTECH100M": [
+   0.0,
+   0.0
+  ],
+  "DE40": [
+   -1.1,
+   -1.7
+  ],
+  "US30": [
+   -1.8,
+   -1.7
+  ],
+  "CHINA50": [
+   -3.0,
+   -2.5
+  ],
+  "CHINAH": [
+   -4.6,
+   0.3
+  ],
+  "IT40": [
+   -1.1,
+   -1.7
+  ],
+  "NETH25": [
+   -1.6,
+   -2.4
+  ],
+  "SWI20": [
+   -1.6,
+   -2.8
+  ],
+  "US2000": [
+   -2.5,
+   -2.3
+  ],
+  "MIDDE50": [
+   -1.7,
+   -2.7
+  ],
+  "TECHDE30": [
+   -1.5,
+   -2.3
+  ]
+ }
+}
