@@ -1,0 +1,158 @@
+=== Mennyi a költség egy átlagos hullámhoz képest ===
+BTCUSDT       91 nap | jellemző spread  0.01 bp | átlagos egyperces mozgás  3.19 bp
+XAGUSDT      328 nap | jellemző spread  1.43 bp | átlagos egyperces mozgás  4.77 bp
+XAUUSDT      334 nap | jellemző spread  0.02 bp | átlagos egyperces mozgás  2.07 bp
+
+bp = 0,01%. A t legalább 3 kell a bizonyítékhoz, mert sok mintát mérünk egyszerre. A három szakasz: első 60%, következő 20%, utolsó 20%.
+
+=== kicsi (másodperc-perc) hullámok, cél = 1 x kockázat ===
+  1-2 hullám után a 3. hullám, kitöréskor              mind       21930 kötés | nyerő 48.0% | bruttó +0.10 bp (t +0.8) | spreaddel -0.64 | jutalékkal -1.24 (t -9.5) | szakaszok [-1.05, -1.17, -1.64]
+  1-2 hullám után a 3. hullám, kitöréskor              nemesfem   18616 kötés | nyerő 47.9% | bruttó +0.19 bp (t +1.4) | spreaddel -0.66 | jutalékkal -1.26 (t -8.8) | szakaszok [-1.05, -1.23, -1.94]
+  1-2 hullám után a 3. hullám, kitöréskor              kripto      3314 kötés | nyerő 48.9% | bruttó -0.43 bp (t -1.6) | spreaddel -0.52 | jutalékkal -1.12 (t -4.1) | szakaszok [None, -0.96, -1.18]
+  ABC visszahúzódás vége trendirányba                  mind        4334 kötés | nyerő 48.1% | bruttó +0.26 bp (t +1.2) | spreaddel -0.47 | jutalékkal -1.07 (t -4.8) | szakaszok [-1.33, -1.01, -0.62]
+  ABC visszahúzódás vége trendirányba                  nemesfem    3673 kötés | nyerő 47.4% | bruttó +0.21 bp (t +0.9) | spreaddel -0.64 | jutalékkal -1.24 (t -4.9) | szakaszok [-1.33, -1.24, -0.91]
+  ABC visszahúzódás vége trendirányba                  kripto       661 kötés | nyerő 52.0% | bruttó +0.54 bp (t +1.4) | spreaddel +0.45 | jutalékkal -0.15 (t -0.4) | szakaszok [None, 0.16, -0.24]
+  dupla alj / dupla tető, kitöréskor                   mind       26641 kötés | nyerő 47.6% | bruttó +0.09 bp (t +0.6) | spreaddel -0.64 | jutalékkal -1.24 (t -8.8) | szakaszok [-1.43, -1.14, -0.95]
+  dupla alj / dupla tető, kitöréskor                   nemesfem   22643 kötés | nyerő 47.4% | bruttó +0.08 bp (t +0.5) | spreaddel -0.76 | jutalékkal -1.36 (t -8.3) | szakaszok [-1.43, -1.24, -1.24]
+  dupla alj / dupla tető, kitöréskor                   kripto      3998 kötés | nyerő 48.9% | bruttó +0.09 bp (t +0.4) | spreaddel +0.01 | jutalékkal -0.59 (t -2.5) | szakaszok [None, -0.73, -0.54]
+  fej-váll, kitöréskor                                 mind       12750 kötés | nyerő 47.5% | bruttó -0.02 bp (t -0.1) | spreaddel -0.76 | jutalékkal -1.36 (t -8.3) | szakaszok [-1.14, -1.19, -1.91]
+  fej-váll, kitöréskor                                 nemesfem   10732 kötés | nyerő 47.2% | bruttó +0.00 bp (t +0.0) | spreaddel -0.87 | jutalékkal -1.47 (t -7.9) | szakaszok [-1.14, -1.54, -2.46]
+  fej-váll, kitöréskor                                 kripto      2018 kötés | nyerő 49.4% | bruttó -0.12 bp (t -0.4) | spreaddel -0.21 | jutalékkal -0.81 (t -2.4) | szakaszok [None, 0.13, -1.14]
+  három emelkedő hullám, beszállás a visszahúzódásban  mind       28335 kötés | nyerő 47.7% | bruttó +0.11 bp (t +1.2) | spreaddel -0.65 | jutalékkal -1.25 (t -14.3) | szakaszok [-1.57, -0.96, -0.87]
+  három emelkedő hullám, beszállás a visszahúzódásban  nemesfem   24226 kötés | nyerő 47.2% | bruttó +0.08 bp (t +0.8) | spreaddel -0.79 | jutalékkal -1.39 (t -14.0) | szakaszok [-1.57, -1.07, -1.17]
+  három emelkedő hullám, beszállás a visszahúzódásban  kripto      4109 kötés | nyerő 51.0% | bruttó +0.27 bp (t +1.7) | spreaddel +0.19 | jutalékkal -0.41 (t -2.6) | szakaszok [None, -0.45, -0.4]
+  három gyengülő lökés, fordulóra                      mind       23972 kötés | nyerő 49.3% | bruttó +0.42 bp (t +4.4) | spreaddel -0.30 | jutalékkal -0.90 (t -9.2) | szakaszok [-0.95, -0.82, -0.87]
+  három gyengülő lökés, fordulóra                      nemesfem   20398 kötés | nyerő 49.0% | bruttó +0.44 bp (t +4.1) | spreaddel -0.39 | jutalékkal -0.99 (t -8.9) | szakaszok [-0.95, -0.89, -1.2]
+  három gyengülő lökés, fordulóra                      kripto      3574 kötés | nyerő 50.9% | bruttó +0.27 bp (t +1.6) | spreaddel +0.19 | jutalékkal -0.41 (t -2.5) | szakaszok [None, -0.52, -0.37]
+  zászló nagy lökés után, kitöréskor                   mind       14412 kötés | nyerő 47.3% | bruttó -0.14 bp (t -1.0) | spreaddel -0.89 | jutalékkal -1.49 (t -10.3) | szakaszok [-1.73, -1.19, -1.29]
+  zászló nagy lökés után, kitöréskor                   nemesfem   12394 kötés | nyerő 46.8% | bruttó -0.18 bp (t -1.2) | spreaddel -1.04 | jutalékkal -1.64 (t -10.3) | szakaszok [-1.73, -1.27, -1.74]
+  zászló nagy lökés után, kitöréskor                   kripto      2018 kötés | nyerő 50.3% | bruttó +0.11 bp (t +0.4) | spreaddel +0.04 | jutalékkal -0.56 (t -1.8) | szakaszok [None, -0.78, -0.48]
+  öt hullám vége, fordulóra                            mind       10734 kötés | nyerő 49.7% | bruttó +0.43 bp (t +2.9) | spreaddel -0.28 | jutalékkal -0.88 (t -5.9) | szakaszok [-0.99, -0.69, -0.83]
+  öt hullám vége, fordulóra                            nemesfem    9176 kötés | nyerő 49.5% | bruttó +0.46 bp (t +2.8) | spreaddel -0.36 | jutalékkal -0.96 (t -5.7) | szakaszok [-0.99, -0.8, -1.0]
+  öt hullám vége, fordulóra                            kripto      1558 kötés | nyerő 50.6% | bruttó +0.23 bp (t +0.8) | spreaddel +0.15 | jutalékkal -0.45 (t -1.5) | szakaszok [None, -0.2, -0.54]
+
+=== kicsi (másodperc-perc) hullámok, cél = 2 x kockázat ===
+  1-2 hullám után a 3. hullám, kitöréskor              mind       21930 kötés | nyerő 35.8% | bruttó +0.14 bp (t +0.8) | spreaddel -0.62 | jutalékkal -1.22 (t -7.1) | szakaszok [-1.12, -1.13, -1.48]
+  1-2 hullám után a 3. hullám, kitöréskor              nemesfem   18616 kötés | nyerő 35.7% | bruttó +0.20 bp (t +1.1) | spreaddel -0.68 | jutalékkal -1.28 (t -6.7) | szakaszok [-1.12, -1.15, -1.9]
+  1-2 hullám után a 3. hullám, kitöréskor              kripto      3314 kötés | nyerő 36.4% | bruttó -0.21 bp (t -0.7) | spreaddel -0.30 | jutalékkal -0.90 (t -2.8) | szakaszok [None, -1.07, -0.84]
+  ABC visszahúzódás vége trendirányba                  mind        4334 kötés | nyerő 34.1% | bruttó +0.52 bp (t +1.8) | spreaddel -0.24 | jutalékkal -0.84 (t -2.8) | szakaszok [-0.9, -0.7, -0.82]
+  ABC visszahúzódás vége trendirányba                  nemesfem    3673 kötés | nyerő 34.0% | bruttó +0.56 bp (t +1.7) | spreaddel -0.32 | jutalékkal -0.92 (t -2.7) | szakaszok [-0.9, -0.78, -1.12]
+  ABC visszahúzódás vége trendirányba                  kripto       661 kötés | nyerő 34.8% | bruttó +0.31 bp (t +0.6) | spreaddel +0.21 | jutalékkal -0.39 (t -0.7) | szakaszok [None, -0.31, -0.41]
+  dupla alj / dupla tető, kitöréskor                   mind       26641 kötés | nyerő 36.1% | bruttó +0.07 bp (t +0.4) | spreaddel -0.67 | jutalékkal -1.27 (t -7.3) | szakaszok [-1.52, -1.16, -0.89]
+  dupla alj / dupla tető, kitöréskor                   nemesfem   22643 kötés | nyerő 35.9% | bruttó +0.01 bp (t +0.0) | spreaddel -0.85 | jutalékkal -1.45 (t -7.3) | szakaszok [-1.52, -1.33, -1.35]
+  dupla alj / dupla tető, kitöréskor                   kripto      3998 kötés | nyerő 37.5% | bruttó +0.42 bp (t +1.4) | spreaddel +0.34 | jutalékkal -0.26 (t -0.9) | szakaszok [None, -0.39, -0.21]
+  fej-váll, kitöréskor                                 mind       12750 kötés | nyerő 35.5% | bruttó -0.02 bp (t -0.1) | spreaddel -0.79 | jutalékkal -1.39 (t -6.6) | szakaszok [-1.25, -1.17, -1.81]
+  fej-váll, kitöréskor                                 nemesfem   10732 kötés | nyerő 35.2% | bruttó -0.06 bp (t -0.3) | spreaddel -0.96 | jutalékkal -1.56 (t -6.4) | szakaszok [-1.25, -1.5, -2.65]
+  fej-váll, kitöréskor                                 kripto      2018 kötés | nyerő 37.4% | bruttó +0.22 bp (t +0.6) | spreaddel +0.13 | jutalékkal -0.47 (t -1.2) | szakaszok [None, 0.05, -0.65]
+  három emelkedő hullám, beszállás a visszahúzódásban  mind       28335 kötés | nyerő 33.5% | bruttó +0.22 bp (t +1.7) | spreaddel -0.57 | jutalékkal -1.17 (t -9.2) | szakaszok [-1.57, -0.72, -0.76]
+  három emelkedő hullám, beszállás a visszahúzódásban  nemesfem   24226 kötés | nyerő 33.3% | bruttó +0.20 bp (t +1.4) | spreaddel -0.70 | jutalékkal -1.30 (t -9.1) | szakaszok [-1.57, -0.84, -0.96]
+  három emelkedő hullám, beszállás a visszahúzódásban  kripto      4109 kötés | nyerő 34.9% | bruttó +0.30 bp (t +1.3) | spreaddel +0.21 | jutalékkal -0.39 (t -1.7) | szakaszok [None, -0.2, -0.45]
+  három gyengülő lökés, fordulóra                      mind       23972 kötés | nyerő 35.4% | bruttó +0.66 bp (t +4.7) | spreaddel -0.09 | jutalékkal -0.69 (t -4.8) | szakaszok [-0.8, -0.6, -0.53]
+  három gyengülő lökés, fordulóra                      nemesfem   20398 kötés | nyerő 35.2% | bruttó +0.65 bp (t +4.1) | spreaddel -0.21 | jutalékkal -0.81 (t -5.0) | szakaszok [-0.8, -0.65, -0.99]
+  három gyengülő lökés, fordulóra                      kripto      3574 kötés | nyerő 36.4% | bruttó +0.71 bp (t +3.2) | spreaddel +0.63 | jutalékkal +0.03 (t +0.1) | szakaszok [None, -0.41, 0.19]
+  zászló nagy lökés után, kitöréskor                   mind       14412 kötés | nyerő 34.9% | bruttó -0.11 bp (t -0.6) | spreaddel -0.87 | jutalékkal -1.47 (t -7.9) | szakaszok [-1.86, -0.99, -1.15]
+  zászló nagy lökés után, kitöréskor                   nemesfem   12394 kötés | nyerő 34.6% | bruttó -0.20 bp (t -1.0) | spreaddel -1.08 | jutalékkal -1.68 (t -8.0) | szakaszok [-1.86, -1.17, -1.68]
+  zászló nagy lökés után, kitöréskor                   kripto      2018 kötés | nyerő 36.8% | bruttó +0.49 bp (t +1.2) | spreaddel +0.41 | jutalékkal -0.18 (t -0.5) | szakaszok [None, -0.1, -0.21]
+  öt hullám vége, fordulóra                            mind       10734 kötés | nyerő 35.8% | bruttó +0.70 bp (t +3.5) | spreaddel -0.03 | jutalékkal -0.63 (t -3.1) | szakaszok [-0.76, -0.54, -0.45]
+  öt hullám vége, fordulóra                            nemesfem    9176 kötés | nyerő 35.7% | bruttó +0.68 bp (t +3.1) | spreaddel -0.15 | jutalékkal -0.75 (t -3.4) | szakaszok [-0.76, -0.75, -0.74]
+  öt hullám vége, fordulóra                            kripto      1558 kötés | nyerő 36.5% | bruttó +0.80 bp (t +1.9) | spreaddel +0.72 | jutalékkal +0.12 (t +0.3) | szakaszok [None, 0.39, 0.02]
+
+=== nagyobb (több perc) hullámok, cél = 1 x kockázat ===
+  1-2 hullám után a 3. hullám, kitöréskor              mind        5610 kötés | nyerő 47.1% | bruttó -0.46 bp (t -0.9) | spreaddel -1.16 | jutalékkal -1.76 (t -3.5) | szakaszok [-2.02, -1.07, -1.81]
+  1-2 hullám után a 3. hullám, kitöréskor              nemesfem    4834 kötés | nyerő 47.1% | bruttó -0.35 bp (t -0.6) | spreaddel -1.17 | jutalékkal -1.77 (t -3.2) | szakaszok [-2.02, -0.7, -2.08]
+  1-2 hullám után a 3. hullám, kitöréskor              kripto       776 kötés | nyerő 46.9% | bruttó -1.08 bp (t -1.0) | spreaddel -1.14 | jutalékkal -1.74 (t -1.6) | szakaszok [None, -2.79, -1.35]
+  ABC visszahúzódás vége trendirányba                  mind        1099 kötés | nyerő 48.2% | bruttó -0.15 bp (t -0.2) | spreaddel -0.93 | jutalékkal -1.53 (t -1.9) | szakaszok [-2.45, -0.56, -0.32]
+  ABC visszahúzódás vége trendirányba                  nemesfem     953 kötés | nyerő 48.2% | bruttó -0.24 bp (t -0.3) | spreaddel -1.13 | jutalékkal -1.73 (t -2.0) | szakaszok [-2.45, -1.27, 0.27]
+  ABC visszahúzódás vége trendirányba                  kripto       146 kötés | nyerő 48.6% | bruttó +0.41 bp (t +0.2) | spreaddel +0.35 | jutalékkal -0.25 (t -0.1) | szakaszok [None, 2.45, -1.31]
+  dupla alj / dupla tető, kitöréskor                   mind        7260 kötés | nyerő 48.4% | bruttó +0.46 bp (t +1.0) | spreaddel -0.24 | jutalékkal -0.84 (t -1.7) | szakaszok [-0.94, -0.81, -0.67]
+  dupla alj / dupla tető, kitöréskor                   nemesfem    6199 kötés | nyerő 48.3% | bruttó +0.41 bp (t +0.8) | spreaddel -0.40 | jutalékkal -1.00 (t -1.9) | szakaszok [-0.94, -0.53, -1.64]
+  dupla alj / dupla tető, kitöréskor                   kripto      1061 kötés | nyerő 49.2% | bruttó +0.77 bp (t +0.8) | spreaddel +0.71 | jutalékkal +0.11 (t +0.1) | szakaszok [None, -2.0, 0.93]
+  fej-váll, kitöréskor                                 mind        3314 kötés | nyerő 47.4% | bruttó +0.58 bp (t +0.9) | spreaddel -0.14 | jutalékkal -0.74 (t -1.1) | szakaszok [-0.66, -0.59, -1.01]
+  fej-váll, kitöréskor                                 nemesfem    2831 kötés | nyerő 47.3% | bruttó +0.55 bp (t +0.7) | spreaddel -0.29 | jutalékkal -0.89 (t -1.2) | szakaszok [-0.66, -0.63, -1.83]
+  fej-váll, kitöréskor                                 kripto       483 kötés | nyerő 48.4% | bruttó +0.79 bp (t +0.8) | spreaddel +0.73 | jutalékkal +0.13 (t +0.1) | szakaszok [None, -0.42, 0.36]
+  három emelkedő hullám, beszállás a visszahúzódásban  mind        6814 kötés | nyerő 47.3% | bruttó -0.20 bp (t -0.5) | spreaddel -0.92 | jutalékkal -1.52 (t -4.0) | szakaszok [-2.08, -1.54, -0.48]
+  három emelkedő hullám, beszállás a visszahúzódásban  nemesfem    5842 kötés | nyerő 47.0% | bruttó -0.31 bp (t -0.7) | spreaddel -1.13 | jutalékkal -1.73 (t -4.1) | szakaszok [-2.08, -1.5, -0.96]
+  három emelkedő hullám, beszállás a visszahúzódásban  kripto       972 kötés | nyerő 49.0% | bruttó +0.44 bp (t +0.6) | spreaddel +0.37 | jutalékkal -0.23 (t -0.3) | szakaszok [None, -1.74, 0.32]
+  három gyengülő lökés, fordulóra                      mind        5878 kötés | nyerő 49.6% | bruttó +0.24 bp (t +0.7) | spreaddel -0.45 | jutalékkal -1.05 (t -3.0) | szakaszok [-0.8, -1.75, -0.96]
+  három gyengülő lökés, fordulóra                      nemesfem    5032 kötés | nyerő 49.5% | bruttó +0.24 bp (t +0.6) | spreaddel -0.56 | jutalékkal -1.16 (t -3.0) | szakaszok [-0.8, -2.04, -1.28]
+  három gyengülő lökés, fordulóra                      kripto       846 kötés | nyerő 50.4% | bruttó +0.26 bp (t +0.3) | spreaddel +0.19 | jutalékkal -0.41 (t -0.5) | szakaszok [None, -0.35, -0.43]
+  zászló nagy lökés után, kitöréskor                   mind        2945 kötés | nyerő 45.5% | bruttó -1.39 bp (t -2.4) | spreaddel -2.11 | jutalékkal -2.71 (t -4.7) | szakaszok [-3.94, -2.51, -0.81]
+  zászló nagy lökés után, kitöréskor                   nemesfem    2573 kötés | nyerő 45.4% | bruttó -1.52 bp (t -2.5) | spreaddel -2.33 | jutalékkal -2.93 (t -4.8) | szakaszok [-3.94, -3.15, -0.23]
+  zászló nagy lökés után, kitöréskor                   kripto       372 kötés | nyerő 46.5% | bruttó -0.50 bp (t -0.3) | spreaddel -0.58 | jutalékkal -1.18 (t -0.7) | szakaszok [None, 1.24, -2.02]
+  öt hullám vége, fordulóra                            mind        2359 kötés | nyerő 50.1% | bruttó -0.25 bp (t -0.4) | spreaddel -0.91 | jutalékkal -1.51 (t -2.5) | szakaszok [-1.64, -2.11, -0.83]
+  öt hullám vége, fordulóra                            nemesfem    2052 kötés | nyerő 50.1% | bruttó -0.35 bp (t -0.5) | spreaddel -1.11 | jutalékkal -1.71 (t -2.6) | szakaszok [-1.64, -2.36, -1.24]
+  öt hullám vége, fordulóra                            kripto       307 kötés | nyerő 49.8% | bruttó +0.47 bp (t +0.4) | spreaddel +0.41 | jutalékkal -0.19 (t -0.2) | szakaszok [None, -0.48, -0.11]
+
+=== nagyobb (több perc) hullámok, cél = 2 x kockázat ===
+  1-2 hullám után a 3. hullám, kitöréskor              mind        5610 kötés | nyerő 35.7% | bruttó -0.43 bp (t -0.6) | spreaddel -1.15 | jutalékkal -1.75 (t -2.5) | szakaszok [-1.97, -1.66, -1.39]
+  1-2 hullám után a 3. hullám, kitöréskor              nemesfem    4834 kötés | nyerő 35.6% | bruttó -0.45 bp (t -0.6) | spreaddel -1.27 | jutalékkal -1.87 (t -2.4) | szakaszok [-1.97, -1.47, -1.98]
+  1-2 hullám után a 3. hullám, kitöréskor              kripto       776 kötés | nyerő 36.7% | bruttó -0.28 bp (t -0.2) | spreaddel -0.36 | jutalékkal -0.96 (t -0.7) | szakaszok [None, -2.52, -0.37]
+  ABC visszahúzódás vége trendirányba                  mind        1099 kötés | nyerő 35.8% | bruttó +1.45 bp (t +1.3) | spreaddel +0.63 | jutalékkal +0.03 (t +0.0) | szakaszok [-0.57, 0.63, 0.84]
+  ABC visszahúzódás vége trendirányba                  nemesfem     953 kötés | nyerő 35.6% | bruttó +1.38 bp (t +1.1) | spreaddel +0.44 | jutalékkal -0.16 (t -0.1) | szakaszok [-0.57, 0.05, 1.0]
+  ABC visszahúzódás vége trendirányba                  kripto       146 kötés | nyerő 37.0% | bruttó +1.94 bp (t +0.8) | spreaddel +1.87 | jutalékkal +1.27 (t +0.5) | szakaszok [None, 3.08, 0.56]
+  dupla alj / dupla tető, kitöréskor                   mind        7260 kötés | nyerő 37.9% | bruttó +0.25 bp (t +0.4) | spreaddel -0.48 | jutalékkal -1.08 (t -1.8) | szakaszok [-1.09, -1.0, -1.11]
+  dupla alj / dupla tető, kitöréskor                   nemesfem    6199 kötés | nyerő 38.1% | bruttó +0.45 bp (t +0.7) | spreaddel -0.39 | jutalékkal -0.99 (t -1.5) | szakaszok [-1.09, -0.14, -1.53]
+  dupla alj / dupla tető, kitöréskor                   kripto      1061 kötés | nyerő 36.8% | bruttó -0.93 bp (t -0.8) | spreaddel -0.99 | jutalékkal -1.59 (t -1.4) | szakaszok [None, -4.63, -0.42]
+  fej-váll, kitöréskor                                 mind        3314 kötés | nyerő 36.1% | bruttó -0.12 bp (t -0.2) | spreaddel -0.85 | jutalékkal -1.46 (t -1.9) | szakaszok [-1.49, -1.94, -1.0]
+  fej-váll, kitöréskor                                 nemesfem    2831 kötés | nyerő 36.1% | bruttó -0.06 bp (t -0.1) | spreaddel -0.91 | jutalékkal -1.51 (t -1.7) | szakaszok [-1.49, -2.16, -0.91]
+  fej-váll, kitöréskor                                 kripto       483 kötés | nyerő 36.4% | bruttó -0.44 bp (t -0.3) | spreaddel -0.52 | jutalékkal -1.11 (t -0.8) | szakaszok [None, -1.04, -1.15]
+  három emelkedő hullám, beszállás a visszahúzódásban  mind        6814 kötés | nyerő 33.9% | bruttó +0.92 bp (t +1.5) | spreaddel +0.19 | jutalékkal -0.41 (t -0.7) | szakaszok [-0.52, -0.96, 0.22]
+  három emelkedő hullám, beszállás a visszahúzódásban  nemesfem    5842 kötés | nyerő 34.1% | bruttó +0.98 bp (t +1.4) | spreaddel +0.14 | jutalékkal -0.46 (t -0.7) | szakaszok [-0.52, -0.66, -0.1]
+  három emelkedő hullám, beszállás a visszahúzódásban  kripto       972 kötés | nyerő 32.9% | bruttó +0.60 bp (t +0.5) | spreaddel +0.52 | jutalékkal -0.08 (t -0.1) | szakaszok [None, -2.36, 0.77]
+  három gyengülő lökés, fordulóra                      mind        5878 kötés | nyerő 36.4% | bruttó +1.15 bp (t +2.5) | spreaddel +0.43 | jutalékkal -0.17 (t -0.4) | szakaszok [0.41, -1.19, -0.43]
+  három gyengülő lökés, fordulóra                      nemesfem    5032 kötés | nyerő 36.5% | bruttó +1.18 bp (t +2.3) | spreaddel +0.34 | jutalékkal -0.26 (t -0.5) | szakaszok [0.41, -1.12, -1.33]
+  három gyengülő lökés, fordulóra                      kripto       846 kötés | nyerő 35.7% | bruttó +1.01 bp (t +1.0) | spreaddel +0.95 | jutalékkal +0.35 (t +0.4) | szakaszok [None, -1.55, 1.04]
+  zászló nagy lökés után, kitöréskor                   mind        2945 kötés | nyerő 34.2% | bruttó -0.48 bp (t -0.6) | spreaddel -1.22 | jutalékkal -1.82 (t -2.3) | szakaszok [-2.38, -1.69, -0.98]
+  zászló nagy lökés után, kitöréskor                   nemesfem    2573 kötés | nyerő 34.2% | bruttó -0.45 bp (t -0.5) | spreaddel -1.28 | jutalékkal -1.88 (t -2.2) | szakaszok [-2.38, -2.57, -0.03]
+  zászló nagy lökés után, kitöréskor                   kripto       372 kötés | nyerő 33.9% | bruttó -0.68 bp (t -0.4) | spreaddel -0.75 | jutalékkal -1.35 (t -0.7) | szakaszok [None, 3.41, -2.98]
+  öt hullám vége, fordulóra                            mind        2359 kötés | nyerő 36.7% | bruttó +0.50 bp (t +0.6) | spreaddel -0.19 | jutalékkal -0.79 (t -0.9) | szakaszok [-0.8, -1.63, -0.13]
+  öt hullám vége, fordulóra                            nemesfem    2052 kötés | nyerő 36.6% | bruttó +0.22 bp (t +0.2) | spreaddel -0.56 | jutalékkal -1.16 (t -1.3) | szakaszok [-0.8, -1.83, -1.45]
+  öt hullám vége, fordulóra                            kripto       307 kötés | nyerő 36.8% | bruttó +2.34 bp (t +1.3) | spreaddel +2.28 | jutalékkal +1.68 (t +0.9) | szakaszok [None, -0.31, 2.25]
+
+=== Az utolsó négy hullám minden lehetséges alakja: merre indul el előbb egy hullámnyit? ===
+Az alak: az utolsó / utolsó előtti / az előtti hullám mekkora részét vette vissza az előzőnek. A tükörképek összevonva, a „folytatás” az éppen elindult irány.
+  kicsi ( kicsi/kicsi/teljes               813 eset -> folytatás találat 50.6% / 53.0% | bruttó +0.04 bp (t +0.1), költség 1.18 bp
+  kicsi ( kicsi/közepes/közepes            868 eset -> folytatás találat 51.1% / 50.2% | bruttó -0.30 bp (t -0.8), költség 1.24 bp
+  kicsi ( kicsi/közepes/teljes            4504 eset -> folytatás találat 53.0% / 52.3% | bruttó +0.05 bp (t +0.3), költség 1.18 bp
+  kicsi ( kicsi/teljes/kicsi              5949 eset -> folytatás találat 48.1% / 51.5% | bruttó +0.32 bp (t +1.8), költség 1.16 bp
+  kicsi ( kicsi/teljes/közepes           12295 eset -> fordulat  találat 51.5% / 49.9% | bruttó +0.04 bp (t +0.3), költség 1.20 bp
+  kicsi ( kicsi/teljes/teljes            13069 eset -> folytatás találat 50.4% / 49.9% | bruttó -0.17 bp (t -1.2), költség 1.14 bp
+  kicsi ( közepes/kicsi/közepes           1242 eset -> fordulat  találat 54.0% / 55.4% | bruttó +0.98 bp (t +2.5), költség 1.37 bp
+  kicsi ( közepes/kicsi/teljes            8664 eset -> folytatás találat 50.8% / 52.8% | bruttó +0.35 bp (t +2.8), költség 1.27 bp
+  kicsi ( közepes/közepes/kicsi           2433 eset -> fordulat  találat 54.0% / 51.1% | bruttó +0.16 bp (t +0.6), költség 1.27 bp
+  kicsi ( közepes/közepes/közepes         8542 eset -> fordulat  találat 53.8% / 49.2% | bruttó -0.09 bp (t -0.7), költség 1.25 bp
+  kicsi ( közepes/közepes/teljes         17024 eset -> folytatás találat 50.6% / 51.6% | bruttó +0.19 bp (t +1.7), költség 1.24 bp
+  kicsi ( közepes/teljes/kicsi           10505 eset -> folytatás találat 50.3% / 51.2% | bruttó +0.15 bp (t +1.1), költség 1.17 bp
+  kicsi ( közepes/teljes/közepes         20024 eset -> fordulat  találat 50.9% / 49.4% | bruttó -0.13 bp (t -1.2), költség 1.22 bp
+  kicsi ( közepes/teljes/teljes          13791 eset -> folytatás találat 50.1% / 51.0% | bruttó +0.00 bp (t +0.0), költség 1.15 bp
+  kicsi ( teljes/kicsi/kicsi               673 eset -> folytatás találat 55.7% / 49.7% | bruttó -0.18 bp (t -0.4), költség 1.17 bp
+  kicsi ( teljes/kicsi/közepes            4218 eset -> fordulat  találat 52.5% / 48.7% | bruttó -0.01 bp (t -0.1), költség 1.21 bp
+  kicsi ( teljes/kicsi/teljes            21831 eset -> fordulat  találat 48.8% / 46.5% | bruttó -0.45 bp (t -4.2), költség 1.20 bp
+  kicsi ( teljes/közepes/kicsi            7518 eset -> folytatás találat 51.1% / 52.1% | bruttó +0.35 bp (t +2.3), költség 1.25 bp
+  kicsi ( teljes/közepes/közepes         18612 eset -> fordulat  találat 50.0% / 48.3% | bruttó -0.25 bp (t -2.9), költség 1.23 bp
+  kicsi ( teljes/közepes/teljes          22805 eset -> folytatás találat 51.3% / 50.6% | bruttó +0.00 bp (t +0.0), költség 1.16 bp
+  kicsi ( teljes/teljes/kicsi            10273 eset -> fordulat  találat 50.9% / 48.3% | bruttó -0.14 bp (t -1.3), költség 1.15 bp
+  kicsi ( teljes/teljes/közepes          16601 eset -> folytatás találat 50.4% / 51.2% | bruttó -0.05 bp (t -0.5), költség 1.18 bp
+  kicsi ( teljes/teljes/teljes            8034 eset -> folytatás találat 52.4% / 52.6% | bruttó +0.30 bp (t +1.8), költség 1.09 bp
+  nagyobb kicsi/közepes/teljes            1057 eset -> fordulat  találat 54.1% / 51.2% | bruttó +0.77 bp (t +1.1), költség 1.16 bp
+  nagyobb kicsi/teljes/kicsi              1102 eset -> fordulat  találat 54.3% / 50.1% | bruttó -0.07 bp (t -0.1), költség 1.11 bp
+  nagyobb kicsi/teljes/közepes            2867 eset -> fordulat  találat 53.7% / 49.9% | bruttó -0.20 bp (t -0.4), költség 1.18 bp
+  nagyobb kicsi/teljes/teljes             2964 eset -> fordulat  találat 51.1% / 50.8% | bruttó +0.17 bp (t +0.3), költség 1.17 bp
+  nagyobb közepes/kicsi/közepes            340 eset -> fordulat  találat 54.4% / 47.9% | bruttó -0.06 bp (t -0.0), költség 1.36 bp
+  nagyobb közepes/kicsi/teljes            1975 eset -> fordulat  találat 50.6% / 50.0% | bruttó +0.51 bp (t +0.8), költség 1.20 bp
+  nagyobb közepes/közepes/kicsi            622 eset -> fordulat  találat 56.2% / 44.9% | bruttó -1.80 bp (t -1.6), költség 1.28 bp
+  nagyobb közepes/közepes/közepes         2397 eset -> fordulat  találat 54.8% / 50.7% | bruttó +0.85 bp (t +1.4), költség 1.22 bp
+  nagyobb közepes/közepes/teljes          4510 eset -> fordulat  találat 49.7% / 50.4% | bruttó -0.02 bp (t -0.0), költség 1.16 bp
+  nagyobb közepes/teljes/kicsi            2421 eset -> folytatás találat 47.5% / 52.1% | bruttó +0.79 bp (t +1.3), költség 1.15 bp
+  nagyobb közepes/teljes/közepes          5416 eset -> fordulat  találat 51.3% / 51.0% | bruttó +0.25 bp (t +0.5), költség 1.18 bp
+  nagyobb közepes/teljes/teljes           3832 eset -> folytatás találat 48.8% / 50.3% | bruttó -0.05 bp (t -0.1), költség 1.16 bp
+  nagyobb teljes/kicsi/közepes            1003 eset -> folytatás találat 55.5% / 51.0% | bruttó +0.80 bp (t +1.1), költség 1.15 bp
+  nagyobb teljes/kicsi/teljes             4770 eset -> folytatás találat 52.0% / 52.7% | bruttó +0.46 bp (t +0.9), költség 1.18 bp
+  nagyobb teljes/közepes/kicsi            1712 eset -> fordulat  találat 52.7% / 49.6% | bruttó -0.50 bp (t -0.7), költség 1.20 bp
+  nagyobb teljes/közepes/közepes          4875 eset -> folytatás találat 51.0% / 49.7% | bruttó -0.48 bp (t -1.1), költség 1.18 bp
+  nagyobb teljes/közepes/teljes           6098 eset -> folytatás találat 51.2% / 51.5% | bruttó +0.17 bp (t +0.5), költség 1.18 bp
+  nagyobb teljes/teljes/kicsi             2408 eset -> fordulat  találat 52.3% / 48.2% | bruttó -0.11 bp (t -0.2), költség 1.21 bp
+  nagyobb teljes/teljes/közepes           4395 eset -> fordulat  találat 49.5% / 47.9% | bruttó -0.81 bp (t -1.9), költség 1.20 bp
+  nagyobb teljes/teljes/teljes            2181 eset -> folytatás találat 52.4% / 49.4% | bruttó -0.76 bp (t -1.2), költség 1.14 bp
+
+Kipróbált minta: 96, költség után minden szakaszban nyerő (t >= 3): 0; hullámalak: 43, költség után nyerő (t >= 3): 0

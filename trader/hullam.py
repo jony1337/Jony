@@ -33,7 +33,9 @@ SHAPE = ("kicsi", "közepes", "teljes")
 
 
 def group(sym: str) -> str:
-    return "nemesfem" if sym.startswith("XA") else "deviza" if len(sym) == 6 and sym.isalpha() else "index"
+    if sym.startswith("BTC"):
+        return "kripto"
+    return "nemesfem" if sym.startswith(("XA", "PAXG")) else "deviza" if len(sym) == 6 or sym == "EURUSDT" else "index"
 
 
 # ------------------------------------------------------------------ adat
@@ -88,7 +90,7 @@ def download(out: Path, months: int) -> None:
 
 def load(folder: Path) -> dict[str, dict]:
     out = {}
-    for sym in SYMBOLS:
+    for sym in sorted({f.name.split(".")[0] for f in folder.glob("*.npz")}):
         parts = [np.load(f) for f in sorted(folder.glob(f"{sym}.*.npz"))]
         if parts:
             d = {c: np.concatenate([p[c] for p in parts]) for c in COLS}
@@ -298,7 +300,7 @@ def run(folder: Path) -> dict:
         for r_ in TARGETS:
             say(f"\n=== {sc} hullámok, cél = {r_:g} x kockázat ===")
             for nm in sorted(set(name)):
-                for g in ("mind", "deviza", "nemesfem", "index"):
+                for g in ("mind", "deviza", "nemesfem", "index", "kripto"):
                     m = (name == nm) & (scale == sc) & (R == r_) & ((grp == g) | (g == "mind"))
                     if m.sum() < 100:
                         continue

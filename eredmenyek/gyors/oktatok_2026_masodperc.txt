@@ -1,0 +1,47 @@
+Al Brooks: második beszállás (H2/L2), 5 perc   mind         6068 kötés | nyerő 45.2% | bruttó  -1.46 bp (t -4.0) | költség után  -2.82 bp (t -7.7) | kockázat 13.2 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   BTCUSDT       866 kötés | nyerő 47.2% | bruttó  -1.16 bp (t -1.7) | költség után  -1.82 bp (t -2.6) | kockázat 14.4 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   XAGUSDT      2476 kötés | nyerő 43.6% | bruttó  -2.39 bp (t -3.4) | költség után  -4.58 bp (t -6.4) | kockázat 20.3 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   XAUUSDT      2726 kötés | nyerő 46.0% | bruttó  -0.71 bp (t -2.3) | költség után  -1.55 bp (t -5.1) | kockázat 9.3 bp
+Al Brooks: második beszállás, 1 perc           mind        23528 kötés | nyerő 45.6% | bruttó  -0.33 bp (t -3.6) | költség után  -1.71 bp (t -16.9) | kockázat 6.5 bp
+Al Brooks: második beszállás, 1 perc           BTCUSDT      3293 kötés | nyerő 47.8% | bruttó  -0.48 bp (t -2.4) | költség után  -1.17 bp (t -5.7) | kockázat 6.7 bp
+Al Brooks: második beszállás, 1 perc           XAGUSDT      9669 kötés | nyerő 43.8% | bruttó  -0.39 bp (t -1.9) | költség után  -2.56 bp (t -12.2) | kockázat 10.0 bp
+Al Brooks: második beszállás, 1 perc           XAUUSDT     10566 kötés | nyerő 46.6% | bruttó  -0.23 bp (t -3.0) | költség után  -1.10 bp (t -13.1) | kockázat 4.3 bp
+Casper SMC: nyitó sáv + rés                    mind          334 kötés | nyerő 22.8% | bruttó  -3.47 bp (t -2.5) | költség után  -5.01 bp (t -3.5) | kockázat 11.0 bp
+Casper SMC: nyitó sáv + rés                    BTCUSDT        41 kötés | nyerő 14.6% | bruttó  -8.09 bp (t -2.9) | költség után  -8.76 bp (t -3.1) | kockázat 11.9 bp
+Casper SMC: nyitó sáv + rés                    XAGUSDT       157 kötés | nyerő 22.3% | bruttó  -5.07 bp (t -2.0) | költség után  -7.40 bp (t -2.9) | kockázat 15.3 bp
+Casper SMC: nyitó sáv + rés                    XAUUSDT       136 kötés | nyerő 25.7% | bruttó  -0.23 bp (t -0.1) | költség után  -1.13 bp (t -0.7) | kockázat 7.8 bp
+Data Trader: 4 órás sáv                        mind         2711 kötés | nyerő 35.8% | bruttó  -2.46 bp (t -1.5) | költség után  -3.81 bp (t -2.3) | kockázat 28.2 bp
+Data Trader: 4 órás sáv                        BTCUSDT       372 kötés | nyerő 39.2% | bruttó  +3.38 bp (t +0.8) | költség után  +2.71 bp (t +0.7) | kockázat 29.3 bp
+Data Trader: 4 órás sáv                        XAGUSDT      1138 kötés | nyerő 36.6% | bruttó  -2.09 bp (t -0.7) | költség után  -4.19 bp (t -1.4) | kockázat 41.9 bp
+Data Trader: 4 órás sáv                        XAUUSDT      1201 kötés | nyerő 33.9% | bruttó  -4.61 bp (t -3.0) | költség után  -5.47 bp (t -3.5) | kockázat 18.8 bp
+Graystone: visszahúzódás + elnyelő gyertya     mind          116 kötés | nyerő 59.5% | bruttó +21.04 bp (t +1.7) | költség után +19.74 bp (t +1.6) | kockázat 60.8 bp
+Graystone: visszahúzódás + elnyelő gyertya     XAGUSDT        52 kötés | nyerő 42.3% | bruttó  +4.80 bp (t +0.2) | költség után  +2.86 bp (t +0.1) | kockázat 81.1 bp
+Graystone: visszahúzódás + elnyelő gyertya     XAUUSDT        49 kötés | nyerő 77.6% | bruttó +33.55 bp (t +2.9) | költség után +32.77 bp (t +2.9) | kockázat 43.1 bp
+ICT: Silver Bullet                             mind         1126 kötés | nyerő 33.7% | bruttó  +1.46 bp (t +1.5) | költség után  +0.09 bp (t +0.1) | kockázat 11.3 bp
+ICT: Silver Bullet                             BTCUSDT       138 kötés | nyerő 32.6% | bruttó  +0.23 bp (t +0.1) | költség után  -0.47 bp (t -0.2) | kockázat 12.6 bp
+ICT: Silver Bullet                             XAGUSDT       474 kötés | nyerő 31.4% | bruttó  +1.69 bp (t +0.9) | költség után  -0.46 bp (t -0.3) | kockázat 15.0 bp
+ICT: Silver Bullet                             XAUUSDT       514 kötés | nyerő 36.2% | bruttó  +1.58 bp (t +1.7) | költség után  +0.76 bp (t +0.8) | kockázat 7.6 bp
+Micro pullback, egész nap                      mind         1479 kötés | nyerő 32.3% | bruttó  +0.05 bp (t +0.1) | költség után  -1.45 bp (t -3.1) | kockázat 6.2 bp
+Micro pullback, egész nap                      BTCUSDT       149 kötés | nyerő 30.9% | bruttó  -0.23 bp (t -0.2) | költség után  -0.89 bp (t -0.8) | kockázat 5.4 bp
+Micro pullback, egész nap                      XAGUSDT       739 kötés | nyerő 32.2% | bruttó  -0.00 bp (t -0.0) | költség után  -2.22 bp (t -2.6) | kockázat 8.5 bp
+Micro pullback, egész nap                      XAUUSDT       591 kötés | nyerő 32.8% | bruttó  +0.19 bp (t +0.4) | költség után  -0.64 bp (t -1.4) | kockázat 3.9 bp
+ProRealAlgos: One Candle                       mind           87 kötés | nyerő 34.5% | bruttó +17.76 bp (t +1.8) | költség után +16.48 bp (t +1.7) | kockázat 32.3 bp
+ProRealAlgos: One Candle                       XAGUSDT        37 kötés | nyerő 40.5% | bruttó +30.15 bp (t +1.6) | költség után +28.22 bp (t +1.5) | kockázat 48.7 bp
+ProRealAlgos: One Candle                       XAUUSDT        37 kötés | nyerő 27.0% | bruttó  +9.40 bp (t +0.8) | költség után  +8.54 bp (t +0.7) | kockázat 20.0 bp
+Riley Coleman: szerkezettörés                  mind         3016 kötés | nyerő 27.3% | bruttó  +0.63 bp (t +0.4) | költség után  -0.79 bp (t -0.5) | kockázat 23.3 bp
+Riley Coleman: szerkezettörés                  BTCUSDT       379 kötés | nyerő 30.3% | bruttó  +4.40 bp (t +1.3) | költség után  +3.73 bp (t +1.1) | kockázat 27.0 bp
+Riley Coleman: szerkezettörés                  XAGUSDT      1279 kötés | nyerő 26.0% | bruttó  -1.17 bp (t -0.5) | költség után  -3.39 bp (t -1.4) | kockázat 33.2 bp
+Riley Coleman: szerkezettörés                  XAUUSDT      1358 kötés | nyerő 27.7% | bruttó  +1.26 bp (t +1.0) | költség után  +0.40 bp (t +0.3) | kockázat 16.0 bp
+Ross Cameron: micro pullback, 9:30-11          mind          107 kötés | nyerő 29.9% | bruttó  -0.70 bp (t -0.2) | költség után  -2.10 bp (t -0.7) | kockázat 12.5 bp
+Ross Cameron: micro pullback, 9:30-11          XAGUSDT        53 kötés | nyerő 32.1% | bruttó  -0.89 bp (t -0.2) | költség után  -2.90 bp (t -0.5) | kockázat 16.6 bp
+Ross Cameron: micro pullback, 9:30-11          XAUUSDT        46 kötés | nyerő 26.1% | bruttó  -2.07 bp (t -0.9) | költség után  -2.90 bp (t -1.3) | kockázat 8.8 bp
+The Rumers: Sneaky Pivot                       mind           46 kötés | nyerő 41.3% | bruttó  -5.74 bp (t -0.4) | költség után  -6.91 bp (t -0.5) | kockázat 80.9 bp
+The Rumers: Sneaky Pivot                       XAUUSDT        20 kötés | nyerő 55.0% | bruttó +17.20 bp (t +1.3) | költség után +16.42 bp (t +1.2) | kockázat 51.4 bp
+TradingLab: MACD + 200 EMA, 5 perc             mind         3528 kötés | nyerő 40.8% | bruttó  +1.66 bp (t +0.9) | költség után  +0.28 bp (t +0.2) | kockázat 20.4 bp
+TradingLab: MACD + 200 EMA, 5 perc             BTCUSDT       421 kötés | nyerő 41.6% | bruttó  +6.17 bp (t +1.4) | költség után  +5.49 bp (t +1.2) | kockázat 25.0 bp
+TradingLab: MACD + 200 EMA, 5 perc             XAGUSDT      1528 kötés | nyerő 38.9% | bruttó  +0.95 bp (t +0.3) | költség után  -1.21 bp (t -0.4) | kockázat 30.5 bp
+TradingLab: MACD + 200 EMA, 5 perc             XAUUSDT      1579 kötés | nyerő 42.5% | bruttó  +1.15 bp (t +0.7) | költség után  +0.33 bp (t +0.2) | kockázat 14.6 bp
+Zarattini: nyitó 5 perc iránya                 mind          535 kötés | nyerő 18.1% | bruttó  +0.72 bp (t +0.2) | költség után  -0.71 bp (t -0.2) | kockázat 23.7 bp
+Zarattini: nyitó 5 perc iránya                 BTCUSDT        65 kötés | nyerő 23.1% | bruttó +20.44 bp (t +1.4) | költség után +19.76 bp (t +1.4) | kockázat 29.9 bp
+Zarattini: nyitó 5 perc iránya                 XAGUSDT       233 kötés | nyerő 16.3% | bruttó  -5.13 bp (t -0.8) | költség után  -7.34 bp (t -1.1) | kockázat 35.8 bp
+Zarattini: nyitó 5 perc iránya                 XAUUSDT       237 kötés | nyerő 18.6% | bruttó  +1.05 bp (t +0.3) | költség után  +0.19 bp (t +0.1) | kockázat 15.9 bp

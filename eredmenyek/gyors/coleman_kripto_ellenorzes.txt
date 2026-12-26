@@ -1,0 +1,24 @@
+BTCUSDT valodi: egyszerre egy kötés n=3685 (2.3/nap), kockázat 33 bp, nyerő 30%, bruttó +5.54 (t 4.1)
+   költség 1.6 bp: +3.94 bp (t 2.9), R +0.083 (t 3.0); 0,5% kockázat/kötés: +24.6%/év, max visszaesés 33% | évek R: 2020:+0.16 2021:+0.15 2022:+0.05 2023:+0.11 2024:+0.10 2025:+0.05 2026:+0.01
+   költség 3 bp: +2.54 bp (t 1.9), R +0.029 (t 1.0); 0,5% kockázat/kötés: +8.6%/év, max visszaesés 58% | évek R: 2020:+0.10 2021:+0.11 2022:+0.01 2023:+0.03 2024:+0.05 2025:-0.01 2026:-0.04
+   költség 5 bp: +0.54 bp (t 0.4), R -0.048 (t -1.7); 0,5% kockázat/kötés: -14.1%/év, max visszaesés 125% | évek R: 2020:+0.02 2021:+0.05 2022:-0.05 2023:-0.08 2024:-0.01 2025:-0.09 2026:-0.12
+   költség 8 bp: -2.46 bp (t -1.8), R -0.162 (t -5.6); 0,5% kockázat/kötés: -47.7%/év, max visszaesés 312% | évek R: 2020:-0.11 2021:-0.03 2022:-0.15 2023:-0.24 2024:-0.12 2025:-0.21 2026:-0.23
+BTCUSDT veletlen: egyszerre egy kötés n=3702 (2.3/nap), kockázat 33 bp, nyerő 28%, bruttó +2.40 (t 1.9)
+ETHUSDT valodi: egyszerre egy kötés n=3686 (2.3/nap), kockázat 39 bp, nyerő 30%, bruttó +7.87 (t 4.9)
+   költség 1.6 bp: +6.27 bp (t 3.9), R +0.092 (t 3.4); 0,5% kockázat/kötés: +27.3%/év, max visszaesés 29% | évek R: 2020:+0.03 2021:+0.08 2022:+0.08 2023:+0.04 2024:+0.15 2025:+0.21 2026:+0.01
+   költség 3 bp: +4.87 bp (t 3.0), R +0.047 (t 1.7); 0,5% kockázat/kötés: +14.0%/év, max visszaesés 51% | évek R: 2020:-0.01 2021:+0.05 2022:+0.04 2023:-0.04 2024:+0.11 2025:+0.17 2026:-0.03
+   költség 5 bp: +2.87 bp (t 1.8), R -0.017 (t -0.6); 0,5% kockázat/kötés: -4.9%/év, max visszaesés 90% | évek R: 2020:-0.08 2021:+0.00 2022:-0.02 2023:-0.14 2024:+0.05 2025:+0.12 2026:-0.09
+   költség 8 bp: -0.13 bp (t -0.1), R -0.112 (t -3.9); 0,5% kockázat/kötés: -33.0%/év, max visszaesés 220% | évek R: 2020:-0.17 2021:-0.07 2022:-0.10 2023:-0.30 2024:-0.05 2025:+0.05 2026:-0.19
+ETHUSDT veletlen: egyszerre egy kötés n=3683 (2.3/nap), kockázat 40 bp, nyerő 27%, bruttó +0.91 (t 0.6)
+SOLUSDT valodi: egyszerre egy kötés n=3441 (2.1/nap), kockázat 55 bp, nyerő 29%, bruttó +3.32 (t 1.4)
+   költség 1.6 bp: +1.72 bp (t 0.7), R +0.059 (t 2.0); 0,5% kockázat/kötés: +16.1%/év, max visszaesés 26% | évek R: 2020:+0.09 2021:-0.02 2022:+0.08 2023:+0.09 2024:+0.14 2025:+0.06 2026:-0.02
+   költség 3 bp: +0.32 bp (t 0.1), R +0.028 (t 1.0); 0,5% kockázat/kötés: +7.7%/év, max visszaesés 29% | évek R: 2020:+0.06 2021:-0.04 2022:+0.06 2023:+0.06 2024:+0.11 2025:+0.03 2026:-0.06
+   költség 5 bp: -1.68 bp (t -0.7), R -0.015 (t -0.5); 0,5% kockázat/kötés: -4.2%/év, max visszaesés 50% | évek R: 2020:+0.02 2021:-0.08 2022:+0.02 2023:+0.01 2024:+0.07 2025:-0.01 2026:-0.12
+   költség 8 bp: -4.68 bp (t -2.0), R -0.081 (t -2.7); 0,5% kockázat/kötés: -22.2%/év, max visszaesés 146% | évek R: 2020:-0.04 2021:-0.13 2022:-0.03 2023:-0.06 2024:+0.00 2025:-0.08 2026:-0.20
+SOLUSDT veletlen: egyszerre egy kötés n=3437 (2.1/nap), kockázat 55 bp, nyerő 28%, bruttó +3.86 (t 1.7)
+BNBUSDT valodi: egyszerre egy kötés n=3249 (2.0/nap), kockázat 34 bp, nyerő 28%, bruttó +2.56 (t 1.6)
+   költség 1.6 bp: +0.96 bp (t 0.6), R +0.005 (t 0.2); 0,5% kockázat/kötés: +1.4%/év, max visszaesés 73% | évek R: 2020:-0.16 2021:+0.13 2022:-0.00 2023:+0.04 2024:+0.10 2025:-0.02 2026:-0.15
+   költség 3 bp: -0.44 bp (t -0.3), R -0.047 (t -1.5); 0,5% kockázat/kötés: -12.3%/év, max visszaesés 111% | évek R: 2020:-0.20 2021:+0.10 2022:-0.05 2023:-0.03 2024:+0.05 2025:-0.08 2026:-0.21
+   költség 5 bp: -2.44 bp (t -1.5), R -0.122 (t -3.9); 0,5% kockázat/kötés: -31.7%/év, max visszaesés 212% | évek R: 2020:-0.26 2021:+0.06 2022:-0.11 2023:-0.13 2024:-0.02 2025:-0.16 2026:-0.31
+   költség 8 bp: -5.44 bp (t -3.4), R -0.233 (t -7.2); 0,5% kockázat/kötés: -60.5%/év, max visszaesés 390% | évek R: 2020:-0.35 2021:-0.01 2022:-0.20 2023:-0.29 2024:-0.12 2025:-0.29 2026:-0.44
+BNBUSDT veletlen: egyszerre egy kötés n=3279 (2.1/nap), kockázat 35 bp, nyerő 27%, bruttó -0.74 (t -0.4)
