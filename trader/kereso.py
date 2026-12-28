@@ -33,6 +33,7 @@ EXITS = {"stop 1, cél 2": (1.0, 2.0), "csak stop és idő": (1.5, math.inf)}   
 TRENDS = ("", "trenddel", "trend ellen")
 VOLS = ("", "élénk piac", "csendes piac")
 SEARCH_T, CONFIRM_T, MIN_TRADES = 3.0, 1.5, 100
+TOP = 100                                     # ennyi legjobb keresési eredményt követünk tájékoztatásul
 SERVER_NY = 7                                 # a szerveridő New York + 7 óra
 
 
@@ -363,7 +364,7 @@ def search(bars: list[Bars], step: int, log=print) -> dict:
     t1, t2 = splits(bars)
     res, part = collect(bars, step, log)
     tried, first, cands = 0, 0, []
-    best_gross = []
+    ranked = []                                         # tájékoztató: a keresés legjobbjai mire mennek később
     for key, per in res.items():
         for pool, syms in pools(bars).items():
             have = [s for s in syms if s in per]
@@ -377,7 +378,9 @@ def search(bars: list[Bars], step: int, log=print) -> dict:
                 continue
             tried += 1
             m1, tv1, n1 = day_t(t[a] // DAY, x[a])
-            best_gross.append(tv1)
+            ranked.append((tv1, key, pool, t, x))
+            if len(ranked) > 4000:
+                ranked = sorted(ranked, key=lambda q: -q[0])[:TOP]
             if tv1 < SEARCH_T:
                 continue
             first += 1
@@ -391,10 +394,14 @@ def search(bars: list[Bars], step: int, log=print) -> dict:
         q = c["_t"] >= t2
         m3, tv3, n3 = day_t(c["_t"][q] // DAY, c["_x"][q])
         c["zarovizsga"] = [m3, tv3, n3]
+    ranked = sorted(ranked, key=lambda q: -q[0])[:TOP]
+    later = [day_t(t[t >= t1] // DAY, x[t >= t1])[0] for _, _, _, t, x in ranked]
+    top = {"db": len(ranked), "kereses_t": [round(q[0], 2) for q in ranked[:5]],
+           "kesobb_pluszos": sum(m > 0 for m in later), "kesobb_atlag_bp": round(1e4 * float(np.mean(later)), 2) if later else 0.0}
     need = _bonferroni(len(cands))
     cands.sort(key=lambda c: -(c["kereses"][1] + c["megerosites"][1]))
     return {"probalt": tried, "elso_szuron": first, "jeloltek": cands, "kell_t": need, "t1": t1, "t2": t2, "tarsak": part,
-            "legjobb_t": max(best_gross, default=0.0)}
+            "legjobbak": top}
 
 
 def _bonferroni(k: int) -> float:
@@ -431,6 +438,9 @@ def report(r: dict, tf: str, bars: list[Bars], bad: list[str]) -> str:
          f"záróvizsgán pluszos: {plus} / {len(c)}; bizonyított (t >= {r['kell_t']:.2f}): {len(ok)}"]
     m, tv, n = basket(c, r["t2"])
     L.append(f"az összes jelölt együtt a záróvizsgán: {m * 1e4:+.2f} bp kötésenként, t {tv:+.2f}, {n} kötés")
+    q = r["legjobbak"]
+    L.append(f"tájékoztató: a keresés {q['db']} legjobbja (t: {q['kereses_t']}) a keresés után átlagosan "
+             f"{q['kesobb_atlag_bp']:+.2f} bp kötésenként, {q['kesobb_pluszos']} lett pluszos")
     L += ["", "jelöltek (átlag nettó bp kötésenként / t / kötésszám: keresés | megerősítés | záróvizsga)"]
     for x in c[:60]:
         k = x["szabaly"]
