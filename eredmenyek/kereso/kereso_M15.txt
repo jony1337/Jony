@@ -1,10 +1,11 @@
 === Széles kereső, M15 gyertyák, 29 piac ===
 piacok: EURUSD, GBPUSD, USDJPY, AUDUSD, NZDUSD, USDCAD, USDCHF, EURJPY, GBPJPY, AUDJPY, EURGBP, EURCHF, EURAUD, GBPAUD, CADJPY, XAUUSD, XAGUSD, XPTUSD, XPDUSD, US500, USTEC, USTECH100M, US30, US2000, DE40, JPN225, UK100, EUSTX50, FRA40
 kihagyva: -
-keresés 2020-09-23 - 2023-11-11, megerősítés - 2025-06-04, záróvizsga - 2026-12-28
-kipróbált szabály és piac: 65226; keresésen átment (t >= 3.0): 5; megerősítésen is (t >= 1.5): 0
-záróvizsgán pluszos: 0 / 0; bizonyított (t >= 0.00): 0
-az összes jelölt együtt a záróvizsgán: +0.00 bp kötésenként, t +0.00, 0 kötés
-tájékoztató: a keresés 100 legjobbja (t: [3.31, 3.24, 3.12, 3.11, 3.06]) a keresés után átlagosan -1.41 bp kötésenként, 27 lett pluszos
+keresés 2020-09-23 - 2024-12-29, megerősítés - 2025-12-29, záróvizsga - 2026-12-28
+kipróbált szabály és piac: 125609; keresésen átment (t >= 3.0): 17; megerősítésen is (t >= 1.5): 1
+záróvizsgán pluszos: 1 / 1; bizonyított (t >= 1.64): 0
+az összes jelölt együtt a záróvizsgán: +1.43 bp kötésenként, t +0.12, 29 kötés
+tájékoztató: a keresés 100 legjobbja (t: [3.49, 3.48, 3.43, 3.42, 3.38]) a keresés után átlagosan +2.28 bp kötésenként, 39 lett pluszos
 
 jelöltek (átlag nettó bp kötésenként / t / kötésszám: keresés | megerősítés | záróvizsga)
+  USTECH100M         mindig vesz szerveridő 17 órakor, követi, trenddel, élénk piac, max 4 óra, csak stop és idő:  +20.39 / +3.24 /   119 |  +13.17 / +1.91 /    49 |   +1.43 / +0.12 /    29

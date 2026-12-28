@@ -1,10 +1,37 @@
 {
- "probalt": 65226,
- "elso_szuron": 5,
- "jeloltek": [],
- "kell_t": 0.0,
- "t1": 1699675200,
- "t2": 1749077100,
+ "probalt": 125609,
+ "elso_szuron": 17,
+ "jeloltek": [
+  {
+   "szabaly": [
+    "mindig vesz szerveridő 17 órakor",
+    "követi",
+    "trenddel",
+    "élénk piac",
+    4,
+    "csak stop és idő"
+   ],
+   "piac": "USTECH100M",
+   "kereses": [
+    0.0020392103008706904,
+    3.2408353895582875,
+    119
+   ],
+   "megerosites": [
+    0.0013174633646339546,
+    1.90523521147836,
+    49
+   ],
+   "zarovizsga": [
+    0.00014296196164071952,
+    0.12223132209633451,
+    29
+   ]
+  }
+ ],
+ "kell_t": 1.6448536269514726,
+ "t1": 1735457400,
+ "t2": 1766968200,
  "tarsak": {
   "EURUSD": [
    [
@@ -22,7 +49,7 @@
     1
    ],
    [
-    "NZDUSD",
+    "AUDUSD",
     1
    ]
   ],
@@ -116,6 +143,10 @@
    [
     "USDCHF",
     1
+   ],
+   [
+    "EURJPY",
+    1
    ]
   ],
   "EURAUD": [
@@ -154,8 +185,8 @@
     1
    ],
    [
-    "USDJPY",
-    -1
+    "XPTUSD",
+    1
    ]
   ],
   "XAGUSD": [
@@ -186,11 +217,11 @@
   ],
   "US500": [
    [
-    "US30",
+    "USTEC",
     1
    ],
    [
-    "USTEC",
+    "US30",
     1
    ]
   ],
@@ -280,7 +311,7 @@
     1
    ],
    [
-    "DE40",
+    "UK100",
     1
    ]
   ]
@@ -288,13 +319,13 @@
  "legjobbak": {
   "db": 100,
   "kereses_t": [
-   3.31,
-   3.24,
-   3.12,
-   3.11,
-   3.06
+   3.49,
+   3.48,
+   3.43,
+   3.42,
+   3.38
   ],
-  "kesobb_pluszos": 27,
-  "kesobb_atlag_bp": -1.41
+  "kesobb_pluszos": 39,
+  "kesobb_atlag_bp": 2.28
  }
 }

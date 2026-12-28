@@ -1,19 +1,34 @@
 === Széles kereső, H1 gyertyák, 29 piac ===
 piacok: EURUSD, GBPUSD, USDJPY, AUDUSD, NZDUSD, USDCAD, USDCHF, EURJPY, GBPJPY, AUDJPY, EURGBP, EURCHF, EURAUD, GBPAUD, CADJPY, XAUUSD, XAGUSD, XPTUSD, XPDUSD, US500, USTEC, USTECH100M, US30, US2000, DE40, JPN225, UK100, EUSTX50, FRA40
 kihagyva: -
-keresés 2010-01-27 - 2018-07-13, megerősítés - 2022-10-05, záróvizsga - 2026-12-28
-kipróbált szabály és piac: 107062; keresésen átment (t >= 3.0): 291; megerősítésen is (t >= 1.5): 9
-záróvizsgán pluszos: 5 / 9; bizonyított (t >= 2.54): 1
-az összes jelölt együtt a záróvizsgán: +6.86 bp kötésenként, t +1.38, 445 kötés
-tájékoztató: a keresés 100 legjobbja (t: [15.92, 14.84, 14.68, 14.03, 13.89]) a keresés után átlagosan -2.15 bp kötésenként, 14 lett pluszos
+keresés 2010-01-27 - 2020-12-30, megerősítés - 2023-12-30, záróvizsga - 2026-12-28
+kipróbált szabály és piac: 124082; keresésen átment (t >= 3.0): 36; megerősítésen is (t >= 1.5): 24
+záróvizsgán pluszos: 1 / 24; bizonyított (t >= 2.87): 0
+az összes jelölt együtt a záróvizsgán: -2.80 bp kötésenként, t -3.58, 7694 kötés
+tájékoztató: a keresés 100 legjobbja (t: [8.71, 7.51, 4.61, 4.5, 4.08]) a keresés után átlagosan +3.58 bp kötésenként, 67 lett pluszos
 
 jelöltek (átlag nettó bp kötésenként / t / kötésszám: keresés | megerősítés | záróvizsga)
-  CADJPY             1. társpiac 1 órás előreszaladása, követi, csendes piac, max 48 óra, csak stop és idő:  +28.88 / +5.17 /   313 |  +14.09 / +1.80 /    78 |  +12.66 / +1.65 /    94
-  CADJPY             1. társpiac 1 órás előreszaladása, követi, csendes piac, max 48 óra, stop 1, cél 2:  +24.24 / +4.85 /   325 |  +13.84 / +1.79 /    80 |   +9.56 / +1.34 /    95
-  CADJPY             2. társpiac 4 órás előreszaladása, követi, trenddel, max 1 óra, csak stop és idő:  +10.42 / +4.34 /   175 |   +2.25 / +1.53 /    74 |   -1.22 / -0.70 /    39
-  CADJPY             2. társpiac 1 órás előreszaladása, követi, élénk piac, max 24 óra, csak stop és idő:  +23.78 / +4.29 /   195 |  +11.34 / +1.53 /    60 |  +38.13 / +3.12 /    23
-  CADJPY             2. társpiac 1 órás előreszaladása, követi, trenddel, élénk piac, max 24 óra, csak stop és idő:  +31.12 / +3.97 /   109 |  +15.39 / +1.70 /    30 |  +45.91 / +2.22 /    12
-  CADJPY             2. társpiac 4 órás előreszaladása, követi, trenddel, csendes piac, max 1 óra, csak stop és idő:  +10.79 / +3.86 /   125 |   +3.15 / +1.76 /    50 |   -2.97 / -1.57 /    26
-  CADJPY             1. társpiac 1 órás előreszaladása, követi, trenddel, csendes piac, max 48 óra, csak stop és idő:  +24.53 / +3.76 /   198 |  +16.17 / +1.67 /    43 |   -7.90 / -0.68 /    45
-  CADJPY             1. társpiac 4 órás előreszaladása, követi, csendes piac, max 24 óra, csak stop és idő:  +18.99 / +3.76 /   183 |  +13.27 / +1.56 /    50 |   +1.15 / +0.21 /    66
-  CADJPY             1. társpiac 1 órás előreszaladása, követi, trenddel, csendes piac, max 48 óra, stop 1, cél 2:  +22.32 / +3.61 /   200 |  +14.78 / +1.51 /    45 |   -1.56 / -0.14 /    45
+  FRA40              2. társpiac 1 órás előreszaladása, követi, max 1 óra, csak stop és idő:  +39.89 / +8.71 /   103 |  +43.44 / +7.72 /   171 |   -2.71 / -1.12 /    54
+  FRA40              2. társpiac 1 órás előreszaladása, követi, max 1 óra, stop 1, cél 2:  +26.52 / +7.51 /   103 |  +29.43 / +7.44 /   171 |   -2.57 / -1.09 /    54
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, max 1 óra, csak stop és idő:   +7.83 / +4.61 /   843 |  +16.28 / +5.74 /   825 |   -2.18 / -2.05 /   651
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, trend ellen, max 1 óra, csak stop és idő:   +8.51 / +3.91 /   445 |  +18.19 / +5.23 /   444 |   -2.62 / -2.05 /   316
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, max 1 óra, stop 1, cél 2:   +4.69 / +3.81 /   843 |  +10.64 / +5.21 /   825 |   -2.67 / -2.91 /   651
+  EUSTX50            szétnyílás a(z) 2. társpiactól, ellene megy, max 1 óra, csak stop és idő:  +10.60 / +4.50 /   375 |   +8.97 / +4.25 /   556 |   -3.42 / -3.28 /   450
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, élénk piac, max 1 óra, csak stop és idő:  +12.70 / +3.19 /   276 |  +32.39 / +5.48 /   328 |   -0.36 / -0.16 /   225
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, max 4 óra, stop 1, cél 2:   +6.27 / +3.19 /   804 |  +18.97 / +5.29 /   790 |   -3.95 / -2.24 /   614
+  EUSTX50            szétnyílás a(z) 2. társpiactól, ellene megy, max 4 óra, stop 1, cél 2:  +12.75 / +3.97 /   324 |  +10.91 / +4.23 /   498 |   -1.84 / -1.00 /   399
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, élénk piac, max 1 óra, stop 1, cél 2:   +8.95 / +3.02 /   276 |  +21.86 / +5.09 /   328 |   -1.87 / -1.00 /   225
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, trend ellen, max 1 óra, stop 1, cél 2:   +4.89 / +3.04 /   445 |  +11.01 / +4.60 /   444 |   -3.65 / -3.01 /   316
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, trenddel, max 1 óra, csak stop és idő:   +6.99 / +3.37 /   396 |  +14.06 / +4.24 /   381 |   -1.76 / -1.07 /   335
+  FRA40              szétnyílás a(z) 2. társpiactól, ellene megy, max 1 óra, csak stop és idő:   +6.84 / +3.11 /   329 |   +8.14 / +4.27 /   570 |   -3.05 / -3.04 /   431
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, trend ellen, max 4 óra, csak stop és idő:   +9.59 / +3.45 /   437 |  +15.73 / +3.87 /   428 |   -3.27 / -1.19 /   311
+  EUSTX50            szétnyílás a(z) 2. társpiactól, ellene megy, max 1 óra, stop 1, cél 2:   +5.42 / +3.32 /   375 |   +6.61 / +3.95 /   556 |   -4.07 / -4.33 /   450
+  EUSTX50            szétnyílás a(z) 2. társpiactól, ellene megy, max 4 óra, csak stop és idő:  +11.70 / +3.28 /   314 |  +10.12 / +3.84 /   488 |   -1.58 / -0.77 /   395
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, trenddel, élénk piac, max 1 óra, csak stop és idő:  +13.25 / +3.02 /   131 |  +26.86 / +3.91 /   141 |   +0.52 / +0.15 /   123
+  EUSTX50            szétnyílás a(z) 2. társpiactól, ellene megy, élénk piac, max 1 óra, csak stop és idő:  +17.31 / +3.13 /   129 |  +16.95 / +3.65 /   219 |   -5.68 / -3.23 /   177
+  EUSTX50            szétnyílás a(z) 2. társpiactól, ellene megy, trenddel, max 4 óra, stop 1, cél 2:  +12.00 / +3.32 /   181 |  +10.89 / +3.33 /   248 |   -3.56 / -1.29 /   154
+  EUSTX50            szétnyílás a(z) 2. társpiactól, ellene megy, trenddel, max 1 óra, csak stop és idő:   +9.97 / +3.44 /   212 |   +7.77 / +2.99 /   280 |   -5.43 / -3.93 /   175
+  EUSTX50            szétnyílás a(z) 2. társpiactól, ellene megy, trend ellen, max 1 óra, csak stop és idő:  +10.90 / +3.19 /   151 |  +10.17 / +3.14 /   276 |   -2.14 / -1.49 /   275
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, csendes piac, max 1 óra, csak stop és idő:   +5.40 / +3.48 /   565 |   +5.66 / +2.65 /   497 |   -3.14 / -3.10 /   426
+  EUSTX50            szétnyílás a(z) 2. társpiactól, ellene megy, csendes piac, max 1 óra, csak stop és idő:   +6.52 / +3.09 /   234 |   +3.78 / +2.31 /   337 |   -1.95 / -1.54 /   273
+  csoport: index     2. társpiac 1 órás előreszaladása, követi, trend ellen, csendes piac, max 1 óra, csak stop és idő:   +6.73 / +3.32 /   300 |   +4.82 / +1.82 /   257 |   -3.19 / -2.39 /   214
