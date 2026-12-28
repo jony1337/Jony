@@ -54,8 +54,13 @@ def day_result(d, i: int, end: int, side: int, fee: float) -> np.ndarray:
     return out
 
 
-def days_of(sym: str, d: dict, utc: bool, seed: int = 0, repeats: int = 5) -> dict[str, np.ndarray]:
-    """Belépési szabály -> (nap, kötésérték) eredménytábla dollárban."""
+def _note(when: dict | None, rule: str, t: np.ndarray, i: int) -> None:
+    if when is not None:
+        when.setdefault(rule, []).append(int(t[i + 1]))
+
+
+def days_of(sym: str, d: dict, utc: bool, seed: int = 0, repeats: int = 5, when: dict | None = None) -> dict[str, np.ndarray]:
+    """Belépési szabály -> (nap, kötésérték) eredménytábla dollárban. A `when` szótárba a belépések ideje kerül."""
     ny = ny_time(d["t"], utc)
     fee = COMMISSION_BP["index" if group(sym) == "index" else "egyeb"] / 1e4
     day, sec = ny // 86400, ny % 86400
@@ -78,10 +83,12 @@ def days_of(sym: str, d: dict, utc: bool, seed: int = 0, repeats: int = 5) -> di
             continue
         for _ in range(repeats):
             i = int(rng.integers(lo, lo + max(1, (hi - lo) * 2 // 3)))
+            _note(when, "véletlen belépés", d["t"], i)
             out["véletlen belépés"].append(day_result(d, i, hi, int(rng.choice((-1, 1))), fee))
         j = np.flatnonzero((he >= lo) & (he < hi - 50) & (strong != 0) & (strong == trend))
         if len(j):
             i, s = int(he[j[0]]), int(strong[j[0]])
+            _note(when, "erős jelzés, trend irányába", d["t"], i)
             out["erős jelzés, trend irányába"].append(day_result(d, i, hi, s, fee))
             out["erős jelzés, ellene"].append(day_result(d, i, hi, -s, fee))
     return {k: np.array(v) for k, v in out.items()}
