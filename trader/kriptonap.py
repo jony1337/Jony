@@ -1,7 +1,10 @@
 """Kriptó határidős piacok napi adata a Binance nyilvános archívumából, és négy, a szakirodalomból ismert módszer.
 
     python -m trader.kriptonap letolt adat/kripto_nap
+    python -m trader.kriptonap letolt adat/kripto_uj 2021-01 2025-06    # később indult piacok: független ellenőrzés
     python -m trader.kriptonap teszt  adat/kripto_nap      # kripto.txt, konyvek_kripto.csv
+
+Eredmény (2026-12): a díjkülönbözet a 2021 előtt indult piacokon Sharpe 1,3, a később indultakon -0,1, tehát nem bizonyított.
 
 A piacok köre: minden USDT-s határidős piac, amely 2021 előtt indult, a később megszűntek is, hogy ne csak a
 túlélőket lássuk. A szabályok előre rögzítettek, nincs paraméterkeresés. Jelzés a napi záróáron, kötés egy nappal később."""
@@ -33,7 +36,7 @@ def listing(prefix: str, folders: bool) -> list[str]:
     while True:
         url = f"{HOST}?list-type=2&prefix={prefix}" + ("&delimiter=/" if folders else "") + token
         x = urllib.request.urlopen(url, timeout=60).read().decode()
-        pat = r"<CommonPrefixes><Prefix>(.*?)</Prefix>" if folders else r"<Key>(.*?\.zip)</Key>"
+        pat = r"<CommonPrefixes><Prefix>(.*?)</Prefix>" if folders else r"<Key>([^<]*\.zip)</Key>"
         out += re.findall(pat, x)
         nxt = re.search(r"<NextContinuationToken>(.*?)</NextContinuationToken>", x)
         if not nxt:
@@ -46,7 +49,10 @@ def _table(key: str) -> list[list[str]]:
         try:
             z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(f"{HOST}/{key}", timeout=60).read()))
             return [r for r in csv.reader(io.TextIOWrapper(z.open(z.namelist()[0]))) if r and r[0][:1].isdigit()]
-        except urllib.error.HTTPError:
+        except urllib.error.HTTPError as e:
+            if e.code == 404:                 # a listában szerepel, de már nem tölthető le: hiányzó hónap marad
+                print("hiányzik:", key, flush=True)
+                return []
             raise
         except Exception:
             if k == 3:
@@ -54,24 +60,29 @@ def _table(key: str) -> list[list[str]]:
     return []
 
 
-def download(out: Path) -> None:
+def _save(s: str, keys: list[str], out: Path) -> None:
+    if (out / f"{s}.npz").exists():
+        return
+    k = [r for q in sorted(keys) if q[-11:-4] <= LAST for r in _table(q)]
+    f = [r for q in sorted(listing(f"{BASE}/fundingRate/{s}/", False)) if q[-11:-4] <= LAST for r in _table(q)]
+    if not k or not f:
+        return
+    d = np.array([int(r[0]) // 86_400_000 for r in k])
+    fd = np.array([(int(r[0]) - 1000) // 86_400_000 for r in f])
+    np.savez_compressed(out / f"{s}.npz", d=d, c=[float(r[4]) for r in k], q=[float(r[7]) for r in k],
+                        fd=fd, fr=[float(r[2]) for r in f])
+
+
+def download(out: Path, first: str = "2000-01", until: str = "2021-01") -> None:
+    """Azok a piacok, amelyek első havi fájlja a [first, until) közé esik."""
     out.mkdir(parents=True, exist_ok=True)
     syms = [p.split("/")[-2] for p in listing(f"{BASE}/fundingRate/", True)]
     syms = [s for s in syms if s.isascii() and s.endswith("USDT") and not s.startswith(STABLE)]
-    with ThreadPoolExecutor(24) as ex:
+    with ThreadPoolExecutor(48) as ex:
         keys = dict(zip(syms, ex.map(lambda s: listing(f"{BASE}/klines/{s}/1d/", False), syms)))
-        keep = [s for s in syms if keys[s] and min(keys[s])[-11:-4] < "2021-01"]
-        print(len(syms), "piac, ebből 2021 előtti:", len(keep), flush=True)
-        for s in keep:
-            if (out / f"{s}.npz").exists():
-                continue
-            k = [r for t in ex.map(_table, sorted(q for q in keys[s] if q[-11:-4] <= LAST)) for r in t]
-            fk = sorted(q for q in listing(f"{BASE}/fundingRate/{s}/", False) if q[-11:-4] <= LAST)
-            f = [r for t in ex.map(_table, fk) for r in t]
-            d = np.array([int(r[0]) // 86_400_000 for r in k])
-            fd = np.array([(int(r[0]) - 1000) // 86_400_000 for r in f])
-            np.savez_compressed(out / f"{s}.npz", d=d, c=[float(r[4]) for r in k], q=[float(r[7]) for r in k],
-                                fd=fd, fr=[float(r[2]) for r in f])
+        keep = [s for s in syms if keys[s] and first <= min(keys[s])[-11:-4] < until]
+        print(len(syms), f"piac, ebből {first} és {until} között indult:", len(keep), flush=True)
+        list(ex.map(lambda s: _save(s, keys[s], out), keep))
     print("kész", flush=True)
 
 
@@ -137,6 +148,8 @@ def strategies(days, syms, c, q, f) -> dict[str, np.ndarray]:
     out["erős vétele, gyenge eladása (4 hét)"] = run_weights(spread(c / lag(c, 28) - 1), r, f)
     fee = rolling(f, 7, np.mean)
     out["magas díjú eladása, alacsony vétele"] = run_weights(spread(-fee), r, f)
+    if not {"BTCUSDT", "ETHUSDT"} <= set(syms):
+        return out
     # piacsemleges díjbeszedés BTC-n és ETH-n: azonnali vétel + határidős eladás, ha a heti átlagdíj évi 5% felett van
     k = [syms.index("BTCUSDT"), syms.index("ETHUSDT")]
     on = weekly((fee[:, k] * 365 > 0.05).astype(float), days) / 2
@@ -150,7 +163,7 @@ def main(argv=None) -> None:
     what, folder = (argv or sys.argv[1:])[:2]
     folder = Path(folder)
     if what == "letolt":
-        return download(folder)
+        return download(folder, *(argv or sys.argv[1:])[2:4])
     days, syms, c, q, f = panel(folder)
     s = strategies(days, syms, c, q, f)
     a = 60

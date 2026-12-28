@@ -1,0 +1,476 @@
+{
+ "minden módszer együtt, múltbeli eredmény": {
+  "stats": {
+   "evek": 6.3,
+   "sharpe": 0.69,
+   "t": 1.7,
+   "hozam10": 6.6,
+   "dd10": 24.7,
+   "nyers_szoras": 5.7
+  },
+  "attetel": [
+   {
+    "eves_szoras%": 10,
+    "tipikus_evi%": 6.4,
+    "tipikus_visszaeses%": 14,
+    "rossz_visszaeses%": 27,
+    "felezve%": 0,
+    "duplazva%": 1,
+    "tipikus_napi_dollar": 0.15
+   },
+   {
+    "eves_szoras%": 20,
+    "tipikus_evi%": 12.1,
+    "tipikus_visszaeses%": 27,
+    "rossz_visszaeses%": 47,
+    "felezve%": 3,
+    "duplazva%": 19,
+    "tipikus_napi_dollar": 0.28
+   },
+   {
+    "eves_szoras%": 30,
+    "tipikus_evi%": 17.0,
+    "tipikus_visszaeses%": 39,
+    "rossz_visszaeses%": 62,
+    "felezve%": 21,
+    "duplazva%": 35,
+    "tipikus_napi_dollar": 0.39
+   },
+   {
+    "eves_szoras%": 50,
+    "tipikus_evi%": 23.5,
+    "tipikus_visszaeses%": 57,
+    "rossz_visszaeses%": 82,
+    "felezve%": 69,
+    "duplazva%": 48,
+    "tipikus_napi_dollar": 0.55
+   },
+   {
+    "eves_szoras%": 80,
+    "tipikus_evi%": 24.7,
+    "tipikus_visszaeses%": 77,
+    "rossz_visszaeses%": 95,
+    "felezve%": 98,
+    "duplazva%": 49,
+    "tipikus_napi_dollar": 0.57
+   },
+   {
+    "eves_szoras%": 120,
+    "tipikus_evi%": 8.0,
+    "tipikus_visszaeses%": 92,
+    "rossz_visszaeses%": 99,
+    "felezve%": 100,
+    "duplazva%": 42,
+    "tipikus_napi_dollar": 0.18
+   }
+  ],
+  "prop": [
+   {
+    "eves_szoras%": 5,
+    "atment%": 71,
+    "kapott_kifizetest%": 65,
+    "atlag_netto": 2963,
+    "tipikus_netto": 2124,
+    "jo_10%_netto": 8535
+   },
+   {
+    "eves_szoras%": 10,
+    "atment%": 60,
+    "kapott_kifizetest%": 54,
+    "atlag_netto": 5157,
+    "tipikus_netto": 1558,
+    "jo_10%_netto": 16023
+   },
+   {
+    "eves_szoras%": 15,
+    "atment%": 40,
+    "kapott_kifizetest%": 31,
+    "atlag_netto": 3424,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 15131
+   },
+   {
+    "eves_szoras%": 20,
+    "atment%": 36,
+    "kapott_kifizetest%": 25,
+    "atlag_netto": 3139,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 13991
+   },
+   {
+    "eves_szoras%": 30,
+    "atment%": 24,
+    "kapott_kifizetest%": 10,
+    "atlag_netto": 767,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 1441
+   }
+  ]
+ },
+ "minden módszer együtt, óvatos: az előny fele": {
+  "stats": {
+   "evek": 6.3,
+   "sharpe": 0.69,
+   "t": 1.7,
+   "hozam10": 6.6,
+   "dd10": 24.7,
+   "nyers_szoras": 5.7
+  },
+  "attetel": [
+   {
+    "eves_szoras%": 10,
+    "tipikus_evi%": 2.9,
+    "tipikus_visszaeses%": 17,
+    "rossz_visszaeses%": 31,
+    "felezve%": 0,
+    "duplazva%": 0,
+    "tipikus_napi_dollar": 0.07
+   },
+   {
+    "eves_szoras%": 20,
+    "tipikus_evi%": 4.8,
+    "tipikus_visszaeses%": 31,
+    "rossz_visszaeses%": 53,
+    "felezve%": 8,
+    "duplazva%": 8,
+    "tipikus_napi_dollar": 0.11
+   },
+   {
+    "eves_szoras%": 30,
+    "tipikus_evi%": 5.7,
+    "tipikus_visszaeses%": 44,
+    "rossz_visszaeses%": 69,
+    "felezve%": 34,
+    "duplazva%": 19,
+    "tipikus_napi_dollar": 0.13
+   },
+   {
+    "eves_szoras%": 50,
+    "tipikus_evi%": 4.4,
+    "tipikus_visszaeses%": 64,
+    "rossz_visszaeses%": 87,
+    "felezve%": 80,
+    "duplazva%": 28,
+    "tipikus_napi_dollar": 0.1
+   },
+   {
+    "eves_szoras%": 80,
+    "tipikus_evi%": -4.8,
+    "tipikus_visszaeses%": 83,
+    "rossz_visszaeses%": 97,
+    "felezve%": 99,
+    "duplazva%": 29,
+    "tipikus_napi_dollar": -0.11
+   },
+   {
+    "eves_szoras%": 120,
+    "tipikus_evi%": -28.0,
+    "tipikus_visszaeses%": 95,
+    "rossz_visszaeses%": 100,
+    "felezve%": 100,
+    "duplazva%": 24,
+    "tipikus_napi_dollar": -0.65
+   }
+  ],
+  "prop": [
+   {
+    "eves_szoras%": 5,
+    "atment%": 47,
+    "kapott_kifizetest%": 41,
+    "atlag_netto": 1336,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 5945
+   },
+   {
+    "eves_szoras%": 10,
+    "atment%": 46,
+    "kapott_kifizetest%": 40,
+    "atlag_netto": 2976,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 11877
+   },
+   {
+    "eves_szoras%": 15,
+    "atment%": 32,
+    "kapott_kifizetest%": 24,
+    "atlag_netto": 2106,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 10569
+   },
+   {
+    "eves_szoras%": 20,
+    "atment%": 30,
+    "kapott_kifizetest%": 20,
+    "atlag_netto": 2029,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 9833
+   },
+   {
+    "eves_szoras%": 30,
+    "atment%": 21,
+    "kapott_kifizetest%": 9,
+    "atlag_netto": 469,
+    "tipikus_netto": -632,
+    "jo_10%_netto": -632
+   }
+  ]
+ },
+ "csak MT5-ön elérhető (első három), múltbeli eredmény": {
+  "stats": {
+   "evek": 6.3,
+   "sharpe": 0.42,
+   "t": 1.1,
+   "hozam10": 3.8,
+   "dd10": 24.0,
+   "nyers_szoras": 7.4
+  },
+  "attetel": [
+   {
+    "eves_szoras%": 10,
+    "tipikus_evi%": 3.6,
+    "tipikus_visszaeses%": 14,
+    "rossz_visszaeses%": 26,
+    "felezve%": 0,
+    "duplazva%": 0,
+    "tipikus_napi_dollar": 0.08
+   },
+   {
+    "eves_szoras%": 20,
+    "tipikus_evi%": 6.3,
+    "tipikus_visszaeses%": 27,
+    "rossz_visszaeses%": 47,
+    "felezve%": 3,
+    "duplazva%": 7,
+    "tipikus_napi_dollar": 0.15
+   },
+   {
+    "eves_szoras%": 30,
+    "tipikus_evi%": 8.0,
+    "tipikus_visszaeses%": 39,
+    "rossz_visszaeses%": 63,
+    "felezve%": 22,
+    "duplazva%": 19,
+    "tipikus_napi_dollar": 0.18
+   },
+   {
+    "eves_szoras%": 50,
+    "tipikus_evi%": 7.9,
+    "tipikus_visszaeses%": 58,
+    "rossz_visszaeses%": 82,
+    "felezve%": 72,
+    "duplazva%": 30,
+    "tipikus_napi_dollar": 0.18
+   },
+   {
+    "eves_szoras%": 80,
+    "tipikus_evi%": -0.2,
+    "tipikus_visszaeses%": 79,
+    "rossz_visszaeses%": 95,
+    "felezve%": 99,
+    "duplazva%": 31,
+    "tipikus_napi_dollar": -0.0
+   },
+   {
+    "eves_szoras%": 120,
+    "tipikus_evi%": -23.1,
+    "tipikus_visszaeses%": 93,
+    "rossz_visszaeses%": 99,
+    "felezve%": 100,
+    "duplazva%": 24,
+    "tipikus_napi_dollar": -0.54
+   }
+  ],
+  "prop": [
+   {
+    "eves_szoras%": 5,
+    "atment%": 51,
+    "kapott_kifizetest%": 45,
+    "atlag_netto": 1383,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 5785
+   },
+   {
+    "eves_szoras%": 10,
+    "atment%": 44,
+    "kapott_kifizetest%": 39,
+    "atlag_netto": 2637,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 10798
+   },
+   {
+    "eves_szoras%": 15,
+    "atment%": 34,
+    "kapott_kifizetest%": 24,
+    "atlag_netto": 1953,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 9756
+   },
+   {
+    "eves_szoras%": 20,
+    "atment%": 30,
+    "kapott_kifizetest%": 19,
+    "atlag_netto": 1771,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 8759
+   },
+   {
+    "eves_szoras%": 30,
+    "atment%": 16,
+    "kapott_kifizetest%": 5,
+    "atlag_netto": -114,
+    "tipikus_netto": -632,
+    "jo_10%_netto": -632
+   }
+  ]
+ },
+ "csak MT5-ön elérhető (első három), óvatos: az előny fele": {
+  "stats": {
+   "evek": 6.3,
+   "sharpe": 0.42,
+   "t": 1.1,
+   "hozam10": 3.8,
+   "dd10": 24.0,
+   "nyers_szoras": 7.4
+  },
+  "attetel": [
+   {
+    "eves_szoras%": 10,
+    "tipikus_evi%": 1.5,
+    "tipikus_visszaeses%": 16,
+    "rossz_visszaeses%": 29,
+    "felezve%": 0,
+    "duplazva%": 0,
+    "tipikus_napi_dollar": 0.03
+   },
+   {
+    "eves_szoras%": 20,
+    "tipikus_evi%": 2.0,
+    "tipikus_visszaeses%": 30,
+    "rossz_visszaeses%": 51,
+    "felezve%": 6,
+    "duplazva%": 4,
+    "tipikus_napi_dollar": 0.05
+   },
+   {
+    "eves_szoras%": 30,
+    "tipikus_evi%": 1.5,
+    "tipikus_visszaeses%": 43,
+    "rossz_visszaeses%": 67,
+    "felezve%": 32,
+    "duplazva%": 11,
+    "tipikus_napi_dollar": 0.03
+   },
+   {
+    "eves_szoras%": 50,
+    "tipikus_evi%": -2.7,
+    "tipikus_visszaeses%": 63,
+    "rossz_visszaeses%": 86,
+    "felezve%": 80,
+    "duplazva%": 19,
+    "tipikus_napi_dollar": -0.06
+   },
+   {
+    "eves_szoras%": 80,
+    "tipikus_evi%": -15.4,
+    "tipikus_visszaeses%": 83,
+    "rossz_visszaeses%": 97,
+    "felezve%": 99,
+    "duplazva%": 20,
+    "tipikus_napi_dollar": -0.36
+   },
+   {
+    "eves_szoras%": 120,
+    "tipikus_evi%": -40.1,
+    "tipikus_visszaeses%": 96,
+    "rossz_visszaeses%": 100,
+    "felezve%": 100,
+    "duplazva%": 14,
+    "tipikus_napi_dollar": -0.93
+   }
+  ],
+  "prop": [
+   {
+    "eves_szoras%": 5,
+    "atment%": 34,
+    "kapott_kifizetest%": 28,
+    "atlag_netto": 524,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 4116
+   },
+   {
+    "eves_szoras%": 10,
+    "atment%": 34,
+    "kapott_kifizetest%": 29,
+    "atlag_netto": 1601,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 8294
+   },
+   {
+    "eves_szoras%": 15,
+    "atment%": 29,
+    "kapott_kifizetest%": 19,
+    "atlag_netto": 1233,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 7089
+   },
+   {
+    "eves_szoras%": 20,
+    "atment%": 26,
+    "kapott_kifizetest%": 16,
+    "atlag_netto": 1190,
+    "tipikus_netto": -632,
+    "jo_10%_netto": 5586
+   },
+   {
+    "eves_szoras%": 30,
+    "atment%": 15,
+    "kapott_kifizetest%": 4,
+    "atlag_netto": -199,
+    "tipikus_netto": -632,
+    "jo_10%_netto": -632
+   }
+  ]
+ },
+ "prop előny nélkül": [
+  {
+   "eves_szoras%": 5,
+   "atment%": 19,
+   "kapott_kifizetest%": 15,
+   "atlag_netto": -98,
+   "tipikus_netto": -632,
+   "jo_10%_netto": 1453
+  },
+  {
+   "eves_szoras%": 10,
+   "atment%": 25,
+   "kapott_kifizetest%": 20,
+   "atlag_netto": 768,
+   "tipikus_netto": -632,
+   "jo_10%_netto": 5272
+  },
+  {
+   "eves_szoras%": 15,
+   "atment%": 24,
+   "kapott_kifizetest%": 15,
+   "atlag_netto": 757,
+   "tipikus_netto": -632,
+   "jo_10%_netto": 4055
+  },
+  {
+   "eves_szoras%": 20,
+   "atment%": 23,
+   "kapott_kifizetest%": 14,
+   "atlag_netto": 851,
+   "tipikus_netto": -632,
+   "jo_10%_netto": 3657
+  },
+  {
+   "eves_szoras%": 30,
+   "atment%": 15,
+   "kapott_kifizetest%": 4,
+   "atlag_netto": -158,
+   "tipikus_netto": -632,
+   "jo_10%_netto": -632
+  }
+ ]
+}

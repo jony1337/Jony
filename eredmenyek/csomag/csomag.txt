@@ -1,0 +1,86 @@
+közös időszak: 2020-08-17 - 2026-11-30
+  nemesfémek, csak emelkedő trendben     Sharpe  0.71 (t 1.8) hozam 6.9%/év 10% szórásnál, visszaesés 17.8%
+  tőzsdeindexek tartása                  Sharpe  0.51 (t 1.3) hozam 4.7%/év 10% szórásnál, visszaesés 16.2%
+  trendkövetés sok piacon                Sharpe -0.39 (t -1.0) hozam -4.3%/év 10% szórásnál, visszaesés 36.5%
+  kriptó trendkövetés                    Sharpe  0.48 (t 1.2) hozam 4.3%/év 10% szórásnál, visszaesés 14.7%
+  kriptó díjkülönbözet                   Sharpe  0.46 (t 1.1) hozam 4.2%/év 10% szórásnál, visszaesés 25.4%
+minden módszer együtt: Sharpe 0.69 (t 1.7), hozam 6.6%/év 10% szórásnál, visszaesés 24.7%
+együttmozgás: [[ 1.    0.09  0.33  0.02  0.04]  [ 0.09  1.    0.17 -0.02 -0.08]  [ 0.33  0.17  1.    0.1   0.02]  [ 0.02 -0.02  0.1   1.    0.21]  [ 0.04 -0.08  0.02  0.21  1.  ]]
+
+minden módszer együtt, múltbeli eredmény, 3 év, újramintavett napokból
+        eves_szoras% |         tipikus_evi% |  tipikus_visszaeses% |    rossz_visszaeses% |             felezve% |            duplazva% |  tipikus_napi_dollar
+                  10 |                  6.4 |                   14 |                   27 |                    0 |                    1 |                 0.15
+                  20 |                 12.1 |                   27 |                   47 |                    3 |                   19 |                 0.28
+                  30 |                 17.0 |                   39 |                   62 |                   21 |                   35 |                 0.39
+                  50 |                 23.5 |                   57 |                   82 |                   69 |                   48 |                 0.55
+                  80 |                 24.7 |                   77 |                   95 |                   98 |                   49 |                 0.57
+                 120 |                  8.0 |                   92 |                   99 |                  100 |                   42 |                 0.18
+prop vizsga, 100 000 dolláros számla, 540 euró díj (múltbeli eredmény)
+        eves_szoras% |              atment% |   kapott_kifizetest% |          atlag_netto |        tipikus_netto |         jo_10%_netto
+                   5 |                   71 |                   65 |                 2963 |                 2124 |                 8535
+                  10 |                   60 |                   54 |                 5157 |                 1558 |                16023
+                  15 |                   40 |                   31 |                 3424 |                 -632 |                15131
+                  20 |                   36 |                   25 |                 3139 |                 -632 |                13991
+                  30 |                   24 |                   10 |                  767 |                 -632 |                 1441
+
+minden módszer együtt, óvatos: az előny fele, 3 év, újramintavett napokból
+        eves_szoras% |         tipikus_evi% |  tipikus_visszaeses% |    rossz_visszaeses% |             felezve% |            duplazva% |  tipikus_napi_dollar
+                  10 |                  2.9 |                   17 |                   31 |                    0 |                    0 |                 0.07
+                  20 |                  4.8 |                   31 |                   53 |                    8 |                    8 |                 0.11
+                  30 |                  5.7 |                   44 |                   69 |                   34 |                   19 |                 0.13
+                  50 |                  4.4 |                   64 |                   87 |                   80 |                   28 |                  0.1
+                  80 |                 -4.8 |                   83 |                   97 |                   99 |                   29 |                -0.11
+                 120 |                -28.0 |                   95 |                  100 |                  100 |                   24 |                -0.65
+prop vizsga, 100 000 dolláros számla, 540 euró díj (óvatos: az előny fele)
+        eves_szoras% |              atment% |   kapott_kifizetest% |          atlag_netto |        tipikus_netto |         jo_10%_netto
+                   5 |                   47 |                   41 |                 1336 |                 -632 |                 5945
+                  10 |                   46 |                   40 |                 2976 |                 -632 |                11877
+                  15 |                   32 |                   24 |                 2106 |                 -632 |                10569
+                  20 |                   30 |                   20 |                 2029 |                 -632 |                 9833
+                  30 |                   21 |                    9 |                  469 |                 -632 |                 -632
+
+  nemesfémek, csak emelkedő trendben     Sharpe  0.71 (t 1.8) hozam 6.9%/év 10% szórásnál, visszaesés 17.8%
+  tőzsdeindexek tartása                  Sharpe  0.51 (t 1.3) hozam 4.7%/év 10% szórásnál, visszaesés 16.2%
+  trendkövetés sok piacon                Sharpe -0.39 (t -1.0) hozam -4.3%/év 10% szórásnál, visszaesés 36.5%
+csak MT5-ön elérhető (első három): Sharpe 0.42 (t 1.1), hozam 3.8%/év 10% szórásnál, visszaesés 24.0%
+együttmozgás: [[1.   0.09 0.33]  [0.09 1.   0.17]  [0.33 0.17 1.  ]]
+
+csak MT5-ön elérhető (első három), múltbeli eredmény, 3 év, újramintavett napokból
+        eves_szoras% |         tipikus_evi% |  tipikus_visszaeses% |    rossz_visszaeses% |             felezve% |            duplazva% |  tipikus_napi_dollar
+                  10 |                  3.6 |                   14 |                   26 |                    0 |                    0 |                 0.08
+                  20 |                  6.3 |                   27 |                   47 |                    3 |                    7 |                 0.15
+                  30 |                  8.0 |                   39 |                   63 |                   22 |                   19 |                 0.18
+                  50 |                  7.9 |                   58 |                   82 |                   72 |                   30 |                 0.18
+                  80 |                 -0.2 |                   79 |                   95 |                   99 |                   31 |                 -0.0
+                 120 |                -23.1 |                   93 |                   99 |                  100 |                   24 |                -0.54
+prop vizsga, 100 000 dolláros számla, 540 euró díj (múltbeli eredmény)
+        eves_szoras% |              atment% |   kapott_kifizetest% |          atlag_netto |        tipikus_netto |         jo_10%_netto
+                   5 |                   51 |                   45 |                 1383 |                 -632 |                 5785
+                  10 |                   44 |                   39 |                 2637 |                 -632 |                10798
+                  15 |                   34 |                   24 |                 1953 |                 -632 |                 9756
+                  20 |                   30 |                   19 |                 1771 |                 -632 |                 8759
+                  30 |                   16 |                    5 |                 -114 |                 -632 |                 -632
+
+csak MT5-ön elérhető (első három), óvatos: az előny fele, 3 év, újramintavett napokból
+        eves_szoras% |         tipikus_evi% |  tipikus_visszaeses% |    rossz_visszaeses% |             felezve% |            duplazva% |  tipikus_napi_dollar
+                  10 |                  1.5 |                   16 |                   29 |                    0 |                    0 |                 0.03
+                  20 |                  2.0 |                   30 |                   51 |                    6 |                    4 |                 0.05
+                  30 |                  1.5 |                   43 |                   67 |                   32 |                   11 |                 0.03
+                  50 |                 -2.7 |                   63 |                   86 |                   80 |                   19 |                -0.06
+                  80 |                -15.4 |                   83 |                   97 |                   99 |                   20 |                -0.36
+                 120 |                -40.1 |                   96 |                  100 |                  100 |                   14 |                -0.93
+prop vizsga, 100 000 dolláros számla, 540 euró díj (óvatos: az előny fele)
+        eves_szoras% |              atment% |   kapott_kifizetest% |          atlag_netto |        tipikus_netto |         jo_10%_netto
+                   5 |                   34 |                   28 |                  524 |                 -632 |                 4116
+                  10 |                   34 |                   29 |                 1601 |                 -632 |                 8294
+                  15 |                   29 |                   19 |                 1233 |                 -632 |                 7089
+                  20 |                   26 |                   16 |                 1190 |                 -632 |                 5586
+                  30 |                   15 |                    4 |                 -199 |                 -632 |                 -632
+
+prop vizsga előny NÉLKÜL
+        eves_szoras% |              atment% |   kapott_kifizetest% |          atlag_netto |        tipikus_netto |         jo_10%_netto
+                   5 |                   19 |                   15 |                  -98 |                 -632 |                 1453
+                  10 |                   25 |                   20 |                  768 |                 -632 |                 5272
+                  15 |                   24 |                   15 |                  757 |                 -632 |                 4055
+                  20 |                   23 |                   14 |                  851 |                 -632 |                 3657
+                  30 |                   15 |                    4 |                 -158 |                 -632 |                 -632
