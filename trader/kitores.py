@@ -2,6 +2,8 @@
 
     python -m trader.kitores letolt adat\\reszveny_m5       # 5 perces gyertyák az MT5-ből (csak olvas), folytatható
     python -m trader.kitores teszt adat\\reszveny_m5        # kitores.txt és .json ugyanoda
+    python -m trader.kitores letolt1 adat\\reszveny_m1      # 1 perces gyertyák, az utolsó kb. egy év
+    python -m trader.kitores teszt1 adat\\reszveny_m1       # csak a nyitó kitörés, pontos belépési sorrenddel
 
 1. Nyitó kitörés a nap felkapott részvényein (Zarattini–Barbon–Aziz, 2024. február): az első 5 perc forgalma az előző
    14 nap ugyanezen átlagához képest; a TOP legnagyobb, ha legalább 1; ár > 5 $, ATR(14) > 0,5 $. Ha az első gyertya
@@ -11,7 +13,9 @@
 Előre rögzített feltétel: a szabály akkor megy tovább, ha a közzététel ELŐTT és UTÁN is pluszos költség után, és a
 közzététel utáni, naponként számolt t legalább 2. Nincs beállításkeresés. A részvénylista mai, ezért a múltban
 kissé szépít. Ha a belépés és a stop ugyanabba a gyertyába esik, a "rossz" változat stopnak veszi, a "jó" csak akkor,
-ha a gyertya a stopon túl zárt. Véletlen árakon a "rossz" nulla körül van, a "jó" túl szép, ezért a "rossz" dönt."""
+ha a gyertya a stopon túl zárt. Véletlen árakon 5 perces gyertyával a "rossz" kötésenként kb. −14 bp, a "jó" +13 bp, tehát
+abból a kérdés nem dönthető el; ezért kell az 1 perces mérés, ahol a két változat közel van. Ott (egy év, mind a közzététel
+után, 5 bp költséggel): átmegy, ha a "rossz" pluszos és t >= 2; megbukik, ha a "jó" t-je 2 alatt van; különben eldöntetlen."""
 from __future__ import annotations
 
 import json
@@ -32,7 +36,7 @@ WMT TGT HD LOW NKE SBUX MCD CMG DIS CMCSA T VZ TMUS KO PEP PG KHC AAL DAL UAL LU
 ENPH FSLR SEDG RUN PLUG UPST AFRM CVNA CAVA ON WDC STX""".split()
 
 
-def download(out: Path, bars: int = 99_000) -> None:
+def download(out: Path, bars: int = 99_000, minute: bool = False) -> None:
     import MetaTrader5 as mt5
 
     from .piacteszt import _rates
@@ -50,7 +54,7 @@ def download(out: Path, bars: int = 99_000) -> None:
             shown = i.visible
             if not shown and not mt5.symbol_select(s, True):
                 continue
-            r = _rates(mt5, s, mt5.TIMEFRAME_M5, bars)
+            r = _rates(mt5, s, mt5.TIMEFRAME_M1 if minute else mt5.TIMEFRAME_M5, bars)
             if r is not None and len(r) > 5000:
                 np.savez_compressed(f, t=r["time"], **{k: r[n].astype("f4") for k, n in zip("ohlc", ("open", "high", "low", "close"))},
                                     v=np.where(r["real_volume"].sum() > 0, r["real_volume"], r["tick_volume"]).astype("f4"),
@@ -62,18 +66,22 @@ def download(out: Path, bars: int = 99_000) -> None:
         mt5.shutdown()
 
 
-def grid(z) -> dict[str, np.ndarray]:
-    """Napok × 78 darab 5 perces rekesz (9:30–16:00 New York; a szerveridő New York + 7 óra). Hiányzó rekesz: nan."""
+def grid(z, step: int = 300) -> dict[str, np.ndarray]:
+    """Napok × `step` másodperces rekeszek (9:30–16:00 New York; a szerveridő New York + 7 óra). Hiányzó rekesz: nan.
+
+    Az óraátállítások közti hetekben a különbség csak 6 óra: ilyenkor a nap első gyertyája 8:30-ra esik, ezt toljuk vissza."""
     ny = np.asarray(z["t"], np.int64) - 7 * 3600
-    slot = (ny % DAY - 34200) // 300
-    ok = (slot >= 0) & (slot < 78) & (ny % DAY >= 34200)
+    _, first, inv = np.unique(ny // DAY, return_index=True, return_inverse=True)
+    ny = ny + np.where(np.abs(ny[first] % DAY - 30600) < 600, 3600, 0)[inv]
+    n = 23400 // step
+    slot = (ny % DAY - 34200) // step
+    ok = (slot >= 0) & (slot < n)
     days, inv = np.unique(ny[ok] // DAY, return_inverse=True)
     g = {"day": days}
     for k in "ohlcv":
-        g[k] = np.full((len(days), 78), np.nan)
+        g[k] = np.full((len(days), n), np.nan)
         g[k][inv, slot[ok]] = np.asarray(z[k], float)[ok]
-    full = np.isfinite(g["c"]).sum(1) >= 60                     # rövidített és hiányos napok nélkül
-    full &= np.isfinite(g["c"][:, 0])
+    full = (np.isfinite(g["c"]).sum(1) >= 0.77 * n) & np.isfinite(g["c"][:, 0])       # rövidített és hiányos napok nélkül
     return {k: v[full] for k, v in g.items()}
 
 
@@ -85,25 +93,29 @@ def prev_mean(x: np.ndarray, n: int = 14) -> np.ndarray:
     return out
 
 
-def orb(g: dict, fee: float = 0.0) -> dict[str, np.ndarray]:
+def orb(g: dict) -> dict[str, np.ndarray]:
     """Naponta egy részvény: relatív forgalom, irány, és a hozam a névértékre, jó és rossz változatban."""
+    m = g["c"].shape[1] // 78                                     # ennyi gyertya az első 5 perc
     hi, lo = np.nanmax(g["h"], 1), np.nanmin(g["l"], 1)
     close = np.array([r[np.isfinite(r)][-1] for r in g["c"]])
     pc = np.r_[np.nan, close[:-1]]
     tr = np.fmax(hi - lo, np.fmax(np.abs(hi - pc), np.abs(lo - pc)))
     atr = prev_mean(tr)
-    rel = g["v"][:, 0] / prev_mean(g["v"][:, 0])
-    side = np.sign(g["c"][:, 0] - g["o"][:, 0])
+    vol = np.nansum(g["v"][:, :m], 1)
+    rel = vol / prev_mean(vol)
+    top, low = np.nanmax(g["h"][:, :m], 1), np.nanmin(g["l"][:, :m], 1)
+    five = np.array([x[np.isfinite(x)][-1] for x in g["c"][:, :m]])
+    side = np.sign(five - g["o"][:, 0])
     split = np.abs(g["o"][:, 0] / pc - 1) > 0.4                  # részvényosztás vagy hibás ár
     use = np.isfinite(atr) & np.isfinite(rel) & (g["o"][:, 0] > 5) & (atr > 0.5) & (side != 0) & ~split
     bad, good, risk = (np.full(len(hi), np.nan) for _ in range(3))
     for i in np.flatnonzero(use):
         s = side[i]
-        ok = np.isfinite(g["c"][i, 1:])
-        o, h, l, c = (s * g[k][i, 1:][ok] for k in "ohlc")
+        ok = np.isfinite(g["c"][i, m:])
+        o, h, l, c = (s * g[k][i, m:][ok] for k in "ohlc")
         if s < 0:
             h, l = l, h
-        level = s * g["h" if s > 0 else "l"][i, 0]
+        level = s * (top if s > 0 else low)[i]
         hit = np.flatnonzero(h >= level)
         if not len(hit):
             continue
@@ -181,7 +193,7 @@ def stat(day: np.ndarray, r: np.ndarray, since: str | None, until: str | None) -
             "t": round(float(x.mean() / x.std() * len(x) ** 0.5), 1), "visszaeses%": round(100 * float((np.maximum.accumulate(eq) - eq).max()), 1)}
 
 
-def run(data: dict[str, dict]) -> tuple[str, dict]:
+def run(data: dict[str, dict], only_orb: bool = False) -> tuple[str, dict]:
     L, js = [], {}
     stocks = {s: orb(g) for s, g in data.items() if s not in ("SPY", "QQQ")}
 
@@ -194,7 +206,7 @@ def run(data: dict[str, dict]) -> tuple[str, dict]:
         add(name, PUBLISHED["kitores"], lambda c: portfolio(stocks, key, c))
     add("nyitó kitörés, véletlen részvények (rossz változat)", PUBLISHED["kitores"], lambda c: portfolio(stocks, "bad", c, random=True))
     for s in ("SPY", "QQQ"):
-        if s in data:
+        if s in data and not only_orb:
             add(f"napközbeni trend, {s}", PUBLISHED["sav"], lambda c: band(data[s], c))
     return "\n".join(L), js
 
@@ -202,18 +214,19 @@ def run(data: dict[str, dict]) -> tuple[str, dict]:
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     cmd, folder = sys.argv[1], Path(sys.argv[2])
-    if cmd == "letolt":
-        return download(folder)
+    minute = cmd.endswith("1")
+    if cmd.startswith("letolt"):
+        return download(folder, minute=minute)
     data, real, sp = {}, 0, []
     for f in sorted(folder.glob("*.npz")):
         z = np.load(f)
-        g = grid(z)
+        g = grid(z, 60 if minute else 300)
         if len(g["day"]) > 100:
             data[f.stem] = g
             real += bool(z["valodi_forgalom"])
             sp.append(1e4 * float(np.median(z["spread"] / z["c"])))
     span = [np.datetime64(int(f(g["day"][k] for g in data.values())), "D") for f, k in ((min, 0), (max, -1))]
-    txt, js = run(data)
+    txt, js = run(data, only_orb=minute)
     txt = (f"{len(data)} részvény, {span[0]} – {span[1]}, valódi forgalmi adat: {real}, a gyertyák spreadje jellemzően {np.median(sp):.1f} bp\n" + txt)
     print(txt)
     (folder / "kitores.txt").write_text(txt, encoding="utf-8")
