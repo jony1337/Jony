@@ -1,0 +1,19 @@
+=== Széles kereső, H1 gyertyák, 29 piac ===
+piacok: EURUSD, GBPUSD, USDJPY, AUDUSD, NZDUSD, USDCAD, USDCHF, EURJPY, GBPJPY, AUDJPY, EURGBP, EURCHF, EURAUD, GBPAUD, CADJPY, XAUUSD, XAGUSD, XPTUSD, XPDUSD, US500, USTEC, USTECH100M, US30, US2000, DE40, JPN225, UK100, EUSTX50, FRA40
+kihagyva: -
+keresés 2010-01-27 - 2018-07-13, megerősítés - 2022-10-05, záróvizsga - 2026-12-28
+kipróbált szabály és piac: 107062; keresésen átment (t >= 3.0): 291; megerősítésen is (t >= 1.5): 9
+záróvizsgán pluszos: 5 / 9; bizonyított (t >= 2.54): 1
+az összes jelölt együtt a záróvizsgán: +6.86 bp kötésenként, t +1.38, 445 kötés
+tájékoztató: a keresés 100 legjobbja (t: [15.92, 14.84, 14.68, 14.03, 13.89]) a keresés után átlagosan -2.15 bp kötésenként, 14 lett pluszos
+
+jelöltek (átlag nettó bp kötésenként / t / kötésszám: keresés | megerősítés | záróvizsga)
+  CADJPY             1. társpiac 1 órás előreszaladása, követi, csendes piac, max 48 óra, csak stop és idő:  +28.88 / +5.17 /   313 |  +14.09 / +1.80 /    78 |  +12.66 / +1.65 /    94
+  CADJPY             1. társpiac 1 órás előreszaladása, követi, csendes piac, max 48 óra, stop 1, cél 2:  +24.24 / +4.85 /   325 |  +13.84 / +1.79 /    80 |   +9.56 / +1.34 /    95
+  CADJPY             2. társpiac 4 órás előreszaladása, követi, trenddel, max 1 óra, csak stop és idő:  +10.42 / +4.34 /   175 |   +2.25 / +1.53 /    74 |   -1.22 / -0.70 /    39
+  CADJPY             2. társpiac 1 órás előreszaladása, követi, élénk piac, max 24 óra, csak stop és idő:  +23.78 / +4.29 /   195 |  +11.34 / +1.53 /    60 |  +38.13 / +3.12 /    23
+  CADJPY             2. társpiac 1 órás előreszaladása, követi, trenddel, élénk piac, max 24 óra, csak stop és idő:  +31.12 / +3.97 /   109 |  +15.39 / +1.70 /    30 |  +45.91 / +2.22 /    12
+  CADJPY             2. társpiac 4 órás előreszaladása, követi, trenddel, csendes piac, max 1 óra, csak stop és idő:  +10.79 / +3.86 /   125 |   +3.15 / +1.76 /    50 |   -2.97 / -1.57 /    26
+  CADJPY             1. társpiac 1 órás előreszaladása, követi, trenddel, csendes piac, max 48 óra, csak stop és idő:  +24.53 / +3.76 /   198 |  +16.17 / +1.67 /    43 |   -7.90 / -0.68 /    45
+  CADJPY             1. társpiac 4 órás előreszaladása, követi, csendes piac, max 24 óra, csak stop és idő:  +18.99 / +3.76 /   183 |  +13.27 / +1.56 /    50 |   +1.15 / +0.21 /    66
+  CADJPY             1. társpiac 1 órás előreszaladása, követi, trenddel, csendes piac, max 48 óra, stop 1, cél 2:  +22.32 / +3.61 /   200 |  +14.78 / +1.51 /    45 |   -1.56 / -0.14 /    45

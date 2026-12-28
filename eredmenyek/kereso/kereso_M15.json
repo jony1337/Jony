@@ -1,0 +1,300 @@
+{
+ "probalt": 65226,
+ "elso_szuron": 5,
+ "jeloltek": [],
+ "kell_t": 0.0,
+ "t1": 1699675200,
+ "t2": 1749077100,
+ "tarsak": {
+  "EURUSD": [
+   [
+    "GBPUSD",
+    1
+   ],
+   [
+    "USDCHF",
+    -1
+   ]
+  ],
+  "GBPUSD": [
+   [
+    "EURUSD",
+    1
+   ],
+   [
+    "NZDUSD",
+    1
+   ]
+  ],
+  "USDJPY": [
+   [
+    "CADJPY",
+    1
+   ],
+   [
+    "EURJPY",
+    1
+   ]
+  ],
+  "AUDUSD": [
+   [
+    "NZDUSD",
+    1
+   ],
+   [
+    "EURAUD",
+    -1
+   ]
+  ],
+  "NZDUSD": [
+   [
+    "AUDUSD",
+    1
+   ],
+   [
+    "GBPUSD",
+    1
+   ]
+  ],
+  "USDCAD": [
+   [
+    "AUDUSD",
+    -1
+   ],
+   [
+    "NZDUSD",
+    -1
+   ]
+  ],
+  "USDCHF": [
+   [
+    "EURUSD",
+    -1
+   ],
+   [
+    "GBPUSD",
+    -1
+   ]
+  ],
+  "EURJPY": [
+   [
+    "GBPJPY",
+    1
+   ],
+   [
+    "CADJPY",
+    1
+   ]
+  ],
+  "GBPJPY": [
+   [
+    "EURJPY",
+    1
+   ],
+   [
+    "CADJPY",
+    1
+   ]
+  ],
+  "AUDJPY": [
+   [
+    "CADJPY",
+    1
+   ],
+   [
+    "GBPJPY",
+    1
+   ]
+  ],
+  "EURGBP": [
+   [
+    "GBPUSD",
+    -1
+   ]
+  ],
+  "EURCHF": [
+   [
+    "USDCHF",
+    1
+   ]
+  ],
+  "EURAUD": [
+   [
+    "GBPAUD",
+    1
+   ],
+   [
+    "AUDUSD",
+    -1
+   ]
+  ],
+  "GBPAUD": [
+   [
+    "EURAUD",
+    1
+   ],
+   [
+    "AUDUSD",
+    -1
+   ]
+  ],
+  "CADJPY": [
+   [
+    "USDJPY",
+    1
+   ],
+   [
+    "EURJPY",
+    1
+   ]
+  ],
+  "XAUUSD": [
+   [
+    "XAGUSD",
+    1
+   ],
+   [
+    "USDJPY",
+    -1
+   ]
+  ],
+  "XAGUSD": [
+   [
+    "XAUUSD",
+    1
+   ],
+   [
+    "XPTUSD",
+    1
+   ]
+  ],
+  "XPTUSD": [
+   [
+    "XAGUSD",
+    1
+   ],
+   [
+    "XAUUSD",
+    1
+   ]
+  ],
+  "XPDUSD": [
+   [
+    "XPTUSD",
+    1
+   ]
+  ],
+  "US500": [
+   [
+    "US30",
+    1
+   ],
+   [
+    "USTEC",
+    1
+   ]
+  ],
+  "USTEC": [
+   [
+    "US500",
+    1
+   ],
+   [
+    "USTECH100M",
+    1
+   ]
+  ],
+  "USTECH100M": [
+   [
+    "USTEC",
+    1
+   ],
+   [
+    "US500",
+    1
+   ]
+  ],
+  "US30": [
+   [
+    "US500",
+    1
+   ],
+   [
+    "US2000",
+    1
+   ]
+  ],
+  "US2000": [
+   [
+    "US500",
+    1
+   ],
+   [
+    "US30",
+    1
+   ]
+  ],
+  "DE40": [
+   [
+    "EUSTX50",
+    1
+   ],
+   [
+    "FRA40",
+    1
+   ]
+  ],
+  "JPN225": [
+   [
+    "UK100",
+    1
+   ],
+   [
+    "EUSTX50",
+    1
+   ]
+  ],
+  "UK100": [
+   [
+    "FRA40",
+    1
+   ],
+   [
+    "EUSTX50",
+    1
+   ]
+  ],
+  "EUSTX50": [
+   [
+    "FRA40",
+    1
+   ],
+   [
+    "DE40",
+    1
+   ]
+  ],
+  "FRA40": [
+   [
+    "EUSTX50",
+    1
+   ],
+   [
+    "DE40",
+    1
+   ]
+  ]
+ },
+ "legjobbak": {
+  "db": 100,
+  "kereses_t": [
+   3.31,
+   3.24,
+   3.12,
+   3.11,
+   3.06
+  ],
+  "kesobb_pluszos": 27,
+  "kesobb_atlag_bp": -1.41
+ }
+}

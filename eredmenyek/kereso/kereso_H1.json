@@ -1,0 +1,472 @@
+{
+ "probalt": 107062,
+ "elso_szuron": 291,
+ "jeloltek": [
+  {
+   "szabaly": [
+    "1. társpiac 1 órás előreszaladása",
+    "követi",
+    "",
+    "csendes piac",
+    48,
+    "csak stop és idő"
+   ],
+   "piac": "CADJPY",
+   "kereses": [
+    0.0028876218588248016,
+    5.168101335295277,
+    313
+   ],
+   "megerosites": [
+    0.0014090052667280852,
+    1.7960612688386888,
+    78
+   ],
+   "zarovizsga": [
+    0.0012663337610437603,
+    1.6494045657032477,
+    94
+   ]
+  },
+  {
+   "szabaly": [
+    "1. társpiac 1 órás előreszaladása",
+    "követi",
+    "",
+    "csendes piac",
+    48,
+    "stop 1, cél 2"
+   ],
+   "piac": "CADJPY",
+   "kereses": [
+    0.0024237320249698813,
+    4.847134936732379,
+    325
+   ],
+   "megerosites": [
+    0.001384456775033166,
+    1.7925106229652241,
+    80
+   ],
+   "zarovizsga": [
+    0.0009562006954501736,
+    1.3350593660053371,
+    95
+   ]
+  },
+  {
+   "szabaly": [
+    "2. társpiac 4 órás előreszaladása",
+    "követi",
+    "trenddel",
+    "",
+    1,
+    "csak stop és idő"
+   ],
+   "piac": "CADJPY",
+   "kereses": [
+    0.0010417851986305338,
+    4.335115099251127,
+    175
+   ],
+   "megerosites": [
+    0.00022492766034035424,
+    1.5286048351525454,
+    74
+   ],
+   "zarovizsga": [
+    -0.00012202739347880054,
+    -0.6993020495461579,
+    39
+   ]
+  },
+  {
+   "szabaly": [
+    "2. társpiac 1 órás előreszaladása",
+    "követi",
+    "",
+    "élénk piac",
+    24,
+    "csak stop és idő"
+   ],
+   "piac": "CADJPY",
+   "kereses": [
+    0.0023779918292567534,
+    4.29042284535383,
+    195
+   ],
+   "megerosites": [
+    0.0011335055611810018,
+    1.5270408370700177,
+    60
+   ],
+   "zarovizsga": [
+    0.0038131950895537955,
+    3.1238143036074577,
+    23
+   ]
+  },
+  {
+   "szabaly": [
+    "2. társpiac 1 órás előreszaladása",
+    "követi",
+    "trenddel",
+    "élénk piac",
+    24,
+    "csak stop és idő"
+   ],
+   "piac": "CADJPY",
+   "kereses": [
+    0.0031116954456572245,
+    3.9715305620708348,
+    109
+   ],
+   "megerosites": [
+    0.0015390346697845216,
+    1.6975532180958672,
+    30
+   ],
+   "zarovizsga": [
+    0.004591180650417879,
+    2.222285890465543,
+    12
+   ]
+  },
+  {
+   "szabaly": [
+    "2. társpiac 4 órás előreszaladása",
+    "követi",
+    "trenddel",
+    "csendes piac",
+    1,
+    "csak stop és idő"
+   ],
+   "piac": "CADJPY",
+   "kereses": [
+    0.001079358615103671,
+    3.8637381795948555,
+    125
+   ],
+   "megerosites": [
+    0.0003146927647126457,
+    1.7557330858249969,
+    50
+   ],
+   "zarovizsga": [
+    -0.00029696034868137466,
+    -1.5730009407102596,
+    26
+   ]
+  },
+  {
+   "szabaly": [
+    "1. társpiac 1 órás előreszaladása",
+    "követi",
+    "trenddel",
+    "csendes piac",
+    48,
+    "csak stop és idő"
+   ],
+   "piac": "CADJPY",
+   "kereses": [
+    0.00245328582578099,
+    3.759909054134729,
+    198
+   ],
+   "megerosites": [
+    0.001617051894323182,
+    1.6676167084284363,
+    43
+   ],
+   "zarovizsga": [
+    -0.000789561089867367,
+    -0.6849973294978954,
+    45
+   ]
+  },
+  {
+   "szabaly": [
+    "1. társpiac 4 órás előreszaladása",
+    "követi",
+    "",
+    "csendes piac",
+    24,
+    "csak stop és idő"
+   ],
+   "piac": "CADJPY",
+   "kereses": [
+    0.0018989405782155382,
+    3.7616393830490362,
+    183
+   ],
+   "megerosites": [
+    0.001327193444657244,
+    1.5597655739918843,
+    50
+   ],
+   "zarovizsga": [
+    0.00011488842284783238,
+    0.21316429367581247,
+    66
+   ]
+  },
+  {
+   "szabaly": [
+    "1. társpiac 1 órás előreszaladása",
+    "követi",
+    "trenddel",
+    "csendes piac",
+    48,
+    "stop 1, cél 2"
+   ],
+   "piac": "CADJPY",
+   "kereses": [
+    0.0022320340998329556,
+    3.606748748732669,
+    200
+   ],
+   "megerosites": [
+    0.0014779584557593644,
+    1.5081838184890153,
+    45
+   ],
+   "zarovizsga": [
+    -0.00015639653516541364,
+    -0.1392030875104662,
+    45
+   ]
+  }
+ ],
+ "kell_t": 2.539184813651312,
+ "t1": 1531522800,
+ "t2": 1664998200,
+ "tarsak": {
+  "EURUSD": [
+   [
+    "EURJPY",
+    1
+   ],
+   [
+    "USDCHF",
+    -1
+   ]
+  ],
+  "GBPUSD": [
+   [
+    "GBPJPY",
+    1
+   ],
+   [
+    "EURUSD",
+    1
+   ]
+  ],
+  "USDJPY": [
+   [
+    "GBPJPY",
+    1
+   ],
+   [
+    "EURJPY",
+    1
+   ]
+  ],
+  "AUDUSD": [
+   [
+    "NZDUSD",
+    1
+   ],
+   [
+    "AUDJPY",
+    1
+   ]
+  ],
+  "NZDUSD": [
+   [
+    "AUDUSD",
+    1
+   ],
+   [
+    "USDCAD",
+    -1
+   ]
+  ],
+  "USDCAD": [
+   [
+    "AUDUSD",
+    -1
+   ],
+   [
+    "NZDUSD",
+    -1
+   ]
+  ],
+  "USDCHF": [
+   [
+    "EURUSD",
+    -1
+   ]
+  ],
+  "EURJPY": [
+   [
+    "GBPJPY",
+    1
+   ],
+   [
+    "AUDJPY",
+    1
+   ]
+  ],
+  "GBPJPY": [
+   [
+    "EURJPY",
+    1
+   ],
+   [
+    "USDJPY",
+    1
+   ]
+  ],
+  "AUDJPY": [
+   [
+    "AUDUSD",
+    1
+   ],
+   [
+    "EURJPY",
+    1
+   ]
+  ],
+  "EURGBP": [
+   [
+    "EURUSD",
+    1
+   ],
+   [
+    "GBPUSD",
+    -1
+   ]
+  ],
+  "EURCHF": [
+   [
+    "EURJPY",
+    1
+   ]
+  ],
+  "EURAUD": [
+   [
+    "AUDUSD",
+    -1
+   ],
+   [
+    "AUDJPY",
+    -1
+   ]
+  ],
+  "GBPAUD": [],
+  "CADJPY": [
+   [
+    "AUDJPY",
+    1
+   ],
+   [
+    "USDJPY",
+    1
+   ]
+  ],
+  "XAUUSD": [
+   [
+    "XAGUSD",
+    1
+   ],
+   [
+    "XPTUSD",
+    1
+   ]
+  ],
+  "XAGUSD": [
+   [
+    "XAUUSD",
+    1
+   ],
+   [
+    "XPTUSD",
+    1
+   ]
+  ],
+  "XPTUSD": [
+   [
+    "XAGUSD",
+    1
+   ],
+   [
+    "XAUUSD",
+    1
+   ]
+  ],
+  "XPDUSD": [
+   [
+    "XPTUSD",
+    1
+   ]
+  ],
+  "US500": [
+   [
+    "US30",
+    1
+   ],
+   [
+    "US2000",
+    1
+   ]
+  ],
+  "USTEC": [],
+  "USTECH100M": [],
+  "US30": [
+   [
+    "US500",
+    1
+   ],
+   [
+    "US2000",
+    1
+   ]
+  ],
+  "US2000": [
+   [
+    "US500",
+    1
+   ],
+   [
+    "US30",
+    1
+   ]
+  ],
+  "DE40": [
+   [
+    "US500",
+    1
+   ],
+   [
+    "US30",
+    1
+   ]
+  ],
+  "JPN225": [],
+  "UK100": [],
+  "EUSTX50": [],
+  "FRA40": []
+ },
+ "legjobbak": {
+  "db": 100,
+  "kereses_t": [
+   15.92,
+   14.84,
+   14.68,
+   14.03,
+   13.89
+  ],
+  "kesobb_pluszos": 14,
+  "kesobb_atlag_bp": -2.15
+ }
+}
