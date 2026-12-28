@@ -431,6 +431,70 @@
    }
   ]
  },
+ "próbálkozások, óvatos előny": [
+  {
+   "szamla": 10000,
+   "probalkozas": 5,
+   "elkoltott_dij": 262,
+   "kapott_kifizetest%": 66,
+   "pluszban_zart%": 59,
+   "tipikus_netto": 179,
+   "atlag_netto": 338,
+   "jo_10%_netto": 1302
+  },
+  {
+   "szamla": 25000,
+   "probalkozas": 2,
+   "elkoltott_dij": 520,
+   "kapott_kifizetest%": 49,
+   "pluszban_zart%": 46,
+   "tipikus_netto": -292,
+   "atlag_netto": 537,
+   "jo_10%_netto": 2807
+  },
+  {
+   "szamla": 100000,
+   "probalkozas": 1,
+   "elkoltott_dij": 514,
+   "kapott_kifizetest%": 30,
+   "pluszban_zart%": 30,
+   "tipikus_netto": -514,
+   "atlag_netto": 1672,
+   "jo_10%_netto": 8227
+  }
+ ],
+ "próbálkozások, előny nélkül": [
+  {
+   "szamla": 10000,
+   "probalkozas": 5,
+   "elkoltott_dij": 289,
+   "kapott_kifizetest%": 54,
+   "pluszban_zart%": 45,
+   "tipikus_netto": -104,
+   "atlag_netto": 148,
+   "jo_10%_netto": 1023
+  },
+  {
+   "szamla": 25000,
+   "probalkozas": 2,
+   "elkoltott_dij": 537,
+   "kapott_kifizetest%": 37,
+   "pluszban_zart%": 33,
+   "tipikus_netto": -585,
+   "atlag_netto": 180,
+   "jo_10%_netto": 2028
+  },
+  {
+   "szamla": 100000,
+   "probalkozas": 1,
+   "elkoltott_dij": 514,
+   "kapott_kifizetest%": 21,
+   "pluszban_zart%": 21,
+   "tipikus_netto": -514,
+   "atlag_netto": 892,
+   "jo_10%_netto": 5160
+  }
+ ],
  "prop előny nélkül": [
   {
    "eves_szoras%": 5,

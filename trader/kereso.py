@@ -279,7 +279,8 @@ def day_t(day: np.ndarray, x: np.ndarray) -> tuple[float, float, int]:
 
 # ------------------------------------------------------------------ keresés
 def splits(bars: list[Bars]) -> tuple[int, int]:
-    a, z = min(b.t[0] for b in bars), max(b.t[-1] for b in bars)
+    # a piacok kezdetének mediánja, hogy egyetlen hosszú múltú piac ne tolja el a határokat
+    a, z = float(np.median([b.t[0] for b in bars])), max(b.t[-1] for b in bars)
     return int(a + (z - a) * 0.5), int(a + (z - a) * 0.75)
 
 

@@ -76,13 +76,13 @@ def grow(p: np.ndarray) -> dict:
             "tipikus_napi_dollar": round(float(START * (np.median(e) ** (1 / yrs) - 1) / DAYS), 2)}
 
 
-def prop(p: np.ndarray, size: float, fee: float, share: float = 0.8, intraday: float = 1.3) -> dict:
+def exam(p: np.ndarray, size: float, fee: float, share: float = 0.8, intraday: float = 1.3):
     """Kétlépcsős vizsga (cél 10%, majd 5%; napi 5%, összesen 10% veszteséghatár), utána egy év megbízott számla havi
-    kifizetéssel. intraday: a nap közbeni veszteség a napi záróveszteség ennyiszerese."""
+    kifizetéssel. Vissza: (nettó pénz, átment, kapott kifizetést, a vizsga vagy a számla vége napban). intraday: a nap közbeni veszteség a napi záróveszteség ennyiszerese."""
     n, days = p.shape
     phase, eq, paid = np.zeros(n, int), np.ones(n), np.zeros(n)
     dead, age, got = np.zeros(n, bool), np.zeros(n, int), np.zeros(n, bool)
-    funded_ever = np.zeros(n, bool)
+    funded_ever, end = np.zeros(n, bool), np.full(n, days)
     for i in range(days):
         live = ~dead & (age < DAYS)
         x = np.where(live, p[:, i], 0)
@@ -90,6 +90,7 @@ def prop(p: np.ndarray, size: float, fee: float, share: float = 0.8, intraday: f
         eq = eq + x
         bad = live & ((x * intraday < -0.05) | (low < 0.90))
         dead |= bad
+        end[bad] = i + 1
         ok = live & ~bad
         for ph, goal in ((0, 1.10), (1, 1.05)):
             up = ok & (phase == ph) & (eq >= goal)
@@ -103,10 +104,43 @@ def prop(p: np.ndarray, size: float, fee: float, share: float = 0.8, intraday: f
         paid[pay] += (eq[pay] - 1) * size * share + np.where(got[pay], 0, fee)
         got |= pay
         eq[pay] = 1.0
-    net = paid - fee
+    return paid - fee, funded_ever, got, end
+
+
+def prop(p: np.ndarray, size: float, fee: float) -> dict:
+    net, funded_ever, got, _ = exam(p, size, fee)
     return {"atment%": round(100 * float(funded_ever.mean())), "kapott_kifizetest%": round(100 * float(got.mean())),
             "atlag_netto": round(float(net.mean())), "tipikus_netto": round(float(np.median(net))),
             "jo_10%_netto": round(float(np.quantile(net, 0.9)))}
+
+
+def attempts(r: np.ndarray, size: float, fee: float, tries: int, years: int = 6, n: int = 4000, seed: int = 5) -> dict:
+    """Egymás utáni próbálkozások: új díjat csak akkor fizet, ha az előző számla elveszett, és belefér az időbe."""
+    total, used, paid_once, spent = np.zeros(n), np.zeros(n, int), np.zeros(n, bool), np.zeros(n)
+    for k in range(tries):
+        net, _, got, end = exam(paths(r, years, n, seed=seed + k), size, fee)
+        go = used < years * DAYS / 2                   # a futamidő második felében már nem kezd újat
+        total += np.where(go, net, 0)
+        spent += np.where(go, fee, 0)
+        paid_once |= go & got
+        used += np.where(go, end, 0)
+    return {"szamla": round(size), "probalkozas": tries, "elkoltott_dij": round(float(spent.mean())),
+            "kapott_kifizetest%": round(100 * float(paid_once.mean())), "pluszban_zart%": round(100 * float((total > 0).mean())),
+            "tipikus_netto": round(float(np.median(total))), "atlag_netto": round(float(total.mean())),
+            "jo_10%_netto": round(float(np.quantile(total, .9)))}
+
+
+def luck(r: np.ndarray, n: int = 20_000, block: int = 20) -> dict:
+    """Mekkora eséllyel adna egy valójában nulla előnyű csomag ilyen jó eredményt, és mekkora a bizonytalanság?"""
+    sh = lambda q: q.mean(1) / q.std(1) * np.sqrt(DAYS)
+    own = float(r.mean() / r.std() * np.sqrt(DAYS))
+    rng = np.random.default_rng(9)
+    k = len(r) // block + 1
+    f = lambda z: np.concatenate([sh(z[(rng.integers(0, len(z) - block, (500, k))[:, :, None] + np.arange(block)).reshape(500, -1)])
+                                  for _ in range(n // 500)])
+    q = f(r)
+    return {"sharpe": round(own, 2), "szerencsebol%": round(100 * float((f(r - r.mean()) >= own).mean()), 1),
+            "90%_savja": [round(float(np.quantile(q, x)), 2) for x in (.05, .95)]}
 
 
 def show(rows: list[dict]) -> list[str]:
@@ -127,7 +161,7 @@ def main(mt5: Path, crypto: Path, out: Path) -> None:
         c = y.mean(1)
         s = stats(days, c)
         L += [f"{title}: Sharpe {s['sharpe']:.2f} (t {s['t']}), hozam {s['hozam10']}%/év 10% szórásnál, visszaesés {s['dd10']}%",
-              "együttmozgás: " + np.array2string(np.corrcoef(y.T), precision=2, suppress_small=True).replace("\n", " ")]
+              f"szerencsepróba: {luck(c)}", "együttmozgás: " + np.array2string(np.corrcoef(y.T), precision=2, suppress_small=True).replace("\n", " ")]
         unit = c / c.std() / np.sqrt(DAYS)
         for edge, label in ((1.0, "múltbeli eredmény"), (0.5, "óvatos: az előny fele")):
             z = unit - unit.mean() * (1 - edge)
@@ -140,6 +174,13 @@ def main(mt5: Path, crypto: Path, out: Path) -> None:
             L += [f"prop vizsga, 100 000 dolláros számla, 540 euró díj ({label})"] + show(pr)
             res[f"{title}, {label}"]["prop"] = pr
         L.append("")
+    # az MT5-ön elérhető rész, óvatos előnnyel, évi 10% ingadozással; díjak dollárban (89, 250 és 439 euró)
+    L.append("prop vizsga 200 000 Ft-ból, egymás utáni próbálkozásokkal, legfeljebb hat év")
+    for edge, label in ((0.5, "óvatos előny"), (0.0, "előny nélkül")):
+        z = (unit - unit.mean() * (1 - edge)) * 0.10
+        rows = [attempts(z, *q) for q in ((10_000, 89 * 1.17, 5), (25_000, 250 * 1.17, 2), (100_000, 439 * 1.17, 1))]
+        L += [label] + show(rows)
+        res["próbálkozások, " + label] = rows
     none = paths(unit - unit.mean(), 6, 3000, seed=3)
     pr = [{"eves_szoras%": round(100 * v), **prop(none * v, 100_000, 540 * 1.17)} for v in (0.05, 0.10, 0.15, 0.20, 0.30)]
     L += ["prop vizsga előny NÉLKÜL"] + show(pr)

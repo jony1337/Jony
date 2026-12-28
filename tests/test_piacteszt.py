@@ -3,7 +3,7 @@ import json
 import numpy as np
 import pytest
 
-from trader.piacteszt import (DAILY, HOURLY, Bars, bad_bars, classify, e_window, import_csv, load, pnl, run, shapes, stats, swap_fraction,
+from trader.piacteszt import (DAILY, HOURLY, Bars, bad_bars, classify, e_window, import_csv, load, pnl, run, shapes, stats, swap_fraction, usable_hours,
                               trades)
 
 
@@ -196,3 +196,11 @@ def test_daily_open_spread_bad_bar_and_swap(tmp_path):
 def test_real_crash_is_kept():
     c = np.r_[np.full(50, 1.0), np.full(50, 0.7)]
     assert not bad_bars(np.r_[1.0, c[:-1]], c, 0.2).any()
+
+
+def test_hibas_oras_szakaszok_kimaradnak():
+    day = int(np.datetime64("2014-06-02", "s").astype(np.int64))
+    full = day + np.arange(24) * 3600
+    t = np.r_[full, day + 86400, full + 400 * 86400]          # teljes nap, napi egy gyertya, majd egy 2015-ös nap
+    assert usable_hours("US500", t).tolist() == [True] * 24 + [False] + [True] * 24
+    assert usable_hours("CADJPY", t).sum() == 24

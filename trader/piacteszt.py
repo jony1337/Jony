@@ -26,6 +26,8 @@ G10 = ("EUR", "GBP", "AUD", "NZD", "USD", "CAD", "CHF", "JPY")
 # A Nasdaq-100 nagyjai a 2010-es évek elejéről (nem a mai nyertesek), hogy kisebb legyen a túlélési torzítás.
 STOCKS = ("AAPL MSFT GOOG AMZN INTC CSCO QCOM ORCL AMGN GILD CMCSA COST SBUX EBAY TXN ADBE BIIB ADP AMAT CTSH PCAR "
           "INTU BIDU NVDA MU PAYX ROST FAST KLAC LRCX EA EXPD VOD CHKP NTAP WDC").split()
+# Ezeknek a 2015 előtti órás adata egy órával el van csúszva a többi piachoz képest.
+SHIFTED_BEFORE_2015 = ("CADJPY", "GBPAUD")
 H1_CORE = ("XAUUSD XAGUSD EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF EURJPY GBPJPY "
            "US500 USTEC US30 DE40 DE30 GER40 JPN225 EUSTX50 STOXX50 UK100 XTIUSD XBRUSD").split()
 # legkisebb elfogadott teljes spread, bázispontban (0,01%)
@@ -192,6 +194,15 @@ def bad_bars(o, c, jump: float) -> np.ndarray:
     return (off(lo) | off(lc)) & (np.abs(nxt - prev) <= jump)
 
 
+def usable_hours(sym: str, t: np.ndarray) -> np.ndarray:
+    """Az "órás" adat egyes régi években napi egyetlen gyertya, két piacé pedig 2015 előtt elcsúszott: ezek kimaradnak."""
+    _, inv, n = np.unique(t // DAY, return_inverse=True, return_counts=True)
+    ok = n[inv] >= 5
+    if sym in SHIFTED_BEFORE_2015:
+        ok &= t >= int(np.datetime64("2015-01-01", "s").astype(np.int64))
+    return ok
+
+
 def _adjust_splits(o, h, l, c):
     ratios = [2, 3, 4, 5, 7, 10, 15, 20, 1.5]
     for i in np.flatnonzero(o[1:] / c[:-1] < 0.7) + 1:
@@ -215,6 +226,8 @@ def load(folder: Path, tf: str) -> tuple[list[Bars], list[str]]:
         if cls == "reszveny":
             _adjust_splits(o, h, l, c)
         # nagy lyuk vagy lehetetlen ugrás két oldalát nem kötjük össze: a leghosszabb ép szakasz számít
+        if tf != "D1":
+            t, o, h, l, c, spread = (x[usable_hours(sym, t)] for x in (t, o, h, l, c, spread))
         jump = {"reszveny": 0.6, "nyersanyag": 0.5, "nemesfem": 0.35}.get(cls, 0.2)
         ok = ~bad_bars(o, c, jump)
         t, o, h, l, c, spread = (x[ok] for x in (t, o, h, l, c, spread))
