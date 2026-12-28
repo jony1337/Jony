@@ -1,0 +1,4410 @@
+{
+ "AUDUSD | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 46.9,
+   "kellene%": 50.4,
+   "atlag_nap$": -0.28,
+   "t": -1.2,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -25,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    38
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    566,
+    0,
+    32
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    513,
+    0,
+    20
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 46.9,
+   "kellene%": 50.1,
+   "atlag_nap$": -0.4,
+   "t": -1.1,
+   "celig%": 2,
+   "stopig%": 1,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    555,
+    0,
+    33
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    472,
+    0,
+    19
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 47.1,
+   "kellene%": 50.5,
+   "atlag_nap$": -0.79,
+   "t": -1.3,
+   "celig%": 11,
+   "stopig%": 10,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    562,
+    0,
+    38
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    525,
+    0,
+    31
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    387,
+    0,
+    17
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 49.0,
+   "kellene%": 52.7,
+   "atlag_nap$": -1.66,
+   "t": -1.7,
+   "celig%": 37,
+   "stopig%": 34,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    544,
+    0,
+    34
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    467,
+    0,
+    26
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    239,
+    12,
+    11
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 47.6,
+   "kellene%": 54.3,
+   "atlag_nap$": -3.63,
+   "t": -3.4,
+   "celig%": 47,
+   "stopig%": 51,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    504,
+    0,
+    28
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    401,
+    2,
+    16
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    58,
+    64,
+    3
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 43.6,
+   "kellene%": 54.6,
+   "atlag_nap$": -6.04,
+   "t": -5.6,
+   "celig%": 43,
+   "stopig%": 56,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    449,
+    0,
+    16
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    289,
+    11,
+    4
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    53,
+    91,
+    0
+   ]
+  }
+ ],
+ "DE40 | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 50.0,
+   "kellene%": 50.1,
+   "atlag_nap$": -0.01,
+   "t": -0.0,
+   "celig%": 4,
+   "stopig%": 2,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    581,
+    0,
+    48
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    576,
+    0,
+    46
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    555,
+    0,
+    44
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 50.3,
+   "kellene%": 49.3,
+   "atlag_nap$": 0.26,
+   "t": 0.4,
+   "celig%": 15,
+   "stopig%": 9,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    586,
+    0,
+    51
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    590,
+    0,
+    52
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    628,
+    0,
+    55
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 51.6,
+   "kellene%": 51.1,
+   "atlag_nap$": 0.2,
+   "t": 0.2,
+   "celig%": 40,
+   "stopig%": 29,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    588,
+    0,
+    51
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    610,
+    0,
+    55
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    692,
+    1,
+    60
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 55.4,
+   "kellene%": 54.5,
+   "atlag_nap$": 0.47,
+   "t": 0.4,
+   "celig%": 55,
+   "stopig%": 43,
+   "legrosszabb$": -55,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    610,
+    0,
+    54
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    618,
+    0,
+    56
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    697,
+    10,
+    60
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 55.6,
+   "kellene%": 54.6,
+   "atlag_nap$": 0.51,
+   "t": 0.5,
+   "celig%": 56,
+   "stopig%": 44,
+   "legrosszabb$": -34,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    611,
+    0,
+    51
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    616,
+    1,
+    53
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    607,
+    17,
+    54
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 51.9,
+   "kellene%": 54.7,
+   "atlag_nap$": -1.54,
+   "t": -1.4,
+   "celig%": 52,
+   "stopig%": 48,
+   "legrosszabb$": -35,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    558,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    505,
+    1,
+    36
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    379,
+    30,
+    26
+   ]
+  }
+ ],
+ "DE40 | erős jelzés, trend irányába": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 51.4,
+   "kellene%": 39.1,
+   "atlag_nap$": 2.37,
+   "t": 1.2,
+   "celig%": 11,
+   "stopig%": 0,
+   "legrosszabb$": -18,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    596,
+    0,
+    68
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    625,
+    0,
+    80
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    723,
+    0,
+    95
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 51.4,
+   "kellene%": 45.1,
+   "atlag_nap$": 1.8,
+   "t": 0.6,
+   "celig%": 17,
+   "stopig%": 6,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    593,
+    0,
+    60
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    605,
+    0,
+    64
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    649,
+    0,
+    72
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 54.3,
+   "kellene%": 50.9,
+   "atlag_nap$": 1.5,
+   "t": 0.4,
+   "celig%": 43,
+   "stopig%": 26,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    587,
+    0,
+    52
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    590,
+    0,
+    53
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    581,
+    0,
+    49
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 54.3,
+   "kellene%": 55.3,
+   "atlag_nap$": -0.54,
+   "t": -0.1,
+   "celig%": 51,
+   "stopig%": 43,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    581,
+    0,
+    49
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    50
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    589,
+    0,
+    51
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 57.1,
+   "kellene%": 54.6,
+   "atlag_nap$": 1.38,
+   "t": 0.3,
+   "celig%": 57,
+   "stopig%": 43,
+   "legrosszabb$": -32,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    593,
+    0,
+    54
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    594,
+    0,
+    55
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    636,
+    1,
+    62
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 51.4,
+   "kellene%": 54.6,
+   "atlag_nap$": -1.76,
+   "t": -0.4,
+   "celig%": 51,
+   "stopig%": 49,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    574,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    554,
+    0,
+    41
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    467,
+    2,
+    30
+   ]
+  }
+ ],
+ "DE40 | erős jelzés, ellene": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 48.6,
+   "kellene%": 59.6,
+   "atlag_nap$": -2.31,
+   "t": -1.0,
+   "celig%": 3,
+   "stopig%": 9,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    572,
+    0,
+    33
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    541,
+    0,
+    21
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    405,
+    0,
+    5
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 51.4,
+   "kellene%": 54.5,
+   "atlag_nap$": -0.89,
+   "t": -0.3,
+   "celig%": 14,
+   "stopig%": 9,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    44
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    560,
+    0,
+    37
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    437,
+    0,
+    22
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 51.4,
+   "kellene%": 53.7,
+   "atlag_nap$": -1.04,
+   "t": -0.3,
+   "celig%": 34,
+   "stopig%": 34,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    574,
+    0,
+    44
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    548,
+    0,
+    36
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    425,
+    0,
+    27
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 51.4,
+   "kellene%": 53.6,
+   "atlag_nap$": -1.18,
+   "t": -0.3,
+   "celig%": 51,
+   "stopig%": 46,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    49
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    49
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    566,
+    2,
+    45
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 54.3,
+   "kellene%": 54.7,
+   "atlag_nap$": -0.21,
+   "t": -0.0,
+   "celig%": 54,
+   "stopig%": 46,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    589,
+    0,
+    51
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    50
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    441,
+    8,
+    40
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 54.3,
+   "kellene%": 54.8,
+   "atlag_nap$": -0.31,
+   "t": -0.1,
+   "celig%": 54,
+   "stopig%": 46,
+   "legrosszabb$": -33,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    574,
+    0,
+    47
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    564,
+    0,
+    42
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    477,
+    6,
+    31
+   ]
+  }
+ ],
+ "EURJPY | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 49.8,
+   "kellene%": 53.5,
+   "atlag_nap$": -0.25,
+   "t": -1.3,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    578,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    569,
+    0,
+    32
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    524,
+    0,
+    19
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 49.8,
+   "kellene%": 53.0,
+   "atlag_nap$": -0.33,
+   "t": -1.1,
+   "celig%": 1,
+   "stopig%": 1,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    562,
+    0,
+    34
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    489,
+    0,
+    21
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 49.9,
+   "kellene%": 52.5,
+   "atlag_nap$": -0.5,
+   "t": -1.0,
+   "celig%": 6,
+   "stopig%": 4,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    571,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    546,
+    0,
+    36
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    430,
+    0,
+    22
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 49.8,
+   "kellene%": 53.0,
+   "atlag_nap$": -1.25,
+   "t": -1.5,
+   "celig%": 29,
+   "stopig%": 25,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    555,
+    0,
+    38
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    504,
+    0,
+    29
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    303,
+    4,
+    14
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 49.9,
+   "kellene%": 54.4,
+   "atlag_nap$": -2.35,
+   "t": -2.2,
+   "celig%": 46,
+   "stopig%": 46,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    534,
+    0,
+    34
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    440,
+    1,
+    23
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    86,
+    48,
+    6
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 45.0,
+   "kellene%": 54.5,
+   "atlag_nap$": -5.23,
+   "t": -4.8,
+   "celig%": 45,
+   "stopig%": 55,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    504,
+    0,
+    17
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    344,
+    6,
+    6
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    54,
+    83,
+    0
+   ]
+  }
+ ],
+ "EURJPY | erős jelzés, trend irányába": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 48.5,
+   "kellene%": 45.6,
+   "atlag_nap$": 0.23,
+   "t": 0.3,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -10,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    52
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    586,
+    0,
+    54
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    597,
+    0,
+    61
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 48.5,
+   "kellene%": 38.6,
+   "atlag_nap$": 1.49,
+   "t": 0.8,
+   "celig%": 9,
+   "stopig%": 0,
+   "legrosszabb$": -16,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    590,
+    0,
+    61
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    605,
+    0,
+    70
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    673,
+    0,
+    85
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 48.5,
+   "kellene%": 46.3,
+   "atlag_nap$": 0.63,
+   "t": 0.2,
+   "celig%": 18,
+   "stopig%": 9,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    587,
+    0,
+    53
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    591,
+    0,
+    54
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    624,
+    0,
+    59
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 54.5,
+   "kellene%": 48.0,
+   "atlag_nap$": 2.78,
+   "t": 0.7,
+   "celig%": 42,
+   "stopig%": 24,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    600,
+    0,
+    61
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    635,
+    0,
+    69
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    861,
+    0,
+    88
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 51.5,
+   "kellene%": 51.3,
+   "atlag_nap$": 0.13,
+   "t": 0.0,
+   "celig%": 52,
+   "stopig%": 39,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    589,
+    0,
+    51
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    590,
+    0,
+    52
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    612,
+    0,
+    59
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 54.5,
+   "kellene%": 54.5,
+   "atlag_nap$": 0.0,
+   "t": 0.0,
+   "celig%": 55,
+   "stopig%": 45,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    50
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    589,
+    0,
+    51
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    594,
+    0,
+    52
+   ]
+  }
+ ],
+ "EURJPY | erős jelzés, ellene": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 45.5,
+   "kellene%": 51.9,
+   "atlag_nap$": -0.53,
+   "t": -0.6,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -12,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    581,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    33
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    551,
+    0,
+    19
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 45.5,
+   "kellene%": 51.9,
+   "atlag_nap$": -0.82,
+   "t": -0.6,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -19,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    580,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    570,
+    0,
+    33
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    526,
+    0,
+    17
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 45.5,
+   "kellene%": 52.3,
+   "atlag_nap$": -1.85,
+   "t": -0.6,
+   "celig%": 15,
+   "stopig%": 15,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    553,
+    0,
+    33
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    459,
+    0,
+    17
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 48.5,
+   "kellene%": 57.2,
+   "atlag_nap$": -3.87,
+   "t": -0.9,
+   "celig%": 30,
+   "stopig%": 33,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    558,
+    0,
+    33
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    495,
+    0,
+    21
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    301,
+    0,
+    3
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 48.5,
+   "kellene%": 55.1,
+   "atlag_nap$": -3.4,
+   "t": -0.7,
+   "celig%": 42,
+   "stopig%": 48,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    568,
+    0,
+    38
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    497,
+    0,
+    27
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    159,
+    23,
+    8
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 39.4,
+   "kellene%": 53.4,
+   "atlag_nap$": -7.5,
+   "t": -1.6,
+   "celig%": 39,
+   "stopig%": 58,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    544,
+    0,
+    27
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    445,
+    0,
+    13
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    112,
+    43,
+    1
+   ]
+  }
+ ],
+ "EURUSD | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 48.0,
+   "kellene%": 51.4,
+   "atlag_nap$": -0.22,
+   "t": -1.3,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -19,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    38
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    570,
+    0,
+    32
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    528,
+    0,
+    20
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 48.0,
+   "kellene%": 51.4,
+   "atlag_nap$": -0.35,
+   "t": -1.3,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    576,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    560,
+    0,
+    32
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    491,
+    0,
+    19
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 48.2,
+   "kellene%": 50.5,
+   "atlag_nap$": -0.46,
+   "t": -0.9,
+   "celig%": 8,
+   "stopig%": 5,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    571,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    548,
+    0,
+    35
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    442,
+    0,
+    23
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 48.5,
+   "kellene%": 53.6,
+   "atlag_nap$": -1.97,
+   "t": -2.3,
+   "celig%": 28,
+   "stopig%": 27,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    538,
+    0,
+    32
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    461,
+    0,
+    20
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    253,
+    4,
+    5
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 49.6,
+   "kellene%": 54.4,
+   "atlag_nap$": -2.54,
+   "t": -2.4,
+   "celig%": 48,
+   "stopig%": 48,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    532,
+    0,
+    33
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    412,
+    1,
+    21
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    59,
+    62,
+    3
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 47.4,
+   "kellene%": 54.5,
+   "atlag_nap$": -3.93,
+   "t": -3.6,
+   "celig%": 47,
+   "stopig%": 53,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    504,
+    0,
+    24
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    344,
+    7,
+    9
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    55,
+    86,
+    1
+   ]
+  }
+ ],
+ "EURUSD | erős jelzés, trend irányába": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 40.0,
+   "kellene%": 35.6,
+   "atlag_nap$": 0.26,
+   "t": 0.4,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -5,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    49
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    586,
+    0,
+    56
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    600,
+    0,
+    68
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 40.0,
+   "kellene%": 35.6,
+   "atlag_nap$": 0.4,
+   "t": 0.4,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -8,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    51
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    589,
+    0,
+    58
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    611,
+    0,
+    69
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 40.0,
+   "kellene%": 37.2,
+   "atlag_nap$": 0.48,
+   "t": 0.3,
+   "celig%": 9,
+   "stopig%": 0,
+   "legrosszabb$": -16,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    47
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    586,
+    0,
+    52
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    605,
+    0,
+    59
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 42.9,
+   "kellene%": 46.2,
+   "atlag_nap$": -1.04,
+   "t": -0.3,
+   "celig%": 26,
+   "stopig%": 14,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    576,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    562,
+    0,
+    39
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    503,
+    0,
+    28
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 48.6,
+   "kellene%": 53.4,
+   "atlag_nap$": -2.31,
+   "t": -0.5,
+   "celig%": 43,
+   "stopig%": 40,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    572,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    551,
+    0,
+    35
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    497,
+    0,
+    25
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 51.4,
+   "kellene%": 53.2,
+   "atlag_nap$": -0.87,
+   "t": -0.2,
+   "celig%": 49,
+   "stopig%": 43,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    576,
+    0,
+    48
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    47
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    470,
+    4,
+    40
+   ]
+  }
+ ],
+ "EURUSD | erős jelzés, ellene": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 48.6,
+   "kellene%": 58.3,
+   "atlag_nap$": -0.53,
+   "t": -0.8,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -11,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    576,
+    0,
+    29
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    549,
+    0,
+    11
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 48.6,
+   "kellene%": 58.3,
+   "atlag_nap$": -0.83,
+   "t": -0.8,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -17,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    581,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    571,
+    0,
+    31
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    526,
+    0,
+    12
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 48.6,
+   "kellene%": 58.6,
+   "atlag_nap$": -1.67,
+   "t": -0.8,
+   "celig%": 0,
+   "stopig%": 9,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    578,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    558,
+    0,
+    31
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    464,
+    0,
+    12
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 48.6,
+   "kellene%": 43.6,
+   "atlag_nap$": 1.65,
+   "t": 0.5,
+   "celig%": 29,
+   "stopig%": 20,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    594,
+    0,
+    56
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    601,
+    0,
+    56
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    600,
+    0,
+    53
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 45.7,
+   "kellene%": 50.8,
+   "atlag_nap$": -2.44,
+   "t": -0.6,
+   "celig%": 43,
+   "stopig%": 43,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    570,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    536,
+    0,
+    35
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    396,
+    2,
+    25
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 40.0,
+   "kellene%": 51.6,
+   "atlag_nap$": -5.98,
+   "t": -1.4,
+   "celig%": 40,
+   "stopig%": 51,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    544,
+    0,
+    25
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    486,
+    0,
+    11
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    360,
+    6,
+    3
+   ]
+  }
+ ],
+ "GBPJPY | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 48.7,
+   "kellene%": 52.3,
+   "atlag_nap$": -0.26,
+   "t": -1.3,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    578,
+    0,
+    39
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    568,
+    0,
+    33
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    522,
+    0,
+    18
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 48.7,
+   "kellene%": 52.4,
+   "atlag_nap$": -0.42,
+   "t": -1.3,
+   "celig%": 1,
+   "stopig%": 1,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    574,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    554,
+    0,
+    33
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    475,
+    0,
+    17
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 48.8,
+   "kellene%": 51.4,
+   "atlag_nap$": -0.53,
+   "t": -1.0,
+   "celig%": 8,
+   "stopig%": 6,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    567,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    541,
+    0,
+    34
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    415,
+    0,
+    20
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 49.3,
+   "kellene%": 52.0,
+   "atlag_nap$": -1.07,
+   "t": -1.2,
+   "celig%": 31,
+   "stopig%": 28,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    557,
+    0,
+    39
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    501,
+    0,
+    31
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    291,
+    6,
+    16
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 48.2,
+   "kellene%": 54.4,
+   "atlag_nap$": -3.29,
+   "t": -3.1,
+   "celig%": 46,
+   "stopig%": 49,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    510,
+    0,
+    29
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    399,
+    1,
+    16
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    59,
+    57,
+    3
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 44.1,
+   "kellene%": 54.6,
+   "atlag_nap$": -5.75,
+   "t": -5.3,
+   "celig%": 44,
+   "stopig%": 56,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    449,
+    0,
+    15
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    294,
+    9,
+    3
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    54,
+    90,
+    0
+   ]
+  }
+ ],
+ "GBPJPY | erős jelzés, trend irányába": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 35.1,
+   "kellene%": 38.5,
+   "atlag_nap$": -0.25,
+   "t": -0.3,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -10,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    578,
+    0,
+    37
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    564,
+    0,
+    29
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 35.1,
+   "kellene%": 37.2,
+   "atlag_nap$": -0.24,
+   "t": -0.2,
+   "celig%": 3,
+   "stopig%": 0,
+   "legrosszabb$": -15,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    42
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    565,
+    0,
+    40
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 37.8,
+   "kellene%": 41.1,
+   "atlag_nap$": -0.74,
+   "t": -0.3,
+   "celig%": 11,
+   "stopig%": 5,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    565,
+    0,
+    39
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    522,
+    0,
+    30
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 37.8,
+   "kellene%": 40.1,
+   "atlag_nap$": -0.85,
+   "t": -0.2,
+   "celig%": 32,
+   "stopig%": 22,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    561,
+    0,
+    39
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    501,
+    0,
+    28
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 43.2,
+   "kellene%": 52.4,
+   "atlag_nap$": -4.78,
+   "t": -1.1,
+   "celig%": 43,
+   "stopig%": 49,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    554,
+    0,
+    33
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    509,
+    0,
+    23
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    404,
+    2,
+    11
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 45.9,
+   "kellene%": 53.5,
+   "atlag_nap$": -4.06,
+   "t": -0.9,
+   "celig%": 46,
+   "stopig%": 49,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    558,
+    0,
+    34
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    510,
+    0,
+    25
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    277,
+    13,
+    9
+   ]
+  }
+ ],
+ "GBPJPY | erős jelzés, ellene": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 51.4,
+   "kellene%": 54.1,
+   "atlag_nap$": -0.18,
+   "t": -0.2,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -13,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    581,
+    0,
+    44
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    571,
+    0,
+    35
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 51.4,
+   "kellene%": 56.4,
+   "atlag_nap$": -0.55,
+   "t": -0.4,
+   "celig%": 0,
+   "stopig%": 3,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    42
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    544,
+    0,
+    28
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 48.6,
+   "kellene%": 53.9,
+   "atlag_nap$": -1.13,
+   "t": -0.5,
+   "celig%": 11,
+   "stopig%": 8,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    564,
+    0,
+    37
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    495,
+    0,
+    23
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 54.1,
+   "kellene%": 55.9,
+   "atlag_nap$": -0.63,
+   "t": -0.2,
+   "celig%": 27,
+   "stopig%": 22,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    578,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    563,
+    0,
+    42
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    452,
+    0,
+    28
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 56.8,
+   "kellene%": 58.2,
+   "atlag_nap$": -0.77,
+   "t": -0.2,
+   "celig%": 46,
+   "stopig%": 43,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    552,
+    0,
+    40
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    344,
+    4,
+    22
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 45.9,
+   "kellene%": 56.8,
+   "atlag_nap$": -5.74,
+   "t": -1.3,
+   "celig%": 41,
+   "stopig%": 54,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    548,
+    0,
+    29
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    479,
+    0,
+    15
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    251,
+    17,
+    2
+   ]
+  }
+ ],
+ "GBPUSD | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 47.9,
+   "kellene%": 50.5,
+   "atlag_nap$": -0.18,
+   "t": -1.0,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -22,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    571,
+    0,
+    35
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    538,
+    0,
+    25
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 47.9,
+   "kellene%": 50.5,
+   "atlag_nap$": -0.29,
+   "t": -1.0,
+   "celig%": 1,
+   "stopig%": 1,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    578,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    563,
+    0,
+    36
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    507,
+    0,
+    24
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 48.0,
+   "kellene%": 49.8,
+   "atlag_nap$": -0.35,
+   "t": -0.7,
+   "celig%": 8,
+   "stopig%": 5,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    574,
+    0,
+    44
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    555,
+    0,
+    39
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    469,
+    0,
+    29
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 47.9,
+   "kellene%": 51.1,
+   "atlag_nap$": -1.25,
+   "t": -1.4,
+   "celig%": 31,
+   "stopig%": 26,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    556,
+    0,
+    38
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    507,
+    0,
+    32
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    324,
+    3,
+    16
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 47.6,
+   "kellene%": 54.1,
+   "atlag_nap$": -3.51,
+   "t": -3.3,
+   "celig%": 46,
+   "stopig%": 50,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    510,
+    0,
+    28
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    401,
+    1,
+    16
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    60,
+    53,
+    3
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 49.3,
+   "kellene%": 54.6,
+   "atlag_nap$": -2.9,
+   "t": -2.7,
+   "celig%": 49,
+   "stopig%": 51,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    504,
+    0,
+    31
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    398,
+    6,
+    17
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    55,
+    79,
+    2
+   ]
+  }
+ ],
+ "GBPUSD | erős jelzés, trend irányába": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 38.9,
+   "kellene%": 38.4,
+   "atlag_nap$": 0.03,
+   "t": 0.0,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -10,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    48
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    49
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    50
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 38.9,
+   "kellene%": 38.4,
+   "atlag_nap$": 0.05,
+   "t": 0.0,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -16,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    50
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    50
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    585,
+    0,
+    51
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 38.9,
+   "kellene%": 38.5,
+   "atlag_nap$": 0.07,
+   "t": 0.0,
+   "celig%": 11,
+   "stopig%": 6,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    584,
+    0,
+    50
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    50
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    49
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 36.1,
+   "kellene%": 42.5,
+   "atlag_nap$": -2.09,
+   "t": -0.7,
+   "celig%": 22,
+   "stopig%": 17,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    573,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    546,
+    0,
+    31
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    464,
+    0,
+    16
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 36.1,
+   "kellene%": 51.5,
+   "atlag_nap$": -7.51,
+   "t": -1.8,
+   "celig%": 33,
+   "stopig%": 53,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    543,
+    0,
+    24
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    457,
+    0,
+    12
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    228,
+    3,
+    2
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 55.6,
+   "kellene%": 53.1,
+   "atlag_nap$": 1.3,
+   "t": 0.3,
+   "celig%": 56,
+   "stopig%": 42,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    596,
+    0,
+    56
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    609,
+    0,
+    57
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    705,
+    5,
+    63
+   ]
+  }
+ ],
+ "GBPUSD | erős jelzés, ellene": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 41.7,
+   "kellene%": 46.8,
+   "atlag_nap$": -0.31,
+   "t": -0.4,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -13,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    578,
+    0,
+    37
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    562,
+    0,
+    26
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 41.7,
+   "kellene%": 46.8,
+   "atlag_nap$": -0.48,
+   "t": -0.4,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -21,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    43
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    39
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    545,
+    0,
+    26
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 41.7,
+   "kellene%": 50.4,
+   "atlag_nap$": -1.59,
+   "t": -0.7,
+   "celig%": 6,
+   "stopig%": 11,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    576,
+    0,
+    39
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    557,
+    0,
+    31
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    494,
+    0,
+    17
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 44.4,
+   "kellene%": 45.6,
+   "atlag_nap$": -0.37,
+   "t": -0.1,
+   "celig%": 19,
+   "stopig%": 17,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    580,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    46
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    548,
+    0,
+    42
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 52.8,
+   "kellene%": 47.2,
+   "atlag_nap$": 2.65,
+   "t": 0.6,
+   "celig%": 53,
+   "stopig%": 33,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    599,
+    0,
+    60
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    615,
+    0,
+    63
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    637,
+    0,
+    70
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 33.3,
+   "kellene%": 53.7,
+   "atlag_nap$": -10.97,
+   "t": -2.6,
+   "celig%": 33,
+   "stopig%": 64,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    519,
+    0,
+    17
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    425,
+    0,
+    5
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    316,
+    3,
+    0
+   ]
+  }
+ ],
+ "US500 | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 49.8,
+   "kellene%": 52.8,
+   "atlag_nap$": -0.6,
+   "t": -1.2,
+   "celig%": 7,
+   "stopig%": 6,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    570,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    538,
+    0,
+    31
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    415,
+    0,
+    18
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 50.6,
+   "kellene%": 53.2,
+   "atlag_nap$": -0.75,
+   "t": -1.1,
+   "celig%": 15,
+   "stopig%": 14,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    568,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    529,
+    0,
+    34
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    364,
+    1,
+    22
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 53.1,
+   "kellene%": 52.9,
+   "atlag_nap$": 0.06,
+   "t": 0.1,
+   "celig%": 41,
+   "stopig%": 31,
+   "legrosszabb$": -36,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    595,
+    0,
+    53
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    617,
+    0,
+    56
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    773,
+    9,
+    60
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 55.6,
+   "kellene%": 54.7,
+   "atlag_nap$": 0.5,
+   "t": 0.5,
+   "celig%": 53,
+   "stopig%": 43,
+   "legrosszabb$": -34,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    604,
+    0,
+    55
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    617,
+    0,
+    57
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    667,
+    11,
+    60
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 54.2,
+   "kellene%": 54.6,
+   "atlag_nap$": -0.26,
+   "t": -0.2,
+   "celig%": 54,
+   "stopig%": 46,
+   "legrosszabb$": -32,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    559,
+    0,
+    47
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    544,
+    2,
+    41
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    381,
+    27,
+    32
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 51.7,
+   "kellene%": 54.8,
+   "atlag_nap$": -1.76,
+   "t": -1.6,
+   "celig%": 52,
+   "stopig%": 48,
+   "legrosszabb$": -48,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    555,
+    0,
+    36
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    450,
+    2,
+    26
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    162,
+    46,
+    11
+   ]
+  }
+ ],
+ "US500 | erős jelzés, trend irányába": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 56.2,
+   "kellene%": 35.4,
+   "atlag_nap$": 2.85,
+   "t": 1.7,
+   "celig%": 6,
+   "stopig%": 0,
+   "legrosszabb$": -14,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    597,
+    0,
+    73
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    628,
+    0,
+    88
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    775,
+    0,
+    100
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 56.2,
+   "kellene%": 39.0,
+   "atlag_nap$": 3.31,
+   "t": 1.5,
+   "celig%": 16,
+   "stopig%": 0,
+   "legrosszabb$": -21,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    600,
+    0,
+    72
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    636,
+    0,
+    85
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    818,
+    0,
+    98
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 59.4,
+   "kellene%": 44.2,
+   "atlag_nap$": 4.94,
+   "t": 1.5,
+   "celig%": 34,
+   "stopig%": 6,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    611,
+    0,
+    72
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    659,
+    0,
+    84
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    829,
+    0,
+    98
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 53.1,
+   "kellene%": 53.0,
+   "atlag_nap$": 0.08,
+   "t": 0.0,
+   "celig%": 50,
+   "stopig%": 41,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    47
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    569,
+    0,
+    46
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    616,
+    0,
+    54
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 50.0,
+   "kellene%": 54.6,
+   "atlag_nap$": -2.56,
+   "t": -0.5,
+   "celig%": 50,
+   "stopig%": 50,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    574,
+    0,
+    43
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    549,
+    0,
+    38
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    513,
+    0,
+    32
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 53.1,
+   "kellene%": 55.4,
+   "atlag_nap$": -1.29,
+   "t": -0.3,
+   "celig%": 53,
+   "stopig%": 47,
+   "legrosszabb$": -43,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    49
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    581,
+    0,
+    49
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    594,
+    2,
+    51
+   ]
+  }
+ ],
+ "US500 | erős jelzés, ellene": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 40.6,
+   "kellene%": 64.2,
+   "atlag_nap$": -3.31,
+   "t": -1.8,
+   "celig%": 0,
+   "stopig%": 6,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    569,
+    0,
+    24
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    534,
+    0,
+    9
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    391,
+    0,
+    0
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 40.6,
+   "kellene%": 59.5,
+   "atlag_nap$": -3.78,
+   "t": -1.6,
+   "celig%": 3,
+   "stopig%": 12,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    565,
+    0,
+    26
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    523,
+    0,
+    12
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    343,
+    0,
+    1
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 37.5,
+   "kellene%": 56.0,
+   "atlag_nap$": -6.19,
+   "t": -1.8,
+   "celig%": 12,
+   "stopig%": 28,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    553,
+    0,
+    26
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    486,
+    0,
+    15
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    254,
+    1,
+    2
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 56.2,
+   "kellene%": 52.1,
+   "atlag_nap$": 2.15,
+   "t": 0.5,
+   "celig%": 53,
+   "stopig%": 38,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    599,
+    0,
+    58
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    606,
+    0,
+    59
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    595,
+    2,
+    53
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 50.0,
+   "kellene%": 54.6,
+   "atlag_nap$": -2.53,
+   "t": -0.5,
+   "celig%": 50,
+   "stopig%": 50,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    569,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    539,
+    0,
+    34
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    405,
+    8,
+    21
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 46.9,
+   "kellene%": 54.7,
+   "atlag_nap$": -4.35,
+   "t": -0.9,
+   "celig%": 47,
+   "stopig%": 53,
+   "legrosszabb$": -33,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    564,
+    0,
+    34
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    518,
+    0,
+    23
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    327,
+    12,
+    8
+   ]
+  }
+ ],
+ "USDCAD | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 51.5,
+   "kellene%": 52.2,
+   "atlag_nap$": -0.04,
+   "t": -0.3,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -14,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    47
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    580,
+    0,
+    44
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    570,
+    0,
+    41
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 51.5,
+   "kellene%": 52.2,
+   "atlag_nap$": -0.07,
+   "t": -0.3,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -21,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    49
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    46
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    558,
+    0,
+    40
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 51.5,
+   "kellene%": 52.8,
+   "atlag_nap$": -0.23,
+   "t": -0.5,
+   "celig%": 5,
+   "stopig%": 3,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    578,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    565,
+    0,
+    42
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    508,
+    0,
+    34
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 51.5,
+   "kellene%": 53.3,
+   "atlag_nap$": -0.65,
+   "t": -0.8,
+   "celig%": 24,
+   "stopig%": 20,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    569,
+    0,
+    44
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    536,
+    0,
+    38
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    423,
+    0,
+    27
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 49.9,
+   "kellene%": 54.2,
+   "atlag_nap$": -2.31,
+   "t": -2.2,
+   "celig%": 49,
+   "stopig%": 48,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    538,
+    0,
+    36
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    437,
+    0,
+    24
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    158,
+    34,
+    7
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 45.0,
+   "kellene%": 54.5,
+   "atlag_nap$": -5.19,
+   "t": -4.8,
+   "celig%": 45,
+   "stopig%": 55,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    504,
+    0,
+    20
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    343,
+    5,
+    8
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    56,
+    80,
+    1
+   ]
+  }
+ ],
+ "USDCAD | erős jelzés, trend irányába": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 47.2,
+   "kellene%": 53.6,
+   "atlag_nap$": -0.25,
+   "t": -0.6,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -5,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    39
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    32
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    567,
+    0,
+    17
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 47.2,
+   "kellene%": 53.6,
+   "atlag_nap$": -0.39,
+   "t": -0.6,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -8,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    33
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    555,
+    0,
+    18
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 47.2,
+   "kellene%": 53.6,
+   "atlag_nap$": -0.75,
+   "t": -0.6,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -16,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    39
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    570,
+    0,
+    32
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    525,
+    0,
+    17
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 50.0,
+   "kellene%": 47.2,
+   "atlag_nap$": 0.8,
+   "t": 0.3,
+   "celig%": 22,
+   "stopig%": 6,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    587,
+    0,
+    53
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    595,
+    0,
+    56
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    595,
+    0,
+    53
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 44.4,
+   "kellene%": 51.1,
+   "atlag_nap$": -3.12,
+   "t": -0.8,
+   "celig%": 39,
+   "stopig%": 36,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    566,
+    0,
+    39
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    527,
+    0,
+    29
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    420,
+    0,
+    12
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 44.4,
+   "kellene%": 53.4,
+   "atlag_nap$": -4.81,
+   "t": -1.1,
+   "celig%": 44,
+   "stopig%": 50,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    554,
+    0,
+    34
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    474,
+    0,
+    22
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    230,
+    9,
+    4
+   ]
+  }
+ ],
+ "USDCAD | erős jelzés, ellene": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 50.0,
+   "kellene%": 51.4,
+   "atlag_nap$": -0.05,
+   "t": -0.1,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -4,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    44
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    40
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 50.0,
+   "kellene%": 51.4,
+   "atlag_nap$": -0.09,
+   "t": -0.1,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -7,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    583,
+    0,
+    48
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    46
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    42
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 50.0,
+   "kellene%": 51.4,
+   "atlag_nap$": -0.17,
+   "t": -0.1,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -13,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    582,
+    0,
+    47
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    580,
+    0,
+    44
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    568,
+    0,
+    40
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 47.2,
+   "kellene%": 54.7,
+   "atlag_nap$": -2.27,
+   "t": -0.7,
+   "celig%": 14,
+   "stopig%": 19,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    571,
+    0,
+    38
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    553,
+    0,
+    30
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    491,
+    0,
+    19
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 52.8,
+   "kellene%": 56.5,
+   "atlag_nap$": -1.74,
+   "t": -0.4,
+   "celig%": 36,
+   "stopig%": 39,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    574,
+    0,
+    44
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    556,
+    0,
+    40
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    481,
+    0,
+    36
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 50.0,
+   "kellene%": 53.6,
+   "atlag_nap$": -1.92,
+   "t": -0.4,
+   "celig%": 47,
+   "stopig%": 47,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    569,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    549,
+    0,
+    36
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    507,
+    2,
+    24
+   ]
+  }
+ ],
+ "USDJPY | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 47.9,
+   "kellene%": 50.2,
+   "atlag_nap$": -0.16,
+   "t": -0.8,
+   "celig%": 0,
+   "stopig%": 0,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    580,
+    0,
+    43
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    574,
+    0,
+    39
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    543,
+    0,
+    28
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 47.9,
+   "kellene%": 49.9,
+   "atlag_nap$": -0.21,
+   "t": -0.7,
+   "celig%": 2,
+   "stopig%": 1,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    580,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    570,
+    0,
+    41
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    521,
+    0,
+    29
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 48.5,
+   "kellene%": 49.6,
+   "atlag_nap$": -0.21,
+   "t": -0.4,
+   "celig%": 8,
+   "stopig%": 6,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    560,
+    0,
+    40
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    470,
+    0,
+    29
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 51.0,
+   "kellene%": 51.3,
+   "atlag_nap$": -0.12,
+   "t": -0.1,
+   "celig%": 31,
+   "stopig%": 23,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    578,
+    0,
+    48
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    566,
+    0,
+    45
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    454,
+    2,
+    36
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 48.5,
+   "kellene%": 54.6,
+   "atlag_nap$": -3.18,
+   "t": -3.0,
+   "celig%": 45,
+   "stopig%": 48,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    520,
+    0,
+    30
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    420,
+    0,
+    19
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    143,
+    40,
+    5
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 45.8,
+   "kellene%": 54.5,
+   "atlag_nap$": -4.76,
+   "t": -4.4,
+   "celig%": 46,
+   "stopig%": 54,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    504,
+    0,
+    22
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    346,
+    5,
+    9
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    55,
+    77,
+    1
+   ]
+  }
+ ],
+ "USTECH100M | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 50.6,
+   "kellene%": 51.1,
+   "atlag_nap$": -0.15,
+   "t": -0.2,
+   "celig%": 14,
+   "stopig%": 11,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    565,
+    0,
+    44
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    503,
+    0,
+    39
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 50.4,
+   "kellene%": 51.8,
+   "atlag_nap$": -0.53,
+   "t": -0.6,
+   "celig%": 30,
+   "stopig%": 24,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    566,
+    0,
+    43
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    536,
+    0,
+    38
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    427,
+    2,
+    28
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 52.0,
+   "kellene%": 53.8,
+   "atlag_nap$": -0.88,
+   "t": -0.8,
+   "celig%": 48,
+   "stopig%": 42,
+   "legrosszabb$": -36,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    568,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    541,
+    0,
+    43
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    364,
+    20,
+    35
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 53.7,
+   "kellene%": 54.5,
+   "atlag_nap$": -0.44,
+   "t": -0.4,
+   "celig%": 53,
+   "stopig%": 46,
+   "legrosszabb$": -33,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    559,
+    0,
+    44
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    555,
+    1,
+    43
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    428,
+    29,
+    34
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 49.3,
+   "kellene%": 54.7,
+   "atlag_nap$": -2.99,
+   "t": -2.7,
+   "celig%": 49,
+   "stopig%": 51,
+   "legrosszabb$": -61,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    510,
+    0,
+    32
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    442,
+    4,
+    20
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    58,
+    57,
+    5
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 41.0,
+   "kellene%": 54.6,
+   "atlag_nap$": -7.52,
+   "t": -6.9,
+   "celig%": 41,
+   "stopig%": 59,
+   "legrosszabb$": -53,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    449,
+    0,
+    8
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    287,
+    13,
+    1
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    50,
+    90,
+    0
+   ]
+  }
+ ],
+ "XAGUSD | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 52.2,
+   "kellene%": 53.5,
+   "atlag_nap$": -0.56,
+   "t": -0.6,
+   "celig%": 34,
+   "stopig%": 28,
+   "legrosszabb$": -72,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    570,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    544,
+    0,
+    41
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    440,
+    1,
+    32
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 52.3,
+   "kellene%": 55.6,
+   "atlag_nap$": -1.67,
+   "t": -1.5,
+   "celig%": 46,
+   "stopig%": 41,
+   "legrosszabb$": -111,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    556,
+    0,
+    42
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    499,
+    0,
+    35
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    334,
+    12,
+    23
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 52.3,
+   "kellene%": 56.4,
+   "atlag_nap$": -2.3,
+   "t": -1.8,
+   "celig%": 52,
+   "stopig%": 47,
+   "legrosszabb$": -216,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    558,
+    0,
+    39
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    453,
+    3,
+    26
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    60,
+    50,
+    9
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 47.2,
+   "kellene%": 56.6,
+   "atlag_nap$": -5.42,
+   "t": -3.6,
+   "celig%": 47,
+   "stopig%": 53,
+   "legrosszabb$": -460,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    503,
+    2,
+    26
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    342,
+    18,
+    12
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    52,
+    86,
+    1
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 37.0,
+   "kellene%": 54.7,
+   "atlag_nap$": -9.79,
+   "t": -9.2,
+   "celig%": 37,
+   "stopig%": 63,
+   "legrosszabb$": -36,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    394,
+    1,
+    4
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    176,
+    31,
+    0
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    44,
+    99,
+    0
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 27.7,
+   "kellene%": 54.8,
+   "atlag_nap$": -14.97,
+   "t": -15.1,
+   "celig%": 28,
+   "stopig%": 72,
+   "legrosszabb$": -39,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    284,
+    0,
+    0
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    54,
+    69,
+    0
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    47,
+    100,
+    0
+   ]
+  }
+ ],
+ "XAUUSD | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 47.6,
+   "kellene%": 49.5,
+   "atlag_nap$": -0.49,
+   "t": -0.8,
+   "celig%": 13,
+   "stopig%": 10,
+   "legrosszabb$": -34,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    576,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    559,
+    0,
+    42
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    501,
+    0,
+    35
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 49.3,
+   "kellene%": 49.9,
+   "atlag_nap$": -0.22,
+   "t": -0.3,
+   "celig%": 29,
+   "stopig%": 22,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    577,
+    0,
+    47
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    558,
+    0,
+    44
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    457,
+    0,
+    34
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 50.4,
+   "kellene%": 54.0,
+   "atlag_nap$": -1.91,
+   "t": -1.8,
+   "celig%": 48,
+   "stopig%": 45,
+   "legrosszabb$": -51,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    540,
+    0,
+    37
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    480,
+    0,
+    28
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    278,
+    20,
+    17
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 50.2,
+   "kellene%": 54.6,
+   "atlag_nap$": -2.42,
+   "t": -2.2,
+   "celig%": 50,
+   "stopig%": 49,
+   "legrosszabb$": -110,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    559,
+    0,
+    35
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    454,
+    2,
+    26
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    60,
+    50,
+    12
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 48.5,
+   "kellene%": 54.6,
+   "atlag_nap$": -3.33,
+   "t": -3.1,
+   "celig%": 49,
+   "stopig%": 51,
+   "legrosszabb$": -32,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    504,
+    0,
+    28
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    399,
+    6,
+    16
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    54,
+    72,
+    3
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 42.8,
+   "kellene%": 54.6,
+   "atlag_nap$": -6.49,
+   "t": -6.0,
+   "celig%": 43,
+   "stopig%": 57,
+   "legrosszabb$": -39,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    449,
+    0,
+    12
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    287,
+    13,
+    2
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    49,
+    93,
+    0
+   ]
+  }
+ ],
+ "minden piac | véletlen belépés": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 49.2,
+   "kellene%": 51.0,
+   "atlag_nap$": -0.27,
+   "t": -2.1,
+   "celig%": 6,
+   "stopig%": 5,
+   "legrosszabb$": -72,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    576,
+    0,
+    44
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    566,
+    0,
+    41
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    517,
+    0,
+    33
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 49.5,
+   "kellene%": 51.4,
+   "atlag_nap$": -0.41,
+   "t": -2.5,
+   "celig%": 12,
+   "stopig%": 9,
+   "legrosszabb$": -111,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    44
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    554,
+    0,
+    41
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    476,
+    0,
+    31
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 50.1,
+   "kellene%": 52.1,
+   "atlag_nap$": -0.66,
+   "t": -2.9,
+   "celig%": 23,
+   "stopig%": 19,
+   "legrosszabb$": -216,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    570,
+    0,
+    44
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    538,
+    0,
+    39
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    411,
+    4,
+    28
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 50.7,
+   "kellene%": 53.5,
+   "atlag_nap$": -1.27,
+   "t": -4.4,
+   "celig%": 39,
+   "stopig%": 35,
+   "legrosszabb$": -460,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    558,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    509,
+    1,
+    34
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    306,
+    23,
+    20
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 48.8,
+   "kellene%": 54.5,
+   "atlag_nap$": -3.05,
+   "t": -9.8,
+   "celig%": 48,
+   "stopig%": 50,
+   "legrosszabb$": -61,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    514,
+    0,
+    30
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    409,
+    3,
+    17
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    58,
+    59,
+    4
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 44.6,
+   "kellene%": 54.6,
+   "atlag_nap$": -5.49,
+   "t": -17.5,
+   "celig%": 45,
+   "stopig%": 55,
+   "legrosszabb$": -53,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    449,
+    0,
+    16
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    300,
+    10,
+    4
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    52,
+    89,
+    0
+   ]
+  }
+ ],
+ "minden piac | erős jelzés, trend irányába": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 45.1,
+   "kellene%": 37.4,
+   "atlag_nap$": 0.71,
+   "t": 1.6,
+   "celig%": 2,
+   "stopig%": 0,
+   "legrosszabb$": -18,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    585,
+    0,
+    55
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    593,
+    0,
+    63
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    631,
+    0,
+    80
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 45.1,
+   "kellene%": 39.0,
+   "atlag_nap$": 0.87,
+   "t": 1.4,
+   "celig%": 6,
+   "stopig%": 1,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    587,
+    0,
+    55
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    596,
+    0,
+    62
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    636,
+    0,
+    74
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 46.3,
+   "kellene%": 43.0,
+   "atlag_nap$": 0.8,
+   "t": 0.8,
+   "celig%": 18,
+   "stopig%": 7,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    585,
+    0,
+    51
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    591,
+    0,
+    54
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    618,
+    0,
+    60
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 46.7,
+   "kellene%": 47.1,
+   "atlag_nap$": -0.16,
+   "t": -0.1,
+   "celig%": 35,
+   "stopig%": 23,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    581,
+    0,
+    48
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    576,
+    0,
+    46
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    569,
+    0,
+    47
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 47.1,
+   "kellene%": 52.5,
+   "atlag_nap$": -2.74,
+   "t": -1.6,
+   "celig%": 45,
+   "stopig%": 44,
+   "legrosszabb$": -32,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    569,
+    0,
+    39
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    544,
+    0,
+    34
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    486,
+    0,
+    24
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 50.8,
+   "kellene%": 53.9,
+   "atlag_nap$": -1.68,
+   "t": -1.0,
+   "celig%": 50,
+   "stopig%": 46,
+   "legrosszabb$": -43,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    574,
+    0,
+    45
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    553,
+    0,
+    40
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    439,
+    4,
+    31
+   ]
+  }
+ ],
+ "minden piac | erős jelzés, ellene": [
+  {
+   "attetel": 3,
+   "nyero_nap%": 46.7,
+   "kellene%": 57.5,
+   "atlag_nap$": -0.99,
+   "t": -2.1,
+   "celig%": 0,
+   "stopig%": 2,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    580,
+    0,
+    40
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    569,
+    0,
+    28
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    514,
+    0,
+    11
+   ]
+  },
+  {
+   "attetel": 5,
+   "nyero_nap%": 47.1,
+   "kellene%": 54.6,
+   "atlag_nap$": -1.02,
+   "t": -1.6,
+   "celig%": 2,
+   "stopig%": 3,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    580,
+    0,
+    43
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    567,
+    0,
+    33
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    500,
+    0,
+    17
+   ]
+  },
+  {
+   "attetel": 10,
+   "nyero_nap%": 46.3,
+   "kellene%": 53.9,
+   "atlag_nap$": -1.88,
+   "t": -1.8,
+   "celig%": 11,
+   "stopig%": 15,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    41
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    553,
+    0,
+    32
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    443,
+    0,
+    17
+   ]
+  },
+  {
+   "attetel": 20,
+   "nyero_nap%": 50.0,
+   "kellene%": 51.7,
+   "atlag_nap$": -0.66,
+   "t": -0.5,
+   "celig%": 32,
+   "stopig%": 27,
+   "legrosszabb$": -30,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    579,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    566,
+    0,
+    43
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    485,
+    0,
+    30
+   ]
+  },
+  {
+   "attetel": 50,
+   "nyero_nap%": 51.6,
+   "kellene%": 53.9,
+   "atlag_nap$": -1.15,
+   "t": -0.7,
+   "celig%": 46,
+   "stopig%": 43,
+   "legrosszabb$": -31,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    575,
+    0,
+    46
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    558,
+    0,
+    41
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    414,
+    4,
+    28
+   ]
+  },
+  {
+   "attetel": 100,
+   "nyero_nap%": 44.3,
+   "kellene%": 54.1,
+   "atlag_nap$": -5.26,
+   "t": -3.0,
+   "celig%": 43,
+   "stopig%": 53,
+   "legrosszabb$": -33,
+   "1 hónap: tipikus$/elfogyott%/pluszban%": [
+    549,
+    0,
+    31
+   ],
+   "3 hónap: tipikus$/elfogyott%/pluszban%": [
+    494,
+    0,
+    18
+   ],
+   "12 hónap: tipikus$/elfogyott%/pluszban%": [
+    324,
+    12,
+    4
+   ]
+  }
+ ]
+}
