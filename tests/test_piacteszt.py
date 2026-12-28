@@ -204,3 +204,4 @@ def test_hibas_oras_szakaszok_kimaradnak():
     t = np.r_[full, day + 86400, full + 400 * 86400]          # teljes nap, napi egy gyertya, majd egy 2015-ös nap
     assert usable_hours("US500", t).tolist() == [True] * 24 + [False] + [True] * 24
     assert usable_hours("CADJPY", t).sum() == 24
+    assert not usable_hours("FRA40", t).any()

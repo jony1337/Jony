@@ -1,6 +1,6 @@
 """Javít-e a hír az árakból számolt előrejelzésen? Előre gördülő tanulás, csak a múltból.
 
-    python -m trader.hirteszt adat\\rovid eredmenyek\\hirek\\hirek.csv      # hirteszt.txt és .json az adat mappájába
+    python -m trader.hirteszt adat\\rovid eredmenyek\\hirek\\hirek.csv.gz      # hirteszt.txt és .json az adat mappájába
 
 Ugyanaz a modell (súlyozott lineáris regresszió, ridge) három változatban: csak ár, ár + hír, ár + fél évvel elcsúsztatott
 hír (kontroll: ugyanannyi oszlop, valódi tartalom nélkül). Évente újratanul az addigi összes adatból, a következő évet
@@ -8,6 +8,7 @@ jósolja. Csak a legerősebb előrejelzéseknél köt (a tanuló időszak előre
 gyertya nyitóján, költséggel és swappal. A hír egy órával később használható, mint ahogy megjelent."""
 from __future__ import annotations
 
+import gzip
 import json
 import math
 import sys
@@ -33,7 +34,8 @@ def to_utc(t: np.ndarray) -> np.ndarray:
 
 
 def read_news(path: Path) -> tuple[np.ndarray, np.ndarray, list[str]]:
-    head, *rows = path.read_text(encoding="utf-8").splitlines()
+    raw = path.read_bytes()
+    head, *rows = (gzip.decompress(raw) if path.suffix == ".gz" else raw).decode("utf-8").splitlines()
     x = np.array([[float(v) if v else np.nan for v in r.split(",")] for r in rows])
     return x[:, 0].astype(np.int64), x[:, 1:], head.split(",")[1:]
 

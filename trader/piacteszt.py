@@ -27,7 +27,9 @@ G10 = ("EUR", "GBP", "AUD", "NZD", "USD", "CAD", "CHF", "JPY")
 STOCKS = ("AAPL MSFT GOOG AMZN INTC CSCO QCOM ORCL AMGN GILD CMCSA COST SBUX EBAY TXN ADBE BIIB ADP AMAT CTSH PCAR "
           "INTU BIDU NVDA MU PAYX ROST FAST KLAC LRCX EA EXPD VOD CHKP NTAP WDC").split()
 # Ezeknek a 2015 előtti órás adata egy órával el van csúszva a többi piachoz képest.
-SHIFTED_BEFORE_2015 = ("CADJPY", "GBPAUD")
+# ezeknek a piacoknak az órás adata a megadott napig (részben) egy órával elcsúszott
+SHIFTED_BEFORE = {"CADJPY": "2015-01-01", "GBPAUD": "2015-01-01", "EUSTX50": "2022-04-01", "FRA40": "2022-04-01",
+                  "JPN225": "2022-04-01", "USTECH100M": "2022-04-01"}
 H1_CORE = ("XAUUSD XAGUSD EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF EURJPY GBPJPY "
            "US500 USTEC US30 DE40 DE30 GER40 JPN225 EUSTX50 STOXX50 UK100 XTIUSD XBRUSD").split()
 # legkisebb elfogadott teljes spread, bázispontban (0,01%)
@@ -195,11 +197,11 @@ def bad_bars(o, c, jump: float) -> np.ndarray:
 
 
 def usable_hours(sym: str, t: np.ndarray) -> np.ndarray:
-    """Az "órás" adat egyes régi években napi egyetlen gyertya, két piacé pedig 2015 előtt elcsúszott: ezek kimaradnak."""
+    """Az "órás" adat egyes régi években napi egyetlen gyertya, néhány piacé pedig egy ideig elcsúszott: ezek kimaradnak."""
     _, inv, n = np.unique(t // DAY, return_inverse=True, return_counts=True)
     ok = n[inv] >= 5
-    if sym in SHIFTED_BEFORE_2015:
-        ok &= t >= int(np.datetime64("2015-01-01", "s").astype(np.int64))
+    if sym in SHIFTED_BEFORE:
+        ok &= t >= int(np.datetime64(SHIFTED_BEFORE[sym], "s").astype(np.int64))
     return ok
 
 
