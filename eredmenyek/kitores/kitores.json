@@ -1,110 +1,110 @@
 {
  "nyitó kitörés, rossz változat | 0 bp": {
-  "kotes": 10589,
+  "kotes": 10583,
   "elotte": {
-   "nap": 706,
-   "ev%": -64.2,
-   "sharpe": -6.21,
+   "nap": 705,
+   "ev%": -64.3,
+   "sharpe": -6.22,
    "t": -10.4,
    "visszaeses%": 179.8
   },
   "utana": {
    "nap": 701,
-   "ev%": -86.5,
-   "sharpe": -8.79,
-   "t": -14.7,
-   "visszaeses%": 239.8
+   "ev%": -90.4,
+   "sharpe": -9.71,
+   "t": -16.2,
+   "visszaeses%": 250.7
   }
  },
  "nyitó kitörés, rossz változat | 2 bp": {
-  "kotes": 10589,
+  "kotes": 10583,
   "elotte": {
-   "nap": 706,
-   "ev%": -74.3,
+   "nap": 705,
+   "ev%": -74.4,
    "sharpe": -7.15,
    "t": -12.0,
    "visszaeses%": 208.1
   },
   "utana": {
    "nap": 701,
-   "ev%": -99.3,
-   "sharpe": -10.08,
-   "t": -16.8,
-   "visszaeses%": 275.4
+   "ev%": -103.2,
+   "sharpe": -11.07,
+   "t": -18.5,
+   "visszaeses%": 286.1
   }
  },
  "nyitó kitörés, rossz változat | 5 bp": {
-  "kotes": 10589,
+  "kotes": 10583,
   "elotte": {
-   "nap": 706,
-   "ev%": -89.5,
+   "nap": 705,
+   "ev%": -89.6,
    "sharpe": -8.52,
    "t": -14.3,
    "visszaeses%": 250.5
   },
   "utana": {
    "nap": 701,
-   "ev%": -118.5,
-   "sharpe": -12.01,
-   "t": -20.0,
-   "visszaeses%": 328.7
+   "ev%": -122.3,
+   "sharpe": -13.1,
+   "t": -21.8,
+   "visszaeses%": 339.2
   }
  },
  "nyitó kitörés, rossz változat | 10 bp": {
-  "kotes": 10589,
+  "kotes": 10583,
   "elotte": {
-   "nap": 706,
-   "ev%": -114.7,
+   "nap": 705,
+   "ev%": -114.8,
    "sharpe": -10.69,
    "t": -17.9,
-   "visszaeses%": 321.3
+   "visszaeses%": 321.2
   },
   "utana": {
    "nap": 701,
-   "ev%": -150.5,
-   "sharpe": -15.18,
-   "t": -25.3,
-   "visszaeses%": 417.5
+   "ev%": -154.2,
+   "sharpe": -16.42,
+   "t": -27.4,
+   "visszaeses%": 427.8
   }
  },
  "nyitó kitörés, jó változat | 0 bp": {
-  "kotes": 10589,
+  "kotes": 10583,
   "elotte": {
-   "nap": 706,
-   "ev%": 69.4,
+   "nap": 705,
+   "ev%": 69.5,
    "sharpe": 4.18,
    "t": 7.0,
    "visszaeses%": 5.3
   },
   "utana": {
    "nap": 701,
-   "ev%": 86.9,
-   "sharpe": 5.06,
+   "ev%": 85.9,
+   "sharpe": 5.07,
    "t": 8.4,
    "visszaeses%": 5.6
   }
  },
  "nyitó kitörés, jó változat | 2 bp": {
-  "kotes": 10589,
+  "kotes": 10583,
   "elotte": {
-   "nap": 706,
-   "ev%": 59.3,
-   "sharpe": 3.58,
+   "nap": 705,
+   "ev%": 59.4,
+   "sharpe": 3.59,
    "t": 6.0,
    "visszaeses%": 5.8
   },
   "utana": {
    "nap": 701,
-   "ev%": 74.1,
+   "ev%": 73.2,
    "sharpe": 4.32,
    "t": 7.2,
    "visszaeses%": 6.9
   }
  },
  "nyitó kitörés, jó változat | 5 bp": {
-  "kotes": 10589,
+  "kotes": 10583,
   "elotte": {
-   "nap": 706,
+   "nap": 705,
    "ev%": 44.2,
    "sharpe": 2.68,
    "t": 4.5,
@@ -112,197 +112,197 @@
   },
   "utana": {
    "nap": 701,
-   "ev%": 54.9,
-   "sharpe": 3.2,
+   "ev%": 54.0,
+   "sharpe": 3.19,
    "t": 5.3,
    "visszaeses%": 9.5
   }
  },
  "nyitó kitörés, jó változat | 10 bp": {
-  "kotes": 10589,
+  "kotes": 10583,
   "elotte": {
-   "nap": 706,
-   "ev%": 18.9,
+   "nap": 705,
+   "ev%": 19.0,
    "sharpe": 1.15,
    "t": 1.9,
    "visszaeses%": 14.6
   },
   "utana": {
    "nap": 701,
-   "ev%": 22.9,
-   "sharpe": 1.34,
+   "ev%": 22.1,
+   "sharpe": 1.31,
    "t": 2.2,
-   "visszaeses%": 19.3
+   "visszaeses%": 19.9
   }
  },
  "nyitó kitörés, véletlen részvények (rossz változat) | 0 bp": {
-  "kotes": 11398,
+  "kotes": 11356,
   "elotte": {
-   "nap": 1001,
-   "ev%": -39.5,
-   "sharpe": -4.28,
-   "t": -8.5,
-   "visszaeses%": 156.7
+   "nap": 999,
+   "ev%": -38.8,
+   "sharpe": -4.19,
+   "t": -8.3,
+   "visszaeses%": 153.8
   },
   "utana": {
    "nap": 701,
-   "ev%": -70.3,
-   "sharpe": -6.61,
-   "t": -11.0,
-   "visszaeses%": 195.2
+   "ev%": -74.8,
+   "sharpe": -7.2,
+   "t": -12.0,
+   "visszaeses%": 207.8
   }
  },
  "nyitó kitörés, véletlen részvények (rossz változat) | 2 bp": {
-  "kotes": 11398,
+  "kotes": 11356,
   "elotte": {
-   "nap": 1001,
-   "ev%": -47.1,
-   "sharpe": -5.06,
-   "t": -10.1,
-   "visszaeses%": 187.1
+   "nap": 999,
+   "ev%": -46.5,
+   "sharpe": -4.97,
+   "t": -9.9,
+   "visszaeses%": 184.3
   },
   "utana": {
    "nap": 701,
-   "ev%": -83.5,
-   "sharpe": -7.84,
-   "t": -13.1,
-   "visszaeses%": 231.9
+   "ev%": -87.8,
+   "sharpe": -8.44,
+   "t": -14.1,
+   "visszaeses%": 243.9
   }
  },
  "nyitó kitörés, véletlen részvények (rossz változat) | 5 bp": {
-  "kotes": 11398,
+  "kotes": 11356,
   "elotte": {
-   "nap": 1001,
-   "ev%": -58.6,
-   "sharpe": -6.18,
-   "t": -12.3,
-   "visszaeses%": 232.8
+   "nap": 999,
+   "ev%": -58.1,
+   "sharpe": -6.09,
+   "t": -12.1,
+   "visszaeses%": 230.1
   },
   "utana": {
    "nap": 701,
-   "ev%": -103.3,
-   "sharpe": -9.68,
-   "t": -16.1,
-   "visszaeses%": 286.9
+   "ev%": -107.3,
+   "sharpe": -10.29,
+   "t": -17.2,
+   "visszaeses%": 298.1
   }
  },
  "nyitó kitörés, véletlen részvények (rossz változat) | 10 bp": {
-  "kotes": 11398,
+  "kotes": 11356,
   "elotte": {
-   "nap": 1001,
-   "ev%": -77.8,
-   "sharpe": -7.9,
-   "t": -15.7,
-   "visszaeses%": 309.0
+   "nap": 999,
+   "ev%": -77.3,
+   "sharpe": -7.81,
+   "t": -15.6,
+   "visszaeses%": 306.3
   },
   "utana": {
    "nap": 701,
-   "ev%": -136.3,
-   "sharpe": -12.7,
-   "t": -21.2,
-   "visszaeses%": 378.6
+   "ev%": -139.9,
+   "sharpe": -13.33,
+   "t": -22.2,
+   "visszaeses%": 388.6
   }
  },
  "napközbeni trend, SPY | 0 bp": {
-  "kotes": 486,
+  "kotes": 494,
   "elotte": {
    "nap": 0
   },
   "utana": {
    "nap": 545,
-   "ev%": 1.1,
-   "sharpe": 0.14,
-   "t": 0.2,
-   "visszaeses%": 12.8
+   "ev%": 3.1,
+   "sharpe": 0.38,
+   "t": 0.6,
+   "visszaeses%": 11.7
   }
  },
  "napközbeni trend, SPY | 2 bp": {
-  "kotes": 486,
+  "kotes": 494,
   "elotte": {
    "nap": 0
   },
   "utana": {
    "nap": 545,
-   "ev%": -3.4,
-   "sharpe": -0.46,
-   "t": -0.7,
-   "visszaeses%": 19.5
+   "ev%": -1.5,
+   "sharpe": -0.19,
+   "t": -0.3,
+   "visszaeses%": 18.1
   }
  },
  "napközbeni trend, SPY | 5 bp": {
-  "kotes": 486,
+  "kotes": 494,
   "elotte": {
    "nap": 0
   },
   "utana": {
    "nap": 545,
-   "ev%": -10.2,
-   "sharpe": -1.36,
-   "t": -2.0,
-   "visszaeses%": 29.5
+   "ev%": -8.4,
+   "sharpe": -1.04,
+   "t": -1.5,
+   "visszaeses%": 28.2
   }
  },
  "napközbeni trend, SPY | 10 bp": {
-  "kotes": 486,
+  "kotes": 494,
   "elotte": {
    "nap": 0
   },
   "utana": {
    "nap": 545,
-   "ev%": -21.4,
-   "sharpe": -2.8,
-   "t": -4.1,
-   "visszaeses%": 50.6
+   "ev%": -19.8,
+   "sharpe": -2.41,
+   "t": -3.6,
+   "visszaeses%": 47.4
   }
  },
  "napközbeni trend, QQQ | 0 bp": {
-  "kotes": 148,
+  "kotes": 150,
   "elotte": {
    "nap": 0
   },
   "utana": {
    "nap": 178,
-   "ev%": 18.7,
-   "sharpe": 2.09,
+   "ev%": 19.0,
+   "sharpe": 2.13,
    "t": 1.8,
    "visszaeses%": 3.0
   }
  },
  "napközbeni trend, QQQ | 2 bp": {
-  "kotes": 148,
+  "kotes": 150,
   "elotte": {
    "nap": 0
   },
   "utana": {
    "nap": 178,
-   "ev%": 14.5,
-   "sharpe": 1.62,
+   "ev%": 14.8,
+   "sharpe": 1.65,
    "t": 1.4,
    "visszaeses%": 3.4
   }
  },
  "napközbeni trend, QQQ | 5 bp": {
-  "kotes": 148,
+  "kotes": 150,
   "elotte": {
    "nap": 0
   },
   "utana": {
    "nap": 178,
-   "ev%": 8.2,
-   "sharpe": 0.91,
+   "ev%": 8.4,
+   "sharpe": 0.93,
    "t": 0.8,
    "visszaeses%": 4.1
   }
  },
  "napközbeni trend, QQQ | 10 bp": {
-  "kotes": 148,
+  "kotes": 150,
   "elotte": {
    "nap": 0
   },
   "utana": {
    "nap": 178,
-   "ev%": -2.3,
-   "sharpe": -0.25,
+   "ev%": -2.2,
+   "sharpe": -0.24,
    "t": -0.2,
    "visszaeses%": 7.0
   }
