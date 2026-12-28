@@ -1,0 +1,136 @@
+Al Brooks: második beszállás (H2/L2), 5 perc   mind        11882 kötés | nyerő 43.9% | bruttó  -0.50 bp (t -3.9) | költség után  -1.70 bp (t -12.5) | kockázat 4.1 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   AUDUSD       1042 kötés | nyerő 44.7% | bruttó  +0.02 bp (t +0.1) | költség után  -1.07 bp (t -6.1) | kockázat 3.5 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   DE40          921 kötés | nyerő 45.8% | bruttó  -0.43 bp (t -1.5) | költség után  -0.98 bp (t -3.4) | kockázat 7.5 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   EURJPY       1025 kötés | nyerő 42.1% | bruttó  -0.32 bp (t -2.6) | költség után  -1.36 bp (t -10.2) | kockázat 2.7 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   EURUSD       1042 kötés | nyerő 46.4% | bruttó  -0.05 bp (t -0.5) | költség után  -0.83 bp (t -8.4) | kockázat 2.5 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   GBPJPY       1036 kötés | nyerő 40.4% | bruttó  -0.22 bp (t -1.6) | költség után  -1.57 bp (t -9.8) | kockázat 2.9 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   GBPUSD        997 kötés | nyerő 43.3% | bruttó  -0.33 bp (t -3.1) | költség után  -1.15 bp (t -10.4) | kockázat 2.7 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   US500         956 kötés | nyerő 43.2% | bruttó  -0.78 bp (t -2.0) | költség után  -1.37 bp (t -3.5) | kockázat 5.9 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   USDCAD        985 kötés | nyerő 43.4% | bruttó  -0.16 bp (t -1.8) | költség után  -1.03 bp (t -11.0) | kockázat 2.2 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   USDJPY       1066 kötés | nyerő 44.2% | bruttó  -0.18 bp (t -1.5) | költség után  -1.09 bp (t -8.5) | kockázat 2.9 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   USTECH100M    875 kötés | nyerő 44.3% | bruttó  -0.98 bp (t -2.2) | költség után  -2.15 bp (t -4.8) | kockázat 9.9 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   XAGUSD        974 kötés | nyerő 42.2% | bruttó  -1.95 bp (t -2.1) | költség után  -5.95 bp (t -6.1) | kockázat 21.1 bp
+Al Brooks: második beszállás (H2/L2), 5 perc   XAUUSD        963 kötés | nyerő 46.3% | bruttó  -0.75 bp (t -1.3) | költség után  -2.04 bp (t -3.6) | kockázat 11.5 bp
+Al Brooks: második beszállás, 1 perc           mind        50873 kötés | nyerő 37.5% | bruttó  -0.20 bp (t -7.1) | költség után  -1.39 bp (t -29.0) | kockázat 1.9 bp
+Al Brooks: második beszállás, 1 perc           AUDUSD       4261 kötés | nyerő 39.8% | bruttó  -0.05 bp (t -1.3) | költség után  -1.11 bp (t -18.3) | kockázat 1.6 bp
+Al Brooks: második beszállás, 1 perc           DE40         4018 kötés | nyerő 42.1% | bruttó  -0.09 bp (t -1.4) | költség után  -0.63 bp (t -9.1) | kockázat 3.2 bp
+Al Brooks: második beszállás, 1 perc           EURJPY       4469 kötés | nyerő 36.0% | bruttó  -0.02 bp (t -0.8) | költség után  -0.99 bp (t -23.2) | kockázat 1.3 bp
+Al Brooks: második beszállás, 1 perc           EURUSD       4184 kötés | nyerő 37.2% | bruttó  -0.11 bp (t -4.1) | költség után  -0.86 bp (t -21.2) | kockázat 1.2 bp
+Al Brooks: második beszállás, 1 perc           GBPJPY       4518 kötés | nyerő 30.1% | bruttó  -0.03 bp (t -1.0) | költség után  -1.35 bp (t -26.3) | kockázat 1.3 bp
+Al Brooks: második beszállás, 1 perc           GBPUSD       3982 kötés | nyerő 36.9% | bruttó  -0.13 bp (t -4.8) | költség után  -0.90 bp (t -19.8) | kockázat 1.3 bp
+Al Brooks: második beszállás, 1 perc           US500        4123 kötés | nyerő 40.8% | bruttó  -0.26 bp (t -3.7) | költség után  -0.85 bp (t -11.8) | kockázat 2.7 bp
+Al Brooks: második beszállás, 1 perc           USDCAD       3983 kötés | nyerő 33.4% | bruttó  -0.07 bp (t -3.4) | költség után  -0.87 bp (t -21.1) | kockázat 1.0 bp
+Al Brooks: második beszállás, 1 perc           USDJPY       4451 kötés | nyerő 36.5% | bruttó  -0.04 bp (t -1.2) | költség után  -0.89 bp (t -21.0) | kockázat 1.3 bp
+Al Brooks: második beszállás, 1 perc           USTECH100M   4093 kötés | nyerő 39.0% | bruttó  -0.36 bp (t -3.3) | költség után  -1.53 bp (t -13.2) | kockázat 4.4 bp
+Al Brooks: második beszállás, 1 perc           XAGUSD       4443 kötés | nyerő 34.9% | bruttó  -1.04 bp (t -5.3) | költség után  -5.03 bp (t -16.8) | kockázat 9.4 bp
+Al Brooks: második beszállás, 1 perc           XAUUSD       4348 kötés | nyerő 44.4% | bruttó  -0.13 bp (t -1.0) | költség után  -1.42 bp (t -11.0) | kockázat 5.1 bp
+Casper SMC: nyitó sáv + rés                    mind          984 kötés | nyerő 23.7% | bruttó  -0.40 bp (t -1.3) | költség után  -1.37 bp (t -4.4) | kockázat 2.3 bp
+Casper SMC: nyitó sáv + rés                    AUDUSD        105 kötés | nyerő 20.0% | bruttó  -0.34 bp (t -0.7) | költség után  -1.24 bp (t -2.7) | kockázat 2.0 bp
+Casper SMC: nyitó sáv + rés                    DE40           63 kötés | nyerő 20.6% | bruttó  -0.46 bp (t -0.4) | költség után  -0.71 bp (t -0.6) | kockázat 4.6 bp
+Casper SMC: nyitó sáv + rés                    EURJPY         94 kötés | nyerő 25.5% | bruttó  +0.09 bp (t +0.3) | költség után  -0.65 bp (t -1.7) | kockázat 1.6 bp
+Casper SMC: nyitó sáv + rés                    EURUSD         93 kötés | nyerő 21.5% | bruttó  +0.02 bp (t +0.1) | költség után  -0.68 bp (t -1.7) | kockázat 1.5 bp
+Casper SMC: nyitó sáv + rés                    GBPJPY         85 kötés | nyerő 27.1% | bruttó  +0.06 bp (t +0.1) | költség után  -0.95 bp (t -2.3) | kockázat 1.7 bp
+Casper SMC: nyitó sáv + rés                    GBPUSD         90 kötés | nyerő 31.1% | bruttó  +0.36 bp (t +0.9) | költség után  -0.33 bp (t -0.8) | kockázat 1.8 bp
+Casper SMC: nyitó sáv + rés                    US500          78 kötés | nyerő 21.8% | bruttó  -0.45 bp (t -0.3) | költség után  -0.85 bp (t -0.5) | kockázat 5.1 bp
+Casper SMC: nyitó sáv + rés                    USDCAD         90 kötés | nyerő 28.9% | bruttó  +0.23 bp (t +0.6) | költség után  -0.48 bp (t -1.2) | kockázat 1.7 bp
+Casper SMC: nyitó sáv + rés                    USDJPY        101 kötés | nyerő 24.8% | bruttó  +0.01 bp (t +0.0) | költség után  -0.76 bp (t -1.9) | kockázat 1.5 bp
+Casper SMC: nyitó sáv + rés                    USTECH100M     51 kötés | nyerő 25.5% | bruttó  -0.38 bp (t -0.1) | költség után  -1.59 bp (t -0.6) | kockázat 8.5 bp
+Casper SMC: nyitó sáv + rés                    XAGUSD         72 kötés | nyerő 13.9% | bruttó  -4.34 bp (t -1.5) | költség után  -7.83 bp (t -2.6) | kockázat 13.7 bp
+Casper SMC: nyitó sáv + rés                    XAUUSD         62 kötés | nyerő 21.0% | bruttó  -0.50 bp (t -0.3) | költség után  -1.74 bp (t -1.0) | kockázat 6.6 bp
+Data Trader: 4 órás sáv                        mind         7638 kötés | nyerő 33.7% | bruttó  -0.23 bp (t -0.6) | költség után  -1.48 bp (t -3.6) | kockázat 7.3 bp
+Data Trader: 4 órás sáv                        AUDUSD        710 kötés | nyerő 33.1% | bruttó  -0.17 bp (t -0.4) | költség után  -1.83 bp (t -3.8) | kockázat 5.4 bp
+Data Trader: 4 órás sáv                        DE40          506 kötés | nyerő 41.5% | bruttó  +1.07 bp (t +0.9) | költség után  +0.73 bp (t +0.6) | kockázat 12.5 bp
+Data Trader: 4 órás sáv                        EURJPY        612 kötés | nyerő 34.8% | bruttó  +0.29 bp (t +0.5) | költség után  -0.84 bp (t -1.4) | kockázat 4.5 bp
+Data Trader: 4 órás sáv                        EURUSD        639 kötés | nyerő 30.0% | bruttó  -0.33 bp (t -0.7) | költség után  -1.10 bp (t -2.2) | kockázat 4.4 bp
+Data Trader: 4 órás sáv                        GBPJPY        592 kötés | nyerő 29.4% | bruttó  -0.50 bp (t -0.8) | költség után  -1.95 bp (t -3.2) | kockázat 5.2 bp
+Data Trader: 4 órás sáv                        GBPUSD        691 kötés | nyerő 31.5% | bruttó  -0.43 bp (t -1.0) | költség után  -1.39 bp (t -3.2) | kockázat 4.7 bp
+Data Trader: 4 órás sáv                        US500         721 kötés | nyerő 32.9% | bruttó  -0.77 bp (t -0.8) | költség után  -1.33 bp (t -1.4) | kockázat 10.1 bp
+Data Trader: 4 órás sáv                        USDCAD        683 kötés | nyerő 32.5% | bruttó  -0.21 bp (t -0.7) | költség után  -1.12 bp (t -3.4) | kockázat 3.5 bp
+Data Trader: 4 órás sáv                        USDJPY        681 kötés | nyerő 37.6% | bruttó  +0.39 bp (t +0.9) | költség után  -0.62 bp (t -1.4) | kockázat 4.4 bp
+Data Trader: 4 órás sáv                        USTECH100M    673 kötés | nyerő 33.3% | bruttó  -0.10 bp (t -0.1) | költség után  -1.30 bp (t -0.8) | kockázat 18.7 bp
+Data Trader: 4 órás sáv                        XAGUSD        564 kötés | nyerő 33.3% | bruttó  -1.96 bp (t -0.6) | költség után  -5.78 bp (t -1.8) | kockázat 36.0 bp
+Data Trader: 4 órás sáv                        XAUUSD        566 kötés | nyerő 36.2% | bruttó  +0.14 bp (t +0.1) | költség után  -1.32 bp (t -0.8) | kockázat 19.6 bp
+Graystone: visszahúzódás + elnyelő gyertya     mind          324 kötés | nyerő 56.2% | bruttó  +2.81 bp (t +1.3) | költség után  +1.62 bp (t +0.7) | kockázat 12.4 bp
+Graystone: visszahúzódás + elnyelő gyertya     AUDUSD         37 kötés | nyerő 73.0% | bruttó  +5.75 bp (t +2.3) | költség után  +4.89 bp (t +2.0) | kockázat 10.1 bp
+Graystone: visszahúzódás + elnyelő gyertya     DE40           29 kötés | nyerő 62.1% | bruttó  +8.15 bp (t +1.3) | költség után  +7.95 bp (t +1.3) | kockázat 24.7 bp
+Graystone: visszahúzódás + elnyelő gyertya     EURJPY         29 kötés | nyerő 31.0% | bruttó  -2.06 bp (t -1.2) | költség után  -2.90 bp (t -1.6) | kockázat 9.6 bp
+Graystone: visszahúzódás + elnyelő gyertya     EURUSD         23 kötés | nyerő 60.9% | bruttó  +2.65 bp (t +1.0) | költség után  +2.00 bp (t +0.7) | kockázat 8.2 bp
+Graystone: visszahúzódás + elnyelő gyertya     GBPJPY         32 kötés | nyerő 56.2% | bruttó  +2.13 bp (t +0.9) | költség után  +1.12 bp (t +0.5) | kockázat 9.3 bp
+Graystone: visszahúzódás + elnyelő gyertya     GBPUSD         27 kötés | nyerő 44.4% | bruttó  -0.94 bp (t -0.5) | költség után  -1.76 bp (t -0.9) | kockázat 8.4 bp
+Graystone: visszahúzódás + elnyelő gyertya     USDCAD         31 kötés | nyerő 71.0% | bruttó  +3.86 bp (t +2.3) | költség után  +2.48 bp (t +1.4) | kockázat 7.4 bp
+Graystone: visszahúzódás + elnyelő gyertya     USTECH100M     33 kötés | nyerő 63.6% | bruttó +13.37 bp (t +1.8) | költség után +12.11 bp (t +1.7) | kockázat 28.6 bp
+Graystone: visszahúzódás + elnyelő gyertya     XAGUSD         33 kötés | nyerő 42.4% | bruttó -10.33 bp (t -0.7) | költség után -13.87 bp (t -1.0) | kockázat 92.8 bp
+ICT: Silver Bullet                             mind         3357 kötés | nyerő 32.5% | bruttó  +0.28 bp (t +1.2) | költség után  -0.71 bp (t -3.0) | kockázat 3.2 bp
+ICT: Silver Bullet                             AUDUSD        263 kötés | nyerő 29.3% | bruttó  -0.17 bp (t -0.5) | költség után  -1.10 bp (t -3.2) | kockázat 2.5 bp
+ICT: Silver Bullet                             DE40          325 kötés | nyerő 32.0% | bruttó  -0.29 bp (t -0.5) | költség után  -0.54 bp (t -0.8) | kockázat 6.2 bp
+ICT: Silver Bullet                             EURJPY        288 kötés | nyerő 33.7% | bruttó  +0.32 bp (t +1.0) | költség után  -0.44 bp (t -1.4) | kockázat 2.0 bp
+ICT: Silver Bullet                             EURUSD        288 kötés | nyerő 27.8% | bruttó  -0.35 bp (t -1.6) | költség után  -1.07 bp (t -4.9) | kockázat 2.0 bp
+ICT: Silver Bullet                             GBPJPY        272 kötés | nyerő 31.6% | bruttó  +0.44 bp (t +1.1) | költség után  -0.64 bp (t -1.6) | kockázat 2.1 bp
+ICT: Silver Bullet                             GBPUSD        281 kötés | nyerő 35.9% | bruttó  +0.13 bp (t +0.6) | költség után  -0.59 bp (t -2.7) | kockázat 2.2 bp
+ICT: Silver Bullet                             US500         301 kötés | nyerő 35.9% | bruttó  +0.25 bp (t +0.4) | költség után  -0.25 bp (t -0.4) | kockázat 4.8 bp
+ICT: Silver Bullet                             USDCAD        277 kötés | nyerő 32.5% | bruttó  -0.04 bp (t -0.2) | költség után  -0.76 bp (t -4.0) | kockázat 1.5 bp
+ICT: Silver Bullet                             USDJPY        265 kötés | nyerő 36.2% | bruttó  +0.53 bp (t +1.5) | költség után  -0.25 bp (t -0.7) | kockázat 1.9 bp
+ICT: Silver Bullet                             USTECH100M    273 kötés | nyerő 33.3% | bruttó  +1.02 bp (t +1.1) | költség után  -0.16 bp (t -0.2) | kockázat 7.5 bp
+ICT: Silver Bullet                             XAGUSD        265 kötés | nyerő 29.8% | bruttó  +1.12 bp (t +0.6) | költség után  -2.30 bp (t -1.3) | kockázat 14.2 bp
+ICT: Silver Bullet                             XAUUSD        259 kötés | nyerő 31.3% | bruttó  +0.64 bp (t +0.7) | költség után  -0.57 bp (t -0.6) | kockázat 7.6 bp
+Micro pullback, egész nap                      mind         2080 kötés | nyerő 29.9% | bruttó  +0.15 bp (t +0.9) | költség után  -0.81 bp (t -4.5) | kockázat 1.8 bp
+Micro pullback, egész nap                      AUDUSD        170 kötés | nyerő 28.8% | bruttó  +0.21 bp (t +0.8) | költség után  -0.70 bp (t -2.6) | kockázat 1.5 bp
+Micro pullback, egész nap                      DE40          170 kötés | nyerő 36.5% | bruttó  +0.76 bp (t +1.4) | költség után  +0.50 bp (t +0.9) | kockázat 3.1 bp
+Micro pullback, egész nap                      EURJPY        128 kötés | nyerő 23.4% | bruttó  -0.36 bp (t -1.8) | költség után  -1.17 bp (t -5.2) | kockázat 1.3 bp
+Micro pullback, egész nap                      EURUSD        187 kötés | nyerő 25.7% | bruttó  -0.16 bp (t -0.9) | költség után  -0.90 bp (t -5.1) | kockázat 1.2 bp
+Micro pullback, egész nap                      GBPJPY        146 kötés | nyerő 25.3% | bruttó  -0.05 bp (t -0.3) | költség után  -1.11 bp (t -5.1) | kockázat 1.3 bp
+Micro pullback, egész nap                      GBPUSD        162 kötés | nyerő 29.0% | bruttó  -0.04 bp (t -0.2) | költség után  -0.78 bp (t -3.8) | kockázat 1.3 bp
+Micro pullback, egész nap                      US500         199 kötés | nyerő 30.7% | bruttó  +0.52 bp (t +1.2) | költség után  -0.03 bp (t -0.1) | kockázat 2.6 bp
+Micro pullback, egész nap                      USDCAD        249 kötés | nyerő 30.9% | bruttó  +0.16 bp (t +1.4) | költség után  -0.57 bp (t -5.0) | kockázat 1.0 bp
+Micro pullback, egész nap                      USDJPY        227 kötés | nyerő 31.7% | bruttó  -0.02 bp (t -0.1) | költség után  -0.79 bp (t -5.6) | kockázat 1.2 bp
+Micro pullback, egész nap                      USTECH100M    129 kötés | nyerő 31.8% | bruttó  +0.87 bp (t +0.9) | költség után  -0.30 bp (t -0.3) | kockázat 4.7 bp
+Micro pullback, egész nap                      XAGUSD        128 kötés | nyerő 27.3% | bruttó  -0.54 bp (t -0.3) | költség után  -4.10 bp (t -2.3) | kockázat 9.4 bp
+Micro pullback, egész nap                      XAUUSD        185 kötés | nyerő 33.5% | bruttó  +0.34 bp (t +0.4) | költség után  -0.87 bp (t -0.9) | kockázat 4.8 bp
+ProRealAlgos: One Candle                       mind          174 kötés | nyerő 24.7% | bruttó  -0.22 bp (t -0.1) | költség után  -1.12 bp (t -0.5) | kockázat 9.1 bp
+ProRealAlgos: One Candle                       US500          30 kötés | nyerő 26.7% | bruttó  -0.59 bp (t -0.1) | költség után  -1.00 bp (t -0.2) | kockázat 9.1 bp
+ProRealAlgos: One Candle                       USTECH100M     43 kötés | nyerő 25.6% | bruttó  +3.28 bp (t +0.6) | költség után  +2.10 bp (t +0.4) | kockázat 16.4 bp
+Riley Coleman: szerkezettörés                  mind         8175 kötés | nyerő 25.7% | bruttó  -0.44 bp (t -1.3) | költség után  -1.49 bp (t -4.3) | kockázat 5.7 bp
+Riley Coleman: szerkezettörés                  AUDUSD        657 kötés | nyerő 24.8% | bruttó  -0.23 bp (t -0.6) | költség után  -1.09 bp (t -3.0) | kockázat 4.4 bp
+Riley Coleman: szerkezettörés                  DE40          695 kötés | nyerő 25.8% | bruttó  -0.43 bp (t -0.6) | költség után  -0.65 bp (t -0.9) | kockázat 9.8 bp
+Riley Coleman: szerkezettörés                  EURJPY        716 kötés | nyerő 24.2% | bruttó  -0.31 bp (t -1.2) | költség után  -1.06 bp (t -4.0) | kockázat 3.5 bp
+Riley Coleman: szerkezettörés                  EURUSD        699 kötés | nyerő 27.3% | bruttó  +0.18 bp (t +0.7) | költség után  -0.55 bp (t -2.1) | kockázat 3.5 bp
+Riley Coleman: szerkezettörés                  GBPJPY        687 kötés | nyerő 27.4% | bruttó  +0.31 bp (t +1.0) | költség után  -0.76 bp (t -2.5) | kockázat 3.9 bp
+Riley Coleman: szerkezettörés                  GBPUSD        654 kötés | nyerő 25.2% | bruttó  -0.17 bp (t -0.7) | költség után  -0.90 bp (t -3.5) | kockázat 3.9 bp
+Riley Coleman: szerkezettörés                  US500         614 kötés | nyerő 28.3% | bruttó  +1.91 bp (t +1.8) | költség után  +1.50 bp (t +1.4) | kockázat 10.6 bp
+Riley Coleman: szerkezettörés                  USDCAD        663 kötés | nyerő 27.9% | bruttó  +0.19 bp (t +0.7) | költség után  -0.55 bp (t -2.1) | kockázat 3.5 bp
+Riley Coleman: szerkezettörés                  USDJPY        721 kötés | nyerő 24.4% | bruttó  -0.32 bp (t -1.2) | költség után  -1.08 bp (t -4.0) | kockázat 3.2 bp
+Riley Coleman: szerkezettörés                  USTECH100M    631 kötés | nyerő 26.3% | bruttó  -0.12 bp (t -0.1) | költség után  -1.34 bp (t -0.9) | kockázat 18.2 bp
+Riley Coleman: szerkezettörés                  XAGUSD        717 kötés | nyerő 22.2% | bruttó  -4.79 bp (t -2.3) | költség után  -8.28 bp (t -3.9) | kockázat 28.8 bp
+Riley Coleman: szerkezettörés                  XAUUSD        721 kötés | nyerő 24.8% | bruttó  -0.98 bp (t -0.8) | költség után  -2.43 bp (t -2.1) | kockázat 15.4 bp
+Ross Cameron: micro pullback, 9:30-11          mind          196 kötés | nyerő 33.7% | bruttó  +0.63 bp (t +0.8) | költség után  -0.37 bp (t -0.5) | kockázat 3.0 bp
+Ross Cameron: micro pullback, 9:30-11          AUDUSD         21 kötés | nyerő 33.3% | bruttó  +1.57 bp (t +1.3) | költség után  +0.53 bp (t +0.4) | kockázat 2.5 bp
+Ross Cameron: micro pullback, 9:30-11          EURUSD         23 kötés | nyerő 21.7% | bruttó  -1.20 bp (t -1.8) | költség után  -1.88 bp (t -2.7) | kockázat 1.9 bp
+Ross Cameron: micro pullback, 9:30-11          USDJPY         21 kötés | nyerő 19.0% | bruttó  -1.45 bp (t -2.6) | költség után  -2.27 bp (t -4.2) | kockázat 2.4 bp
+The Rumers: Sneaky Pivot                       mind          143 kötés | nyerő 44.8% | bruttó  +2.46 bp (t +0.7) | költség után  +1.41 bp (t +0.4) | kockázat 17.5 bp
+The Rumers: Sneaky Pivot                       USTECH100M     21 kötés | nyerő 33.3% | bruttó  +2.66 bp (t +0.1) | költség után  +1.45 bp (t +0.1) | kockázat 58.9 bp
+TradingLab: MACD + 200 EMA, 5 perc             mind         6750 kötés | nyerő 35.9% | bruttó  -0.08 bp (t -0.1) | költség után  -1.43 bp (t -2.5) | kockázat 7.2 bp
+TradingLab: MACD + 200 EMA, 5 perc             AUDUSD        629 kötés | nyerő 34.0% | bruttó  -0.08 bp (t -0.1) | költség után  -1.93 bp (t -2.6) | kockázat 6.4 bp
+TradingLab: MACD + 200 EMA, 5 perc             DE40          475 kötés | nyerő 45.1% | bruttó  +2.58 bp (t +2.0) | költség után  +2.08 bp (t +1.6) | kockázat 12.3 bp
+TradingLab: MACD + 200 EMA, 5 perc             EURJPY        620 kötés | nyerő 31.6% | bruttó  -1.26 bp (t -1.6) | költség után  -2.39 bp (t -3.1) | kockázat 4.9 bp
+TradingLab: MACD + 200 EMA, 5 perc             EURUSD        590 kötés | nyerő 31.0% | bruttó  -1.19 bp (t -2.3) | költség után  -2.03 bp (t -3.9) | kockázat 4.4 bp
+TradingLab: MACD + 200 EMA, 5 perc             GBPJPY        598 kötés | nyerő 29.9% | bruttó  -1.38 bp (t -1.8) | költség után  -3.08 bp (t -3.9) | kockázat 5.3 bp
+TradingLab: MACD + 200 EMA, 5 perc             GBPUSD        645 kötés | nyerő 36.1% | bruttó  +0.04 bp (t +0.1) | költség után  -0.96 bp (t -1.6) | kockázat 4.8 bp
+TradingLab: MACD + 200 EMA, 5 perc             US500         522 kötés | nyerő 38.3% | bruttó  -0.19 bp (t -0.1) | költség után  -0.77 bp (t -0.5) | kockázat 10.5 bp
+TradingLab: MACD + 200 EMA, 5 perc             USDCAD        611 kötés | nyerő 37.8% | bruttó  +0.06 bp (t +0.1) | költség után  -1.06 bp (t -2.0) | kockázat 4.3 bp
+TradingLab: MACD + 200 EMA, 5 perc             USDJPY        575 kötés | nyerő 33.4% | bruttó  -0.18 bp (t -0.3) | költség után  -1.16 bp (t -1.9) | kockázat 4.3 bp
+TradingLab: MACD + 200 EMA, 5 perc             USTECH100M    473 kötés | nyerő 36.4% | bruttó  +2.36 bp (t +1.1) | költség után  +1.16 bp (t +0.5) | kockázat 21.1 bp
+TradingLab: MACD + 200 EMA, 5 perc             XAGUSD        515 kötés | nyerő 39.6% | bruttó  -2.23 bp (t -0.6) | költség után  -6.17 bp (t -1.6) | kockázat 40.7 bp
+TradingLab: MACD + 200 EMA, 5 perc             XAUUSD        497 kötés | nyerő 41.9% | bruttó  +1.57 bp (t +0.8) | költség után  +0.08 bp (t +0.0) | kockázat 21.3 bp
+Zarattini: nyitó 5 perc iránya                 mind         1510 kötés | nyerő 17.4% | bruttó  +0.27 bp (t +0.2) | költség után  -0.78 bp (t -0.6) | kockázat 5.3 bp
+Zarattini: nyitó 5 perc iránya                 AUDUSD        127 kötés | nyerő 13.4% | bruttó  +0.42 bp (t +0.3) | költség után  -0.48 bp (t -0.4) | kockázat 3.9 bp
+Zarattini: nyitó 5 perc iránya                 DE40          126 kötés | nyerő 13.5% | bruttó  -3.17 bp (t -1.7) | költség után  -3.39 bp (t -1.8) | kockázat 10.1 bp
+Zarattini: nyitó 5 perc iránya                 EURJPY        127 kötés | nyerő 17.3% | bruttó  +0.83 bp (t +0.9) | költség után  +0.05 bp (t +0.1) | kockázat 2.8 bp
+Zarattini: nyitó 5 perc iránya                 EURUSD        127 kötés | nyerő 18.9% | bruttó  +0.67 bp (t +0.8) | költség után  -0.05 bp (t -0.1) | kockázat 2.8 bp
+Zarattini: nyitó 5 perc iránya                 GBPJPY        127 kötés | nyerő 15.7% | bruttó  +0.95 bp (t +0.9) | költség után  -0.12 bp (t -0.1) | kockázat 3.0 bp
+Zarattini: nyitó 5 perc iránya                 GBPUSD        127 kötés | nyerő 18.1% | bruttó  +1.20 bp (t +1.2) | költség után  +0.48 bp (t +0.5) | kockázat 3.3 bp
+Zarattini: nyitó 5 perc iránya                 US500         126 kötés | nyerő 21.4% | bruttó  +3.00 bp (t +0.7) | költség után  +2.58 bp (t +0.6) | kockázat 14.1 bp
+Zarattini: nyitó 5 perc iránya                 USDCAD        127 kötés | nyerő 15.7% | bruttó  -0.49 bp (t -0.7) | költség után  -1.22 bp (t -1.7) | kockázat 3.3 bp
+Zarattini: nyitó 5 perc iránya                 USDJPY        127 kötés | nyerő 15.7% | bruttó  +0.26 bp (t +0.3) | költség után  -0.51 bp (t -0.6) | kockázat 2.9 bp
+Zarattini: nyitó 5 perc iránya                 USTECH100M    117 kötés | nyerő 26.5% | bruttó  +2.69 bp (t +0.4) | költség után  +1.46 bp (t +0.2) | kockázat 28.3 bp
+Zarattini: nyitó 5 perc iránya                 XAGUSD        125 kötés | nyerő 16.0% | bruttó  -3.07 bp (t -0.5) | költség után  -6.51 bp (t -1.1) | kockázat 27.9 bp
+Zarattini: nyitó 5 perc iránya                 XAUUSD        127 kötés | nyerő 17.3% | bruttó  +0.05 bp (t +0.0) | költség után  -1.49 bp (t -0.4) | kockázat 15.6 bp

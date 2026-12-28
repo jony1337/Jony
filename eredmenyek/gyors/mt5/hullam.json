@@ -1,0 +1,3156 @@
+{
+ "piacok": {
+  "AUDUSD": {
+   "napok": 128,
+   "spread_bp": 0.28,
+   "perces_mozgas_bp": 0.77
+  },
+  "DE40": {
+   "napok": 126,
+   "spread_bp": 0.3,
+   "perces_mozgas_bp": 1.72
+  },
+  "EURJPY": {
+   "napok": 128,
+   "spread_bp": 0.17,
+   "perces_mozgas_bp": 0.6
+  },
+  "EURUSD": {
+   "napok": 128,
+   "spread_bp": 0.09,
+   "perces_mozgas_bp": 0.54
+  },
+  "GBPJPY": {
+   "napok": 128,
+   "spread_bp": 0.43,
+   "perces_mozgas_bp": 0.64
+  },
+  "GBPUSD": {
+   "napok": 128,
+   "spread_bp": 0.07,
+   "perces_mozgas_bp": 0.57
+  },
+  "US500": {
+   "napok": 127,
+   "spread_bp": 0.65,
+   "perces_mozgas_bp": 1.31
+  },
+  "USDCAD": {
+   "napok": 128,
+   "spread_bp": 0.07,
+   "perces_mozgas_bp": 0.46
+  },
+  "USDJPY": {
+   "napok": 128,
+   "spread_bp": 0.18,
+   "perces_mozgas_bp": 0.59
+  },
+  "USTECH100M": {
+   "napok": 123,
+   "spread_bp": 1.11,
+   "perces_mozgas_bp": 2.04
+  },
+  "XAGUSD": {
+   "napok": 126,
+   "spread_bp": 2.78,
+   "perces_mozgas_bp": 4.48
+  },
+  "XAUUSD": {
+   "napok": 128,
+   "spread_bp": 0.63,
+   "perces_mozgas_bp": 2.37
+  }
+ },
+ "mintak": [
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 52546,
+   "nyero%": 44.1,
+   "brutto_bp": -0.096,
+   "t_brutto": -2.7,
+   "netto_bp": -0.839,
+   "jutalekkal_bp": -1.303,
+   "t_jutalekkal": -28.8,
+   "kockazat_bp": 5.02,
+   "szakaszok_bp": [
+    -1.44,
+    -1.11,
+    -1.07
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 31510,
+   "nyero%": 43.8,
+   "brutto_bp": 0.015,
+   "t_brutto": 0.9,
+   "netto_bp": -0.334,
+   "jutalekkal_bp": -0.934,
+   "t_jutalekkal": -37.0,
+   "kockazat_bp": 2.26,
+   "szakaszok_bp": [
+    -0.9,
+    -0.96,
+    -1.02
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 9129,
+   "nyero%": 43.8,
+   "brutto_bp": -0.479,
+   "t_brutto": -2.9,
+   "netto_bp": -2.554,
+   "jutalekkal_bp": -3.154,
+   "t_jutalekkal": -15.7,
+   "kockazat_bp": 12.55,
+   "szakaszok_bp": [
+    -3.85,
+    -2.12,
+    -2.04
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 11907,
+   "nyero%": 45.0,
+   "brutto_bp": -0.099,
+   "t_brutto": -1.3,
+   "netto_bp": -0.86,
+   "jutalekkal_bp": -0.86,
+   "t_jutalekkal": -11.5,
+   "kockazat_bp": 6.54,
+   "szakaszok_bp": [
+    -1.02,
+    -0.73,
+    -0.52
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 9909,
+   "nyero%": 42.1,
+   "brutto_bp": -0.069,
+   "t_brutto": -1.3,
+   "netto_bp": -0.804,
+   "jutalekkal_bp": -1.276,
+   "t_jutalekkal": -21.3,
+   "kockazat_bp": 3.49,
+   "szakaszok_bp": [
+    -1.25,
+    -1.36,
+    -1.27
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 6067,
+   "nyero%": 41.3,
+   "brutto_bp": 0.04,
+   "t_brutto": 1.4,
+   "netto_bp": -0.302,
+   "jutalekkal_bp": -0.902,
+   "t_jutalekkal": -23.3,
+   "kockazat_bp": 1.58,
+   "szakaszok_bp": [
+    -0.79,
+    -1.09,
+    -1.04
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 1722,
+   "nyero%": 42.5,
+   "brutto_bp": -0.417,
+   "t_brutto": -1.8,
+   "netto_bp": -2.47,
+   "jutalekkal_bp": -3.07,
+   "t_jutalekkal": -11.8,
+   "kockazat_bp": 8.87,
+   "szakaszok_bp": [
+    -3.52,
+    -2.74,
+    -2.02
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 2120,
+   "nyero%": 44.3,
+   "brutto_bp": -0.099,
+   "t_brutto": -0.8,
+   "netto_bp": -0.887,
+   "jutalekkal_bp": -0.887,
+   "t_jutalekkal": -6.9,
+   "kockazat_bp": 4.58,
+   "szakaszok_bp": [
+    -0.68,
+    -1.13,
+    -1.29
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 65846,
+   "nyero%": 44.2,
+   "brutto_bp": -0.041,
+   "t_brutto": -1.1,
+   "netto_bp": -0.805,
+   "jutalekkal_bp": -1.268,
+   "t_jutalekkal": -28.2,
+   "kockazat_bp": 5.3,
+   "szakaszok_bp": [
+    -1.44,
+    -1.01,
+    -1.01
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 39417,
+   "nyero%": 43.6,
+   "brutto_bp": 0.009,
+   "t_brutto": 0.7,
+   "netto_bp": -0.374,
+   "jutalekkal_bp": -0.974,
+   "t_jutalekkal": -35.9,
+   "kockazat_bp": 2.36,
+   "szakaszok_bp": [
+    -0.93,
+    -1.02,
+    -1.05
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 11351,
+   "nyero%": 44.8,
+   "brutto_bp": -0.169,
+   "t_brutto": -1.0,
+   "netto_bp": -2.253,
+   "jutalekkal_bp": -2.853,
+   "t_jutalekkal": -13.9,
+   "kockazat_bp": 13.31,
+   "szakaszok_bp": [
+    -3.86,
+    -1.29,
+    -1.27
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 15078,
+   "nyero%": 45.4,
+   "brutto_bp": -0.074,
+   "t_brutto": -1.1,
+   "netto_bp": -0.843,
+   "jutalekkal_bp": -0.843,
+   "t_jutalekkal": -12.0,
+   "kockazat_bp": 6.94,
+   "szakaszok_bp": [
+    -0.91,
+    -0.77,
+    -0.73
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 31560,
+   "nyero%": 43.6,
+   "brutto_bp": -0.104,
+   "t_brutto": -2.3,
+   "netto_bp": -0.875,
+   "jutalekkal_bp": -1.337,
+   "t_jutalekkal": -24.0,
+   "kockazat_bp": 5.05,
+   "szakaszok_bp": [
+    -1.51,
+    -1.01,
+    -1.12
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 18838,
+   "nyero%": 43.3,
+   "brutto_bp": 0.005,
+   "t_brutto": 0.2,
+   "netto_bp": -0.384,
+   "jutalekkal_bp": -0.984,
+   "t_jutalekkal": -33.1,
+   "kockazat_bp": 2.25,
+   "szakaszok_bp": [
+    -0.98,
+    -0.96,
+    -1.03
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 5503,
+   "nyero%": 42.7,
+   "brutto_bp": -0.519,
+   "t_brutto": -2.4,
+   "netto_bp": -2.613,
+   "jutalekkal_bp": -3.213,
+   "t_jutalekkal": -12.8,
+   "kockazat_bp": 12.64,
+   "szakaszok_bp": [
+    -4.06,
+    -1.65,
+    -2.16
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 7219,
+   "nyero%": 45.1,
+   "brutto_bp": -0.072,
+   "t_brutto": -0.9,
+   "netto_bp": -0.83,
+   "jutalekkal_bp": -0.83,
+   "t_jutalekkal": -10.0,
+   "kockazat_bp": 6.55,
+   "szakaszok_bp": [
+    -0.98,
+    -0.64,
+    -0.59
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 67522,
+   "nyero%": 42.0,
+   "brutto_bp": -0.03,
+   "t_brutto": -1.3,
+   "netto_bp": -0.766,
+   "jutalekkal_bp": -1.226,
+   "t_jutalekkal": -34.4,
+   "kockazat_bp": 3.47,
+   "szakaszok_bp": [
+    -1.33,
+    -1.13,
+    -1.03
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 39837,
+   "nyero%": 40.9,
+   "brutto_bp": -0.009,
+   "t_brutto": -0.9,
+   "netto_bp": -0.326,
+   "jutalekkal_bp": -0.926,
+   "t_jutalekkal": -40.4,
+   "kockazat_bp": 1.55,
+   "szakaszok_bp": [
+    -0.85,
+    -1.02,
+    -1.05
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 11953,
+   "nyero%": 42.6,
+   "brutto_bp": -0.133,
+   "t_brutto": -1.4,
+   "netto_bp": -2.223,
+   "jutalekkal_bp": -2.823,
+   "t_jutalekkal": -18.8,
+   "kockazat_bp": 8.52,
+   "szakaszok_bp": [
+    -3.47,
+    -2.22,
+    -1.42
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 15732,
+   "nyero%": 44.4,
+   "brutto_bp": -0.005,
+   "t_brutto": -0.1,
+   "netto_bp": -0.773,
+   "jutalekkal_bp": -0.773,
+   "t_jutalekkal": -14.1,
+   "kockazat_bp": 4.49,
+   "szakaszok_bp": [
+    -0.86,
+    -0.58,
+    -0.71
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 57303,
+   "nyero%": 42.9,
+   "brutto_bp": 0.017,
+   "t_brutto": 0.7,
+   "netto_bp": -0.725,
+   "jutalekkal_bp": -1.185,
+   "t_jutalekkal": -33.8,
+   "kockazat_bp": 3.46,
+   "szakaszok_bp": [
+    -1.28,
+    -1.06,
+    -1.03
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 33758,
+   "nyero%": 42.0,
+   "brutto_bp": 0.046,
+   "t_brutto": 4.1,
+   "netto_bp": -0.284,
+   "jutalekkal_bp": -0.884,
+   "t_jutalekkal": -36.8,
+   "kockazat_bp": 1.55,
+   "szakaszok_bp": [
+    -0.83,
+    -1.0,
+    -0.94
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 10136,
+   "nyero%": 42.5,
+   "brutto_bp": -0.136,
+   "t_brutto": -1.4,
+   "netto_bp": -2.209,
+   "jutalekkal_bp": -2.809,
+   "t_jutalekkal": -19.2,
+   "kockazat_bp": 8.44,
+   "szakaszok_bp": [
+    -3.38,
+    -1.72,
+    -2.08
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 13409,
+   "nyero%": 45.3,
+   "brutto_bp": 0.058,
+   "t_brutto": 1.0,
+   "netto_bp": -0.716,
+   "jutalekkal_bp": -0.716,
+   "t_jutalekkal": -11.2,
+   "kockazat_bp": 4.51,
+   "szakaszok_bp": [
+    -0.79,
+    -0.72,
+    -0.5
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 30003,
+   "nyero%": 44.6,
+   "brutto_bp": 0.01,
+   "t_brutto": 0.2,
+   "netto_bp": -0.705,
+   "jutalekkal_bp": -1.161,
+   "t_jutalekkal": -23.7,
+   "kockazat_bp": 4.59,
+   "szakaszok_bp": [
+    -1.23,
+    -1.07,
+    -1.03
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 17773,
+   "nyero%": 44.4,
+   "brutto_bp": 0.016,
+   "t_brutto": 0.7,
+   "netto_bp": -0.311,
+   "jutalekkal_bp": -0.911,
+   "t_jutalekkal": -31.8,
+   "kockazat_bp": 2.12,
+   "szakaszok_bp": [
+    -0.87,
+    -0.96,
+    -1.0
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 5030,
+   "nyero%": 44.9,
+   "brutto_bp": 0.133,
+   "t_brutto": 0.6,
+   "netto_bp": -1.88,
+   "jutalekkal_bp": -2.48,
+   "t_jutalekkal": -11.1,
+   "kockazat_bp": 11.32,
+   "szakaszok_bp": [
+    -3.05,
+    -2.2,
+    -1.08
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 7200,
+   "nyero%": 44.9,
+   "brutto_bp": -0.089,
+   "t_brutto": -0.8,
+   "netto_bp": -0.855,
+   "jutalekkal_bp": -0.855,
+   "t_jutalekkal": -7.8,
+   "kockazat_bp": 5.97,
+   "szakaszok_bp": [
+    -0.89,
+    -0.54,
+    -1.07
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 24353,
+   "nyero%": 43.8,
+   "brutto_bp": 0.07,
+   "t_brutto": 1.9,
+   "netto_bp": -0.645,
+   "jutalekkal_bp": -1.105,
+   "t_jutalekkal": -22.8,
+   "kockazat_bp": 3.55,
+   "szakaszok_bp": [
+    -1.26,
+    -0.95,
+    -0.82
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 14349,
+   "nyero%": 42.7,
+   "brutto_bp": 0.042,
+   "t_brutto": 2.5,
+   "netto_bp": -0.26,
+   "jutalekkal_bp": -0.86,
+   "t_jutalekkal": -30.6,
+   "kockazat_bp": 1.59,
+   "szakaszok_bp": [
+    -0.79,
+    -0.97,
+    -0.96
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 4318,
+   "nyero%": 44.3,
+   "brutto_bp": 0.084,
+   "t_brutto": 0.6,
+   "netto_bp": -1.925,
+   "jutalekkal_bp": -2.525,
+   "t_jutalekkal": -13.7,
+   "kockazat_bp": 8.59,
+   "szakaszok_bp": [
+    -3.29,
+    -1.24,
+    -1.58
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 5686,
+   "nyero%": 46.3,
+   "brutto_bp": 0.131,
+   "t_brutto": 1.3,
+   "netto_bp": -0.644,
+   "jutalekkal_bp": -0.644,
+   "t_jutalekkal": -6.0,
+   "kockazat_bp": 4.65,
+   "szakaszok_bp": [
+    -0.88,
+    -0.68,
+    0.0
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 52546,
+   "nyero%": 32.0,
+   "brutto_bp": -0.056,
+   "t_brutto": -1.2,
+   "netto_bp": -0.802,
+   "jutalekkal_bp": -1.266,
+   "t_jutalekkal": -23.7,
+   "kockazat_bp": 5.02,
+   "szakaszok_bp": [
+    -1.41,
+    -1.13,
+    -0.96
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 31510,
+   "nyero%": 31.5,
+   "brutto_bp": 0.032,
+   "t_brutto": 1.5,
+   "netto_bp": -0.324,
+   "jutalekkal_bp": -0.924,
+   "t_jutalekkal": -33.8,
+   "kockazat_bp": 2.26,
+   "szakaszok_bp": [
+    -0.89,
+    -0.93,
+    -1.03
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 9129,
+   "nyero%": 31.9,
+   "brutto_bp": -0.425,
+   "t_brutto": -2.1,
+   "netto_bp": -2.501,
+   "jutalekkal_bp": -3.101,
+   "t_jutalekkal": -13.2,
+   "kockazat_bp": 12.55,
+   "szakaszok_bp": [
+    -3.88,
+    -2.19,
+    -1.61
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 11907,
+   "nyero%": 33.4,
+   "brutto_bp": -0.004,
+   "t_brutto": -0.0,
+   "netto_bp": -0.765,
+   "jutalekkal_bp": -0.765,
+   "t_jutalekkal": -7.5,
+   "kockazat_bp": 6.54,
+   "szakaszok_bp": [
+    -0.9,
+    -0.84,
+    -0.31
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 9909,
+   "nyero%": 29.3,
+   "brutto_bp": -0.091,
+   "t_brutto": -1.3,
+   "netto_bp": -0.829,
+   "jutalekkal_bp": -1.3,
+   "t_jutalekkal": -17.4,
+   "kockazat_bp": 3.49,
+   "szakaszok_bp": [
+    -1.27,
+    -1.36,
+    -1.32
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 6067,
+   "nyero%": 29.5,
+   "brutto_bp": 0.08,
+   "t_brutto": 1.9,
+   "netto_bp": -0.265,
+   "jutalekkal_bp": -0.865,
+   "t_jutalekkal": -17.5,
+   "kockazat_bp": 1.58,
+   "szakaszok_bp": [
+    -0.75,
+    -1.07,
+    -1.01
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 1722,
+   "nyero%": 26.9,
+   "brutto_bp": -0.866,
+   "t_brutto": -2.9,
+   "netto_bp": -2.919,
+   "jutalekkal_bp": -3.519,
+   "t_jutalekkal": -11.0,
+   "kockazat_bp": 8.87,
+   "szakaszok_bp": [
+    -3.82,
+    -3.14,
+    -2.95
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 2120,
+   "nyero%": 30.7,
+   "brutto_bp": 0.048,
+   "t_brutto": 0.3,
+   "netto_bp": -0.744,
+   "jutalekkal_bp": -0.744,
+   "t_jutalekkal": -4.2,
+   "kockazat_bp": 4.58,
+   "szakaszok_bp": [
+    -0.66,
+    -0.9,
+    -0.85
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 65846,
+   "nyero%": 32.3,
+   "brutto_bp": -0.031,
+   "t_brutto": -0.7,
+   "netto_bp": -0.801,
+   "jutalekkal_bp": -1.263,
+   "t_jutalekkal": -23.4,
+   "kockazat_bp": 5.3,
+   "szakaszok_bp": [
+    -1.44,
+    -1.05,
+    -0.92
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 39417,
+   "nyero%": 31.3,
+   "brutto_bp": 0.001,
+   "t_brutto": 0.1,
+   "netto_bp": -0.39,
+   "jutalekkal_bp": -0.99,
+   "t_jutalekkal": -31.5,
+   "kockazat_bp": 2.36,
+   "szakaszok_bp": [
+    -0.97,
+    -1.02,
+    -1.03
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 11351,
+   "nyero%": 33.1,
+   "brutto_bp": -0.189,
+   "t_brutto": -0.8,
+   "netto_bp": -2.273,
+   "jutalekkal_bp": -2.873,
+   "t_jutalekkal": -11.1,
+   "kockazat_bp": 13.31,
+   "szakaszok_bp": [
+    -3.84,
+    -1.57,
+    -1.18
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 15078,
+   "nyero%": 34.2,
+   "brutto_bp": 0.004,
+   "t_brutto": 0.0,
+   "netto_bp": -0.765,
+   "jutalekkal_bp": -0.765,
+   "t_jutalekkal": -9.2,
+   "kockazat_bp": 6.94,
+   "szakaszok_bp": [
+    -0.87,
+    -0.76,
+    -0.48
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 31560,
+   "nyero%": 31.8,
+   "brutto_bp": -0.086,
+   "t_brutto": -1.6,
+   "netto_bp": -0.862,
+   "jutalekkal_bp": -1.325,
+   "t_jutalekkal": -21.4,
+   "kockazat_bp": 5.05,
+   "szakaszok_bp": [
+    -1.49,
+    -1.13,
+    -1.01
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 18838,
+   "nyero%": 31.3,
+   "brutto_bp": 0.018,
+   "t_brutto": 0.7,
+   "netto_bp": -0.38,
+   "jutalekkal_bp": -0.98,
+   "t_jutalekkal": -29.1,
+   "kockazat_bp": 2.25,
+   "szakaszok_bp": [
+    -0.99,
+    -0.9,
+    -1.03
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 5503,
+   "nyero%": 30.9,
+   "brutto_bp": -0.614,
+   "t_brutto": -2.3,
+   "netto_bp": -2.709,
+   "jutalekkal_bp": -3.309,
+   "t_jutalekkal": -11.2,
+   "kockazat_bp": 12.64,
+   "szakaszok_bp": [
+    -4.09,
+    -2.17,
+    -2.03
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 7219,
+   "nyero%": 33.9,
+   "brutto_bp": 0.044,
+   "t_brutto": 0.4,
+   "netto_bp": -0.714,
+   "jutalekkal_bp": -0.714,
+   "t_jutalekkal": -6.7,
+   "kockazat_bp": 6.55,
+   "szakaszok_bp": [
+    -0.81,
+    -0.91,
+    -0.26
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 67522,
+   "nyero%": 29.3,
+   "brutto_bp": -0.015,
+   "t_brutto": -0.4,
+   "netto_bp": -0.755,
+   "jutalekkal_bp": -1.215,
+   "t_jutalekkal": -26.6,
+   "kockazat_bp": 3.47,
+   "szakaszok_bp": [
+    -1.36,
+    -1.1,
+    -0.91
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 39837,
+   "nyero%": 28.9,
+   "brutto_bp": -0.018,
+   "t_brutto": -1.1,
+   "netto_bp": -0.341,
+   "jutalekkal_bp": -0.941,
+   "t_jutalekkal": -35.9,
+   "kockazat_bp": 1.55,
+   "szakaszok_bp": [
+    -0.88,
+    -1.0,
+    -1.07
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 11953,
+   "nyero%": 29.0,
+   "brutto_bp": -0.068,
+   "t_brutto": -0.5,
+   "netto_bp": -2.161,
+   "jutalekkal_bp": -2.761,
+   "t_jutalekkal": -14.5,
+   "kockazat_bp": 8.52,
+   "szakaszok_bp": [
+    -3.54,
+    -2.29,
+    -0.79
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 15732,
+   "nyero%": 30.5,
+   "brutto_bp": 0.033,
+   "t_brutto": 0.4,
+   "netto_bp": -0.735,
+   "jutalekkal_bp": -0.735,
+   "t_jutalekkal": -8.6,
+   "kockazat_bp": 4.49,
+   "szakaszok_bp": [
+    -0.88,
+    -0.46,
+    -0.61
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 57303,
+   "nyero%": 30.3,
+   "brutto_bp": 0.043,
+   "t_brutto": 1.5,
+   "netto_bp": -0.701,
+   "jutalekkal_bp": -1.161,
+   "t_jutalekkal": -30.4,
+   "kockazat_bp": 3.46,
+   "szakaszok_bp": [
+    -1.26,
+    -0.99,
+    -1.03
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 33758,
+   "nyero%": 30.3,
+   "brutto_bp": 0.059,
+   "t_brutto": 3.4,
+   "netto_bp": -0.275,
+   "jutalekkal_bp": -0.875,
+   "t_jutalekkal": -31.6,
+   "kockazat_bp": 1.55,
+   "szakaszok_bp": [
+    -0.83,
+    -0.98,
+    -0.92
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 10136,
+   "nyero%": 28.9,
+   "brutto_bp": -0.113,
+   "t_brutto": -0.8,
+   "netto_bp": -2.185,
+   "jutalekkal_bp": -2.785,
+   "t_jutalekkal": -16.9,
+   "kockazat_bp": 8.44,
+   "szakaszok_bp": [
+    -3.35,
+    -1.59,
+    -2.16
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 13409,
+   "nyero%": 31.3,
+   "brutto_bp": 0.121,
+   "t_brutto": 1.6,
+   "netto_bp": -0.653,
+   "jutalekkal_bp": -0.653,
+   "t_jutalekkal": -8.2,
+   "kockazat_bp": 4.51,
+   "szakaszok_bp": [
+    -0.74,
+    -0.57,
+    -0.5
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 30003,
+   "nyero%": 31.3,
+   "brutto_bp": -0.012,
+   "t_brutto": -0.2,
+   "netto_bp": -0.735,
+   "jutalekkal_bp": -1.191,
+   "t_jutalekkal": -18.9,
+   "kockazat_bp": 4.59,
+   "szakaszok_bp": [
+    -1.24,
+    -1.25,
+    -0.98
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 17773,
+   "nyero%": 30.9,
+   "brutto_bp": 0.008,
+   "t_brutto": 0.3,
+   "netto_bp": -0.325,
+   "jutalekkal_bp": -0.925,
+   "t_jutalekkal": -26.6,
+   "kockazat_bp": 2.12,
+   "szakaszok_bp": [
+    -0.88,
+    -0.97,
+    -1.02
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 5030,
+   "nyero%": 31.5,
+   "brutto_bp": -0.031,
+   "t_brutto": -0.1,
+   "netto_bp": -2.073,
+   "jutalekkal_bp": -2.673,
+   "t_jutalekkal": -10.0,
+   "kockazat_bp": 11.32,
+   "szakaszok_bp": [
+    -3.05,
+    -3.17,
+    -1.05
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 7200,
+   "nyero%": 32.1,
+   "brutto_bp": -0.046,
+   "t_brutto": -0.3,
+   "netto_bp": -0.813,
+   "jutalekkal_bp": -0.813,
+   "t_jutalekkal": -5.3,
+   "kockazat_bp": 5.97,
+   "szakaszok_bp": [
+    -0.89,
+    -0.56,
+    -0.84
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 24353,
+   "nyero%": 30.9,
+   "brutto_bp": 0.079,
+   "t_brutto": 1.8,
+   "netto_bp": -0.637,
+   "jutalekkal_bp": -1.097,
+   "t_jutalekkal": -20.5,
+   "kockazat_bp": 3.55,
+   "szakaszok_bp": [
+    -1.26,
+    -0.89,
+    -0.85
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 14349,
+   "nyero%": 30.8,
+   "brutto_bp": 0.068,
+   "t_brutto": 3.0,
+   "netto_bp": -0.237,
+   "jutalekkal_bp": -0.837,
+   "t_jutalekkal": -25.5,
+   "kockazat_bp": 1.59,
+   "szakaszok_bp": [
+    -0.78,
+    -0.93,
+    -0.92
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 4318,
+   "nyero%": 29.5,
+   "brutto_bp": -0.075,
+   "t_brutto": -0.4,
+   "netto_bp": -2.081,
+   "jutalekkal_bp": -2.681,
+   "t_jutalekkal": -11.7,
+   "kockazat_bp": 8.59,
+   "szakaszok_bp": [
+    -3.45,
+    -1.33,
+    -1.78
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "kicsi (másodperc-perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 5686,
+   "nyero%": 32.1,
+   "brutto_bp": 0.223,
+   "t_brutto": 1.8,
+   "netto_bp": -0.551,
+   "jutalekkal_bp": -0.551,
+   "t_jutalekkal": -4.4,
+   "kockazat_bp": 4.65,
+   "szakaszok_bp": [
+    -0.79,
+    -0.43,
+    -0.06
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 11428,
+   "nyero%": 45.9,
+   "brutto_bp": -0.125,
+   "t_brutto": -0.8,
+   "netto_bp": -0.931,
+   "jutalekkal_bp": -1.399,
+   "t_jutalekkal": -9.2,
+   "kockazat_bp": 10.78,
+   "szakaszok_bp": [
+    -1.32,
+    -1.98,
+    -1.09
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 7087,
+   "nyero%": 45.0,
+   "brutto_bp": -0.025,
+   "t_brutto": -0.4,
+   "netto_bp": -0.532,
+   "jutalekkal_bp": -1.132,
+   "t_jutalekkal": -14.4,
+   "kockazat_bp": 4.97,
+   "szakaszok_bp": [
+    -1.01,
+    -1.41,
+    -1.25
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 1814,
+   "nyero%": 46.4,
+   "brutto_bp": -0.664,
+   "t_brutto": -0.9,
+   "netto_bp": -2.717,
+   "jutalekkal_bp": -3.317,
+   "t_jutalekkal": -4.3,
+   "kockazat_bp": 28.58,
+   "szakaszok_bp": [
+    -3.78,
+    -3.46,
+    -1.88
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 2527,
+   "nyero%": 47.8,
+   "brutto_bp": -0.02,
+   "t_brutto": -0.1,
+   "netto_bp": -0.77,
+   "jutalekkal_bp": -0.77,
+   "t_jutalekkal": -2.2,
+   "kockazat_bp": 14.28,
+   "szakaszok_bp": [
+    -0.46,
+    -2.44,
+    -0.05
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 2029,
+   "nyero%": 47.2,
+   "brutto_bp": 0.02,
+   "t_brutto": 0.1,
+   "netto_bp": -0.745,
+   "jutalekkal_bp": -1.214,
+   "t_jutalekkal": -4.7,
+   "kockazat_bp": 7.16,
+   "szakaszok_bp": [
+    -1.35,
+    -1.15,
+    -0.83
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 1273,
+   "nyero%": 46.6,
+   "brutto_bp": 0.037,
+   "t_brutto": 0.3,
+   "netto_bp": -0.346,
+   "jutalekkal_bp": -0.946,
+   "t_jutalekkal": -7.5,
+   "kockazat_bp": 3.36,
+   "szakaszok_bp": [
+    -1.01,
+    -1.07,
+    -0.6
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 313,
+   "nyero%": 48.2,
+   "brutto_bp": -0.349,
+   "t_brutto": -0.3,
+   "netto_bp": -2.714,
+   "jutalekkal_bp": -3.314,
+   "t_jutalekkal": -2.7,
+   "kockazat_bp": 18.84,
+   "szakaszok_bp": [
+    -3.95,
+    -0.71,
+    -4.04
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 443,
+   "nyero%": 48.3,
+   "brutto_bp": 0.234,
+   "t_brutto": 0.4,
+   "netto_bp": -0.503,
+   "jutalekkal_bp": -0.503,
+   "t_jutalekkal": -0.9,
+   "kockazat_bp": 9.82,
+   "szakaszok_bp": [
+    -0.43,
+    -1.69,
+    0.38
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 14919,
+   "nyero%": 45.4,
+   "brutto_bp": -0.27,
+   "t_brutto": -2.1,
+   "netto_bp": -1.121,
+   "jutalekkal_bp": -1.59,
+   "t_jutalekkal": -11.9,
+   "kockazat_bp": 11.3,
+   "szakaszok_bp": [
+    -1.41,
+    -1.92,
+    -1.83
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 9290,
+   "nyero%": 44.5,
+   "brutto_bp": -0.096,
+   "t_brutto": -1.6,
+   "netto_bp": -0.687,
+   "jutalekkal_bp": -1.287,
+   "t_jutalekkal": -18.1,
+   "kockazat_bp": 5.16,
+   "szakaszok_bp": [
+    -1.23,
+    -1.27,
+    -1.48
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 2360,
+   "nyero%": 46.7,
+   "brutto_bp": -0.768,
+   "t_brutto": -1.1,
+   "netto_bp": -2.786,
+   "jutalekkal_bp": -3.386,
+   "t_jutalekkal": -4.6,
+   "kockazat_bp": 29.86,
+   "szakaszok_bp": [
+    -3.12,
+    -3.65,
+    -3.92
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 3269,
+   "nyero%": 47.1,
+   "brutto_bp": -0.407,
+   "t_brutto": -1.2,
+   "netto_bp": -1.155,
+   "jutalekkal_bp": -1.155,
+   "t_jutalekkal": -3.4,
+   "kockazat_bp": 15.35,
+   "szakaszok_bp": [
+    -0.72,
+    -2.36,
+    -1.26
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 7125,
+   "nyero%": 46.7,
+   "brutto_bp": 0.068,
+   "t_brutto": 0.3,
+   "netto_bp": -0.75,
+   "jutalekkal_bp": -1.22,
+   "t_jutalekkal": -6.0,
+   "kockazat_bp": 10.87,
+   "szakaszok_bp": [
+    -1.12,
+    -1.71,
+    -1.05
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 4403,
+   "nyero%": 45.6,
+   "brutto_bp": 0.04,
+   "t_brutto": 0.5,
+   "netto_bp": -0.483,
+   "jutalekkal_bp": -1.083,
+   "t_jutalekkal": -12.2,
+   "kockazat_bp": 4.95,
+   "szakaszok_bp": [
+    -1.09,
+    -1.1,
+    -1.05
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 1172,
+   "nyero%": 49.7,
+   "brutto_bp": 0.553,
+   "t_brutto": 0.6,
+   "netto_bp": -1.457,
+   "jutalekkal_bp": -2.057,
+   "t_jutalekkal": -2.1,
+   "kockazat_bp": 28.04,
+   "szakaszok_bp": [
+    -2.04,
+    -2.86,
+    -1.3
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 1550,
+   "nyero%": 47.4,
+   "brutto_bp": -0.22,
+   "t_brutto": -0.5,
+   "netto_bp": -0.974,
+   "jutalekkal_bp": -0.974,
+   "t_jutalekkal": -2.0,
+   "kockazat_bp": 14.71,
+   "szakaszok_bp": [
+    -0.53,
+    -2.44,
+    -0.86
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 14502,
+   "nyero%": 47.1,
+   "brutto_bp": -0.019,
+   "t_brutto": -0.2,
+   "netto_bp": -0.749,
+   "jutalekkal_bp": -1.21,
+   "t_jutalekkal": -11.2,
+   "kockazat_bp": 7.99,
+   "szakaszok_bp": [
+    -1.34,
+    -1.22,
+    -0.81
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 8778,
+   "nyero%": 46.7,
+   "brutto_bp": 0.044,
+   "t_brutto": 0.8,
+   "netto_bp": -0.347,
+   "jutalekkal_bp": -0.947,
+   "t_jutalekkal": -17.9,
+   "kockazat_bp": 3.65,
+   "szakaszok_bp": [
+    -0.96,
+    -1.06,
+    -0.8
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 2382,
+   "nyero%": 48.6,
+   "brutto_bp": 0.132,
+   "t_brutto": 0.3,
+   "netto_bp": -1.837,
+   "jutalekkal_bp": -2.437,
+   "t_jutalekkal": -5.0,
+   "kockazat_bp": 20.58,
+   "szakaszok_bp": [
+    -2.88,
+    -2.69,
+    -0.83
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 3342,
+   "nyero%": 47.3,
+   "brutto_bp": -0.291,
+   "t_brutto": -1.2,
+   "netto_bp": -1.028,
+   "jutalekkal_bp": -1.028,
+   "t_jutalekkal": -4.1,
+   "kockazat_bp": 10.44,
+   "szakaszok_bp": [
+    -1.24,
+    -0.61,
+    -0.82
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 12409,
+   "nyero%": 46.9,
+   "brutto_bp": -0.018,
+   "t_brutto": -0.1,
+   "netto_bp": -0.765,
+   "jutalekkal_bp": -1.228,
+   "t_jutalekkal": -9.6,
+   "kockazat_bp": 7.85,
+   "szakaszok_bp": [
+    -1.36,
+    -0.69,
+    -1.32
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 7596,
+   "nyero%": 46.6,
+   "brutto_bp": 0.014,
+   "t_brutto": 0.2,
+   "netto_bp": -0.411,
+   "jutalekkal_bp": -1.011,
+   "t_jutalekkal": -13.9,
+   "kockazat_bp": 3.63,
+   "szakaszok_bp": [
+    -0.99,
+    -0.86,
+    -1.22
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 1980,
+   "nyero%": 46.8,
+   "brutto_bp": -0.274,
+   "t_brutto": -0.5,
+   "netto_bp": -2.252,
+   "jutalekkal_bp": -2.852,
+   "t_jutalekkal": -4.8,
+   "kockazat_bp": 20.25,
+   "szakaszok_bp": [
+    -3.68,
+    -0.17,
+    -2.81
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 2833,
+   "nyero%": 48.0,
+   "brutto_bp": 0.075,
+   "t_brutto": 0.3,
+   "netto_bp": -0.676,
+   "jutalekkal_bp": -0.676,
+   "t_jutalekkal": -2.9,
+   "kockazat_bp": 10.52,
+   "szakaszok_bp": [
+    -0.72,
+    -0.63,
+    -0.58
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 5154,
+   "nyero%": 47.4,
+   "brutto_bp": 0.255,
+   "t_brutto": 1.0,
+   "netto_bp": -0.448,
+   "jutalekkal_bp": -0.91,
+   "t_jutalekkal": -3.5,
+   "kockazat_bp": 10.16,
+   "szakaszok_bp": [
+    -1.28,
+    -1.28,
+    0.55
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 3149,
+   "nyero%": 46.2,
+   "brutto_bp": -0.067,
+   "t_brutto": -0.6,
+   "netto_bp": -0.411,
+   "jutalekkal_bp": -1.011,
+   "t_jutalekkal": -9.3,
+   "kockazat_bp": 4.69,
+   "szakaszok_bp": [
+    -0.84,
+    -1.4,
+    -1.15
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 827,
+   "nyero%": 48.1,
+   "brutto_bp": 0.492,
+   "t_brutto": 0.5,
+   "netto_bp": -1.5,
+   "jutalekkal_bp": -2.1,
+   "t_jutalekkal": -2.0,
+   "kockazat_bp": 25.61,
+   "szakaszok_bp": [
+    -3.42,
+    -2.87,
+    2.71
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 1178,
+   "nyero%": 50.3,
+   "brutto_bp": 0.948,
+   "t_brutto": 1.7,
+   "netto_bp": 0.193,
+   "jutalekkal_bp": 0.193,
+   "t_jutalekkal": 0.4,
+   "kockazat_bp": 13.94,
+   "szakaszok_bp": [
+    -0.97,
+    0.31,
+    3.56
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "mind",
+   "kotes": 4661,
+   "nyero%": 47.5,
+   "brutto_bp": -0.134,
+   "t_brutto": -0.7,
+   "netto_bp": -0.817,
+   "jutalekkal_bp": -1.278,
+   "t_jutalekkal": -6.4,
+   "kockazat_bp": 8.13,
+   "szakaszok_bp": [
+    -1.35,
+    -0.7,
+    -1.53
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "deviza",
+   "kotes": 2858,
+   "nyero%": 47.8,
+   "brutto_bp": 0.048,
+   "t_brutto": 0.5,
+   "netto_bp": -0.312,
+   "jutalekkal_bp": -0.912,
+   "t_jutalekkal": -8.1,
+   "kockazat_bp": 3.93,
+   "szakaszok_bp": [
+    -0.75,
+    -1.08,
+    -1.24
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "nemesfem",
+   "kotes": 726,
+   "nyero%": 47.0,
+   "brutto_bp": -0.804,
+   "t_brutto": -0.8,
+   "netto_bp": -2.658,
+   "jutalekkal_bp": -3.258,
+   "t_jutalekkal": -3.3,
+   "kockazat_bp": 20.59,
+   "szakaszok_bp": [
+    -4.32,
+    -0.17,
+    -2.62
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 1.0,
+   "csoport": "index",
+   "kotes": 1077,
+   "nyero%": 47.1,
+   "brutto_bp": -0.165,
+   "t_brutto": -0.4,
+   "netto_bp": -0.915,
+   "jutalekkal_bp": -0.915,
+   "t_jutalekkal": -2.5,
+   "kockazat_bp": 10.86,
+   "szakaszok_bp": [
+    -0.93,
+    -0.02,
+    -1.6
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 11428,
+   "nyero%": 34.3,
+   "brutto_bp": -0.189,
+   "t_brutto": -1.0,
+   "netto_bp": -1.019,
+   "jutalekkal_bp": -1.486,
+   "t_jutalekkal": -7.7,
+   "kockazat_bp": 10.78,
+   "szakaszok_bp": [
+    -1.33,
+    -2.22,
+    -1.26
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 7087,
+   "nyero%": 33.3,
+   "brutto_bp": 0.02,
+   "t_brutto": 0.2,
+   "netto_bp": -0.525,
+   "jutalekkal_bp": -1.125,
+   "t_jutalekkal": -10.2,
+   "kockazat_bp": 4.97,
+   "szakaszok_bp": [
+    -0.97,
+    -1.51,
+    -1.22
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 1814,
+   "nyero%": 34.8,
+   "brutto_bp": -1.332,
+   "t_brutto": -1.5,
+   "netto_bp": -3.38,
+   "jutalekkal_bp": -3.98,
+   "t_jutalekkal": -4.5,
+   "kockazat_bp": 28.58,
+   "szakaszok_bp": [
+    -4.38,
+    -4.3,
+    -2.59
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "1-2 hullám után a 3. hullám, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 2527,
+   "nyero%": 36.8,
+   "brutto_bp": 0.045,
+   "t_brutto": 0.1,
+   "netto_bp": -0.708,
+   "jutalekkal_bp": -0.708,
+   "t_jutalekkal": -1.6,
+   "kockazat_bp": 14.28,
+   "szakaszok_bp": [
+    -0.17,
+    -2.66,
+    -0.38
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 2029,
+   "nyero%": 32.1,
+   "brutto_bp": -0.238,
+   "t_brutto": -0.7,
+   "netto_bp": -1.052,
+   "jutalekkal_bp": -1.521,
+   "t_jutalekkal": -4.5,
+   "kockazat_bp": 7.16,
+   "szakaszok_bp": [
+    -1.4,
+    -2.12,
+    -1.28
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 1273,
+   "nyero%": 31.4,
+   "brutto_bp": -0.035,
+   "t_brutto": -0.2,
+   "netto_bp": -0.49,
+   "jutalekkal_bp": -1.09,
+   "t_jutalekkal": -7.3,
+   "kockazat_bp": 3.36,
+   "szakaszok_bp": [
+    -1.08,
+    -1.58,
+    -0.59
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 313,
+   "nyero%": 31.6,
+   "brutto_bp": -1.565,
+   "t_brutto": -1.0,
+   "netto_bp": -3.952,
+   "jutalekkal_bp": -4.552,
+   "t_jutalekkal": -2.8,
+   "kockazat_bp": 18.84,
+   "szakaszok_bp": [
+    -4.31,
+    -3.85,
+    -6.3
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "ABC visszahúzódás vége trendirányba",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 443,
+   "nyero%": 34.3,
+   "brutto_bp": 0.118,
+   "t_brutto": 0.2,
+   "netto_bp": -0.617,
+   "jutalekkal_bp": -0.617,
+   "t_jutalekkal": -0.8,
+   "kockazat_bp": 9.82,
+   "szakaszok_bp": [
+    -0.17,
+    -2.44,
+    -0.15
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 14919,
+   "nyero%": 34.8,
+   "brutto_bp": -0.256,
+   "t_brutto": -1.4,
+   "netto_bp": -1.135,
+   "jutalekkal_bp": -1.604,
+   "t_jutalekkal": -8.8,
+   "kockazat_bp": 11.3,
+   "szakaszok_bp": [
+    -1.29,
+    -2.49,
+    -1.72
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 9290,
+   "nyero%": 33.8,
+   "brutto_bp": -0.012,
+   "t_brutto": -0.2,
+   "netto_bp": -0.646,
+   "jutalekkal_bp": -1.246,
+   "t_jutalekkal": -13.7,
+   "kockazat_bp": 5.16,
+   "szakaszok_bp": [
+    -1.16,
+    -1.31,
+    -1.46
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 2360,
+   "nyero%": 36.1,
+   "brutto_bp": -1.112,
+   "t_brutto": -1.2,
+   "netto_bp": -3.136,
+   "jutalekkal_bp": -3.736,
+   "t_jutalekkal": -4.1,
+   "kockazat_bp": 29.86,
+   "szakaszok_bp": [
+    -3.26,
+    -5.95,
+    -2.95
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "dupla alj / dupla tető, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 3269,
+   "nyero%": 36.8,
+   "brutto_bp": -0.331,
+   "t_brutto": -0.7,
+   "netto_bp": -1.081,
+   "jutalekkal_bp": -1.081,
+   "t_jutalekkal": -2.3,
+   "kockazat_bp": 15.35,
+   "szakaszok_bp": [
+    -0.24,
+    -3.14,
+    -1.54
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 7125,
+   "nyero%": 34.9,
+   "brutto_bp": 0.06,
+   "t_brutto": 0.2,
+   "netto_bp": -0.788,
+   "jutalekkal_bp": -1.258,
+   "t_jutalekkal": -4.9,
+   "kockazat_bp": 10.87,
+   "szakaszok_bp": [
+    -1.22,
+    -1.87,
+    -0.79
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 4403,
+   "nyero%": 33.8,
+   "brutto_bp": 0.081,
+   "t_brutto": 0.7,
+   "netto_bp": -0.489,
+   "jutalekkal_bp": -1.089,
+   "t_jutalekkal": -9.5,
+   "kockazat_bp": 4.95,
+   "szakaszok_bp": [
+    -1.0,
+    -1.59,
+    -0.88
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 1172,
+   "nyero%": 38.1,
+   "brutto_bp": 0.32,
+   "t_brutto": 0.3,
+   "netto_bp": -1.691,
+   "jutalekkal_bp": -2.291,
+   "t_jutalekkal": -1.9,
+   "kockazat_bp": 28.04,
+   "szakaszok_bp": [
+    -3.01,
+    -2.33,
+    -0.11
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "fej-váll, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 1550,
+   "nyero%": 35.7,
+   "brutto_bp": -0.198,
+   "t_brutto": -0.3,
+   "netto_bp": -0.955,
+   "jutalekkal_bp": -0.955,
+   "t_jutalekkal": -1.6,
+   "kockazat_bp": 14.71,
+   "szakaszok_bp": [
+    -0.5,
+    -2.28,
+    -1.02
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 14502,
+   "nyero%": 32.6,
+   "brutto_bp": 0.071,
+   "t_brutto": 0.4,
+   "netto_bp": -0.684,
+   "jutalekkal_bp": -1.146,
+   "t_jutalekkal": -6.3,
+   "kockazat_bp": 7.99,
+   "szakaszok_bp": [
+    -1.39,
+    -0.94,
+    -0.61
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 8778,
+   "nyero%": 31.8,
+   "brutto_bp": 0.028,
+   "t_brutto": 0.3,
+   "netto_bp": -0.403,
+   "jutalekkal_bp": -1.003,
+   "t_jutalekkal": -11.1,
+   "kockazat_bp": 3.65,
+   "szakaszok_bp": [
+    -1.04,
+    -1.11,
+    -0.78
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 2382,
+   "nyero%": 34.4,
+   "brutto_bp": 0.506,
+   "t_brutto": 0.6,
+   "netto_bp": -1.473,
+   "jutalekkal_bp": -2.073,
+   "t_jutalekkal": -2.4,
+   "kockazat_bp": 20.58,
+   "szakaszok_bp": [
+    -2.49,
+    -2.09,
+    -0.77
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három emelkedő hullám, beszállás a visszahúzódásban",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 3342,
+   "nyero%": 33.5,
+   "brutto_bp": -0.126,
+   "t_brutto": -0.3,
+   "netto_bp": -0.863,
+   "jutalekkal_bp": -0.863,
+   "t_jutalekkal": -2.2,
+   "kockazat_bp": 10.44,
+   "szakaszok_bp": [
+    -1.52,
+    0.24,
+    -0.04
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 12409,
+   "nyero%": 32.7,
+   "brutto_bp": 0.051,
+   "t_brutto": 0.3,
+   "netto_bp": -0.721,
+   "jutalekkal_bp": -1.184,
+   "t_jutalekkal": -7.2,
+   "kockazat_bp": 7.85,
+   "szakaszok_bp": [
+    -1.28,
+    -0.77,
+    -1.29
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 7596,
+   "nyero%": 31.6,
+   "brutto_bp": -0.019,
+   "t_brutto": -0.2,
+   "netto_bp": -0.482,
+   "jutalekkal_bp": -1.082,
+   "t_jutalekkal": -12.6,
+   "kockazat_bp": 3.63,
+   "szakaszok_bp": [
+    -1.03,
+    -0.88,
+    -1.42
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 1980,
+   "nyero%": 33.8,
+   "brutto_bp": -0.052,
+   "t_brutto": -0.1,
+   "netto_bp": -2.035,
+   "jutalekkal_bp": -2.635,
+   "t_jutalekkal": -3.3,
+   "kockazat_bp": 20.25,
+   "szakaszok_bp": [
+    -3.53,
+    -0.39,
+    -1.94
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "három gyengülő lökés, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 2833,
+   "nyero%": 34.7,
+   "brutto_bp": 0.31,
+   "t_brutto": 1.0,
+   "netto_bp": -0.442,
+   "jutalekkal_bp": -0.442,
+   "t_jutalekkal": -1.4,
+   "kockazat_bp": 10.52,
+   "szakaszok_bp": [
+    -0.34,
+    -0.73,
+    -0.49
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 5154,
+   "nyero%": 34.9,
+   "brutto_bp": 0.435,
+   "t_brutto": 1.1,
+   "netto_bp": -0.294,
+   "jutalekkal_bp": -0.756,
+   "t_jutalekkal": -1.9,
+   "kockazat_bp": 10.16,
+   "szakaszok_bp": [
+    -1.26,
+    -0.96,
+    0.93
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 3149,
+   "nyero%": 33.2,
+   "brutto_bp": -0.014,
+   "t_brutto": -0.1,
+   "netto_bp": -0.403,
+   "jutalekkal_bp": -1.003,
+   "t_jutalekkal": -6.0,
+   "kockazat_bp": 4.69,
+   "szakaszok_bp": [
+    -0.81,
+    -1.57,
+    -1.02
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 827,
+   "nyero%": 35.7,
+   "brutto_bp": 0.375,
+   "t_brutto": 0.2,
+   "netto_bp": -1.609,
+   "jutalekkal_bp": -2.209,
+   "t_jutalekkal": -1.3,
+   "kockazat_bp": 25.61,
+   "szakaszok_bp": [
+    -4.12,
+    -1.71,
+    3.1
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "zászló nagy lökés után, kitöréskor",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 1178,
+   "nyero%": 38.9,
+   "brutto_bp": 1.68,
+   "t_brutto": 2.1,
+   "netto_bp": 0.923,
+   "jutalekkal_bp": 0.923,
+   "t_jutalekkal": 1.2,
+   "kockazat_bp": 13.94,
+   "szakaszok_bp": [
+    -0.46,
+    1.42,
+    4.61
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "mind",
+   "kotes": 4661,
+   "nyero%": 33.1,
+   "brutto_bp": -0.059,
+   "t_brutto": -0.2,
+   "netto_bp": -0.771,
+   "jutalekkal_bp": -1.232,
+   "t_jutalekkal": -4.9,
+   "kockazat_bp": 8.13,
+   "szakaszok_bp": [
+    -1.09,
+    -0.97,
+    -1.88
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "deviza",
+   "kotes": 2858,
+   "nyero%": 32.4,
+   "brutto_bp": 0.065,
+   "t_brutto": 0.5,
+   "netto_bp": -0.34,
+   "jutalekkal_bp": -0.94,
+   "t_jutalekkal": -7.1,
+   "kockazat_bp": 3.93,
+   "szakaszok_bp": [
+    -0.77,
+    -1.0,
+    -1.39
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "nemesfem",
+   "kotes": 726,
+   "nyero%": 33.7,
+   "brutto_bp": -0.889,
+   "t_brutto": -0.7,
+   "netto_bp": -2.748,
+   "jutalekkal_bp": -3.348,
+   "t_jutalekkal": -2.7,
+   "kockazat_bp": 20.59,
+   "szakaszok_bp": [
+    -3.68,
+    -1.86,
+    -3.57
+   ],
+   "nyertes": false
+  },
+  {
+   "minta": "öt hullám vége, fordulóra",
+   "meret": "nagyobb (több perc)",
+   "cel": 2.0,
+   "csoport": "index",
+   "kotes": 1077,
+   "nyero%": 34.5,
+   "brutto_bp": 0.17,
+   "t_brutto": 0.3,
+   "netto_bp": -0.581,
+   "jutalekkal_bp": -0.581,
+   "t_jutalekkal": -1.1,
+   "kockazat_bp": 10.86,
+   "szakaszok_bp": [
+    -0.19,
+    -0.25,
+    -2.07
+   ],
+   "nyertes": false
+  }
+ ],
+ "alakok": [
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "kicsi/kicsi/teljes",
+   "esetek": 1217,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.7,
+   "talalat_utolso40%": 50.2,
+   "brutto_bp": 0.063,
+   "koltseg_bp": 1.09,
+   "t": 0.2,
+   "t_netto": -3.5
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "kicsi/közepes/közepes",
+   "esetek": 1410,
+   "irany": "folytatás",
+   "talalat_elso60%": 50.1,
+   "talalat_utolso40%": 52.9,
+   "brutto_bp": 0.556,
+   "koltseg_bp": 1.25,
+   "t": 2.2,
+   "t_netto": -2.6
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "kicsi/közepes/teljes",
+   "esetek": 9516,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.3,
+   "talalat_utolso40%": 49.5,
+   "brutto_bp": -0.02,
+   "koltseg_bp": 1.09,
+   "t": -0.2,
+   "t_netto": -9.3
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "kicsi/teljes/kicsi",
+   "esetek": 12512,
+   "irany": "fordulat",
+   "talalat_elso60%": 52.2,
+   "talalat_utolso40%": 50.0,
+   "brutto_bp": -0.115,
+   "koltseg_bp": 1.04,
+   "t": -1.1,
+   "t_netto": -10.1
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "kicsi/teljes/közepes",
+   "esetek": 28123,
+   "irany": "fordulat",
+   "talalat_elso60%": 52.1,
+   "talalat_utolso40%": 50.1,
+   "brutto_bp": -0.027,
+   "koltseg_bp": 1.06,
+   "t": -0.5,
+   "t_netto": -15.9
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "kicsi/teljes/teljes",
+   "esetek": 29861,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.3,
+   "talalat_utolso40%": 51.0,
+   "brutto_bp": 0.012,
+   "koltseg_bp": 1.07,
+   "t": 0.2,
+   "t_netto": -14.1
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "közepes/kicsi/közepes",
+   "esetek": 2157,
+   "irany": "folytatás",
+   "talalat_elso60%": 48.9,
+   "talalat_utolso40%": 47.2,
+   "brutto_bp": -0.295,
+   "koltseg_bp": 1.1,
+   "t": -1.7,
+   "t_netto": -7.1
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "közepes/kicsi/teljes",
+   "esetek": 19161,
+   "irany": "fordulat",
+   "talalat_elso60%": 50.6,
+   "talalat_utolso40%": 48.9,
+   "brutto_bp": -0.057,
+   "koltseg_bp": 1.04,
+   "t": -0.8,
+   "t_netto": -14.2
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "közepes/közepes/kicsi",
+   "esetek": 4723,
+   "irany": "fordulat",
+   "talalat_elso60%": 53.0,
+   "talalat_utolso40%": 48.6,
+   "brutto_bp": -0.185,
+   "koltseg_bp": 1.09,
+   "t": -1.4,
+   "t_netto": -8.9
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "közepes/közepes/közepes",
+   "esetek": 19035,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.6,
+   "talalat_utolso40%": 50.1,
+   "brutto_bp": -0.059,
+   "koltseg_bp": 1.14,
+   "t": -0.9,
+   "t_netto": -16.9
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "közepes/közepes/teljes",
+   "esetek": 42363,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.6,
+   "talalat_utolso40%": 49.8,
+   "brutto_bp": -0.048,
+   "koltseg_bp": 1.12,
+   "t": -0.8,
+   "t_netto": -15.4
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "közepes/teljes/kicsi",
+   "esetek": 24273,
+   "irany": "fordulat",
+   "talalat_elso60%": 50.8,
+   "talalat_utolso40%": 51.2,
+   "brutto_bp": 0.121,
+   "koltseg_bp": 1.08,
+   "t": 2.1,
+   "t_netto": -13.0
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "közepes/teljes/közepes",
+   "esetek": 49927,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.7,
+   "talalat_utolso40%": 50.4,
+   "brutto_bp": -0.004,
+   "koltseg_bp": 1.1,
+   "t": -0.1,
+   "t_netto": -13.8
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "közepes/teljes/teljes",
+   "esetek": 34501,
+   "irany": "folytatás",
+   "talalat_elso60%": 49.3,
+   "talalat_utolso40%": 48.5,
+   "brutto_bp": -0.159,
+   "koltseg_bp": 1.12,
+   "t": -2.8,
+   "t_netto": -16.2
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "teljes/kicsi/kicsi",
+   "esetek": 1049,
+   "irany": "fordulat",
+   "talalat_elso60%": 50.2,
+   "talalat_utolso40%": 50.6,
+   "brutto_bp": -0.016,
+   "koltseg_bp": 1.08,
+   "t": -0.1,
+   "t_netto": -3.4
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "teljes/kicsi/közepes",
+   "esetek": 8883,
+   "irany": "fordulat",
+   "talalat_elso60%": 50.4,
+   "talalat_utolso40%": 50.3,
+   "brutto_bp": 0.026,
+   "koltseg_bp": 1.1,
+   "t": 0.2,
+   "t_netto": -7.8
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "teljes/kicsi/teljes",
+   "esetek": 50139,
+   "irany": "fordulat",
+   "talalat_elso60%": 49.5,
+   "talalat_utolso40%": 49.4,
+   "brutto_bp": -0.112,
+   "koltseg_bp": 1.07,
+   "t": -2.6,
+   "t_netto": -19.5
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "teljes/közepes/kicsi",
+   "esetek": 16663,
+   "irany": "fordulat",
+   "talalat_elso60%": 49.9,
+   "talalat_utolso40%": 51.3,
+   "brutto_bp": 0.107,
+   "koltseg_bp": 1.04,
+   "t": 1.8,
+   "t_netto": -13.0
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "teljes/közepes/közepes",
+   "esetek": 45687,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.0,
+   "talalat_utolso40%": 51.5,
+   "brutto_bp": 0.109,
+   "koltseg_bp": 1.11,
+   "t": 3.1,
+   "t_netto": -16.4
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "teljes/közepes/teljes",
+   "esetek": 56807,
+   "irany": "folytatás",
+   "talalat_elso60%": 50.2,
+   "talalat_utolso40%": 49.9,
+   "brutto_bp": -0.027,
+   "koltseg_bp": 1.1,
+   "t": -0.8,
+   "t_netto": -18.0
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "teljes/teljes/kicsi",
+   "esetek": 23297,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.0,
+   "talalat_utolso40%": 49.8,
+   "brutto_bp": -0.03,
+   "koltseg_bp": 1.08,
+   "t": -0.5,
+   "t_netto": -13.8
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "teljes/teljes/közepes",
+   "esetek": 41102,
+   "irany": "fordulat",
+   "talalat_elso60%": 50.3,
+   "talalat_utolso40%": 50.6,
+   "brutto_bp": 0.06,
+   "koltseg_bp": 1.11,
+   "t": 1.3,
+   "t_netto": -16.3
+  },
+  {
+   "meret": "kicsi (másodperc-perc)",
+   "alak": "teljes/teljes/teljes",
+   "esetek": 19944,
+   "irany": "fordulat",
+   "talalat_elso60%": 50.9,
+   "talalat_utolso40%": 50.1,
+   "brutto_bp": -0.006,
+   "koltseg_bp": 1.11,
+   "t": -0.1,
+   "t_netto": -14.0
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "kicsi/közepes/közepes",
+   "esetek": 308,
+   "irany": "folytatás",
+   "talalat_elso60%": 54.6,
+   "talalat_utolso40%": 51.2,
+   "brutto_bp": 0.715,
+   "koltseg_bp": 1.12,
+   "t": 0.5,
+   "t_netto": -0.3
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "kicsi/közepes/teljes",
+   "esetek": 1691,
+   "irany": "fordulat",
+   "talalat_elso60%": 52.3,
+   "talalat_utolso40%": 53.3,
+   "brutto_bp": 0.799,
+   "koltseg_bp": 1.17,
+   "t": 1.5,
+   "t_netto": -0.7
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "kicsi/teljes/kicsi",
+   "esetek": 2031,
+   "irany": "fordulat",
+   "talalat_elso60%": 50.8,
+   "talalat_utolso40%": 51.0,
+   "brutto_bp": -0.076,
+   "koltseg_bp": 1.01,
+   "t": -0.1,
+   "t_netto": -2.0
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "kicsi/teljes/közepes",
+   "esetek": 5411,
+   "irany": "folytatás",
+   "talalat_elso60%": 49.2,
+   "talalat_utolso40%": 49.0,
+   "brutto_bp": 0.001,
+   "koltseg_bp": 1.04,
+   "t": 0.0,
+   "t_netto": -3.4
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "kicsi/teljes/teljes",
+   "esetek": 5709,
+   "irany": "folytatás",
+   "talalat_elso60%": 49.3,
+   "talalat_utolso40%": 50.5,
+   "brutto_bp": 0.416,
+   "koltseg_bp": 1.11,
+   "t": 1.3,
+   "t_netto": -2.1
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "közepes/kicsi/közepes",
+   "esetek": 428,
+   "irany": "fordulat",
+   "talalat_elso60%": 56.9,
+   "talalat_utolso40%": 44.0,
+   "brutto_bp": -1.658,
+   "koltseg_bp": 1.06,
+   "t": -1.7,
+   "t_netto": -2.6
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "közepes/kicsi/teljes",
+   "esetek": 3462,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.8,
+   "talalat_utolso40%": 52.0,
+   "brutto_bp": 0.584,
+   "koltseg_bp": 1.15,
+   "t": 1.4,
+   "t_netto": -1.3
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "közepes/közepes/kicsi",
+   "esetek": 875,
+   "irany": "fordulat",
+   "talalat_elso60%": 52.3,
+   "talalat_utolso40%": 49.7,
+   "brutto_bp": -0.022,
+   "koltseg_bp": 1.16,
+   "t": -0.0,
+   "t_netto": -1.4
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "közepes/közepes/közepes",
+   "esetek": 4359,
+   "irany": "fordulat",
+   "talalat_elso60%": 53.1,
+   "talalat_utolso40%": 51.6,
+   "brutto_bp": 0.273,
+   "koltseg_bp": 1.18,
+   "t": 0.7,
+   "t_netto": -2.3
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "közepes/közepes/teljes",
+   "esetek": 9588,
+   "irany": "fordulat",
+   "talalat_elso60%": 52.0,
+   "talalat_utolso40%": 50.5,
+   "brutto_bp": -0.01,
+   "koltseg_bp": 1.13,
+   "t": -0.1,
+   "t_netto": -6.0
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "közepes/teljes/kicsi",
+   "esetek": 4825,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.4,
+   "talalat_utolso40%": 50.2,
+   "brutto_bp": 0.347,
+   "koltseg_bp": 1.08,
+   "t": 1.0,
+   "t_netto": -2.1
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "közepes/teljes/közepes",
+   "esetek": 11718,
+   "irany": "folytatás",
+   "talalat_elso60%": 48.6,
+   "talalat_utolso40%": 48.9,
+   "brutto_bp": -0.056,
+   "koltseg_bp": 1.17,
+   "t": -0.2,
+   "t_netto": -4.8
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "közepes/teljes/teljes",
+   "esetek": 8109,
+   "irany": "fordulat",
+   "talalat_elso60%": 52.1,
+   "talalat_utolso40%": 49.6,
+   "brutto_bp": -0.39,
+   "koltseg_bp": 1.16,
+   "t": -1.2,
+   "t_netto": -4.6
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "teljes/kicsi/közepes",
+   "esetek": 1616,
+   "irany": "fordulat",
+   "talalat_elso60%": 52.4,
+   "talalat_utolso40%": 46.6,
+   "brutto_bp": -1.011,
+   "koltseg_bp": 1.18,
+   "t": -2.2,
+   "t_netto": -4.6
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "teljes/kicsi/teljes",
+   "esetek": 9526,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.0,
+   "talalat_utolso40%": 49.7,
+   "brutto_bp": -0.116,
+   "koltseg_bp": 1.08,
+   "t": -0.4,
+   "t_netto": -4.6
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "teljes/közepes/kicsi",
+   "esetek": 3019,
+   "irany": "fordulat",
+   "talalat_elso60%": 52.2,
+   "talalat_utolso40%": 46.2,
+   "brutto_bp": -0.626,
+   "koltseg_bp": 1.24,
+   "t": -1.7,
+   "t_netto": -4.8
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "teljes/közepes/közepes",
+   "esetek": 10220,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.6,
+   "talalat_utolso40%": 49.4,
+   "brutto_bp": -0.28,
+   "koltseg_bp": 1.14,
+   "t": -1.2,
+   "t_netto": -5.9
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "teljes/közepes/teljes",
+   "esetek": 13381,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.3,
+   "talalat_utolso40%": 50.3,
+   "brutto_bp": 0.225,
+   "koltseg_bp": 1.13,
+   "t": 1.0,
+   "t_netto": -4.4
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "teljes/teljes/kicsi",
+   "esetek": 4458,
+   "irany": "folytatás",
+   "talalat_elso60%": 49.8,
+   "talalat_utolso40%": 48.6,
+   "brutto_bp": -0.168,
+   "koltseg_bp": 1.14,
+   "t": -0.5,
+   "t_netto": -4.0
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "teljes/teljes/közepes",
+   "esetek": 9430,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.3,
+   "talalat_utolso40%": 49.9,
+   "brutto_bp": 0.023,
+   "koltseg_bp": 1.18,
+   "t": 0.1,
+   "t_netto": -4.2
+  },
+  {
+   "meret": "nagyobb (több perc)",
+   "alak": "teljes/teljes/teljes",
+   "esetek": 4613,
+   "irany": "fordulat",
+   "talalat_elso60%": 51.3,
+   "talalat_utolso40%": 52.0,
+   "brutto_bp": 1.144,
+   "koltseg_bp": 1.19,
+   "t": 4.3,
+   "t_netto": -0.2
+  }
+ ]
+}
