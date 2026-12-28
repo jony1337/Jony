@@ -230,7 +230,7 @@ def load(folder: Path, tf: str) -> tuple[list[Bars], list[str]]:
             continue
         t, o, h, l, c, spread = (x[a:] for x in (t, o, h, l, c, spread))
         floor = np.full(len(c), FLOOR_BP[cls] / 1e4)
-        if tf == "H1":
+        if tf != "D1":
             # napváltás körül (23-02 óra) a valódi spread kitágul, a gyertya viszont bid ár és a legkisebb spreadet
             # tárolja: e nélkül a hajnali long minden devizapárban ál-nyereséget mutat, az ellentétes párokban is
             floor[np.isin(t % DAY // 3600, (23, 0, 1))] *= ROLLOVER_X
