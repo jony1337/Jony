@@ -1,0 +1,11 @@
+Lezárt napok: 0, még nyitott jelzés: 8
+
+változat | kötés | jó irány | nettó átlag bp | t (naponként)
+hír + ár | 0
+csak ár | 0
+20 napos trend | 0
+
+A nap legerősebb hír + ár jelzése, megállás +25 $ / −30 $, 584 $-os számla:
+1:5 | 0 nap
+1:10 | 0 nap
+1:100 | 0 nap
