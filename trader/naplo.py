@@ -251,6 +251,9 @@ def main() -> None:
         LOG.with_name("napiszabaly.txt").write_text(txt + "\n", encoding="utf-8")
         return
     s = {m: summary(bars(m, now // DAY - 22, now // DAY - 1)) for m in MARKETS}
+    stale = [m for m, v in s.items() if v["eddig"] < now // DAY * DAY]
+    if stale:
+        raise SystemExit(f"nem friss az adat ({', '.join(stale)}), ma nem születhet jelzés")
     if cmd == "arak":
         for m, v in s.items():
             print(f"{m:7s} {v['ar']:>10.5g} ({iso(v['eddig'])} UTC) | 1 nap {v['1nap']:+.2f}% | 5 nap {v['5nap']:+.2f}% | 20 nap {v['20nap']:+.2f}% | "
