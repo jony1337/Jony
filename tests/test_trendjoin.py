@@ -19,9 +19,11 @@ def gappy(seed, trend=0.0):
 
 
 def test_veletlen_aron_nulla_koruli_es_valodi_hatast_megtalal():
-    a = np.array([t for i in range(12) for t in tj.trades(gappy(i))])
+    a = np.array([t for i in range(12) for t in tj.trades(gappy(i)) if t[1] == t[1]])
     assert len(a) > 300 and abs(a[:, 1].mean() / a[:, 1].std() * len(a) ** 0.5) < 3
-    b = np.array([t for i in range(12) for t in tj.trades(gappy(i, 0.03))])
+    c = np.array([t[2] for i in range(12) for t in tj.trades(gappy(i))])      # minden jelölt nap, belépés nélküliek is
+    assert len(c) > len(a) and abs(c.mean() / c.std() * len(c) ** 0.5) < 3
+    b = np.array([t for i in range(12) for t in tj.trades(gappy(i, 0.03)) if t[1] == t[1]])
     assert b[:, 1].mean() / b[:, 1].std() * len(b) ** 0.5 > 4
 
 

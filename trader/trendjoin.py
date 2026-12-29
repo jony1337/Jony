@@ -63,7 +63,7 @@ def one_day(o, h, l, c, e21, floor: float) -> float | None:
 
 
 def trades(g: dict, video: bool = False) -> list[tuple[int, float, float]]:
-    """(nap, hozam, hozam ha 10:00-kor vesszük és 15:50-ig tartjuk), költség nélkül."""
+    """Minden jelölt nap: (nap, a szabály hozama vagy nan, ha nem volt belépés, a 10:00–15:50 tartás hozama), költség nélkül."""
     o, h, l, c, v = (g[k] for k in "ohlcv")
     close = np.array([r[np.isfinite(r)][-1] for r in c])
     top = np.nanmax(h, 1)
@@ -78,8 +78,8 @@ def trades(g: dict, video: bool = False) -> list[tuple[int, float, float]]:
         if (close[i - 1] <= close[i - 200:i].mean()) if video else not rel[i] > 1.5:
             continue
         r = one_day(o[i], h[i], l[i], c[i], e[i], top[i - 1])
-        if r is not None and np.isfinite(o[i, FROM]):
-            out.append((int(g["day"][i]), r, c[i, :FLAT][np.isfinite(c[i, :FLAT])][-1] / o[i, FROM] - 1))
+        if np.isfinite(o[i, FROM]):
+            out.append((int(g["day"][i]), np.nan if r is None else r, c[i, :FLAT][np.isfinite(c[i, :FLAT])][-1] / o[i, FROM] - 1))
     return out
 
 
@@ -104,7 +104,7 @@ def run(data: dict[str, dict]) -> tuple[str, dict]:
                 m = (a[:, 0] >= p) & (a[:, 0] < q)
                 for k, col in (("szabály", 1), ("sima vétel 10:00-kor", 2)):
                     key = f"{name} | {bp} bp | {span} | {k}"
-                    js[key] = row(a[m, 0].astype(int), a[m, col] - bp / 1e4)
+                    js[key] = row(a[m & np.isfinite(a[:, col]), 0].astype(int), a[m & np.isfinite(a[:, col]), col] - bp / 1e4)
                     L.append(f"{key} | {js[key]}")
     return "\n".join(L), js
 
