@@ -1,0 +1,57 @@
+Binance spot napi adat, 0,1% költség oldalanként, vétel/zárás a napi záró és az N napos átlag szerint. x: végösszeg szorzója, DD: legnagyobb visszaesés, Sh: Sharpe
+10 |     4.0x évi    17% DD  71% Sh 0.59 |2022-től     0.9x évi    -3% DD  55% Sh 0.07 | kötés 291
+20 |     6.8x évi    24% DD  67% Sh 0.73 |2022-től     1.3x évi     5% DD  49% Sh 0.32 | kötés 187
+30 |     9.4x évi    29% DD  51% Sh 0.82 |2022-től     1.4x évi     7% DD  45% Sh 0.37 | kötés 146
+40 |    32.1x évi    48% DD  50% Sh 1.15 |2022-től     2.8x évi    23% DD  47% Sh 0.80 | kötés 112
+50 |    24.6x évi    44% DD  58% Sh 1.08 |2022-től     2.6x évi    21% DD  51% Sh 0.74 | kötés 89
+60 |    24.6x évi    44% DD  61% Sh 1.07 |2022-től     2.3x évi    18% DD  49% Sh 0.68 | kötés 75
+75 |    16.5x évi    37% DD  57% Sh 0.96 |2022-től     2.2x évi    17% DD  45% Sh 0.65 | kötés 74
+100 |    20.4x évi    41% DD  38% Sh 1.02 |2022-től     2.5x évi    20% DD  36% Sh 0.74 | kötés 59
+150 |    19.3x évi    40% DD  45% Sh 1.01 |2022-től     3.0x évi    25% DD  26% Sh 0.85 | kötés 37
+200 |     6.7x évi    24% DD  64% Sh 0.72 |2022-től     3.0x évi    25% DD  32% Sh 0.83 | kötés 33
+tartás     4.3x évi    18% DD  77% Sh 0.58 |2022-től     1.1x évi     1% DD  67% Sh 0.28
+2018 SMA50    -43%  tartás    -73%
+2019 SMA50     82%  tartás     94%
+2020 SMA50    314%  tartás    302%
+2021 SMA50    127%  tartás     60%
+2022 SMA50    -50%  tartás    -64%
+2023 SMA50    140%  tartás    156%
+2024 SMA50     78%  tartás    121%
+2025 SMA50      4%  tartás     -6%
+2026 SMA50     15%  tartás    -44%
+nyerő kötés 0.23595505617977527 89 5 legjobb nélkül szorzó 0.923085753824782
+BTCUSDT SMA50    79.8x évi    61% DD  64% Sh 1.27 | tartás    11.4x évi    30% DD  83% Sh 0.73
+ETHUSDT SMA50    60.7x évi    56% DD  64% Sh 1.05 | tartás     5.3x évi    20% DD  94% Sh 0.64
+BNBUSDT SMA50   296.3x évi    88% DD  70% Sh 1.20 | tartás    71.6x évi    61% DD  80% Sh 0.96
+LTCUSDT SMA50     0.5x évi    -7% DD  94% Sh 0.19 | tartás     0.2x évi   -15% DD  92% Sh 0.27
+XRPUSDT SMA50     3.1x évi    14% DD  81% Sh 0.52 | tartás     1.6x évi     6% DD  83% Sh 0.53
+ADAUSDT SMA50    15.8x évi    38% DD  76% Sh 0.81 | tartás     0.6x évi    -6% DD  96% Sh 0.42
+TRXUSDT SMA50     4.1x évi    19% DD  80% Sh 0.56 | tartás     7.8x évi    28% DD  78% Sh 0.70
+EOSUSDT SMA50     0.4x évi   -13% DD  86% Sh 0.19 | tartás     0.1x évi   -29% DD  97% Sh 0.20
+NEOUSDT SMA50     2.0x évi     8% DD  83% Sh 0.46 | tartás     0.0x évi   -38% DD  99% Sh 0.06
+XLMUSDT SMA50     2.0x évi     9% DD  73% Sh 0.46 | tartás     0.4x évi   -11% DD  90% Sh 0.36
+ETCUSDT SMA50     3.2x évi    15% DD  87% Sh 0.53 | tartás     0.3x évi   -14% DD  97% Sh 0.34
+LINKUSDT SMA50    16.2x évi    43% DD  87% Sh 0.84 | tartás    17.7x évi    44% DD  90% Sh 0.87
+DOGEUSDT SMA50   130.4x évi    94% DD  85% Sh 0.81 | tartás    17.8x évi    48% DD  94% Sh 0.72
+ZECUSDT SMA50    37.4x évi    61% DD  84% Sh 0.97 | tartás    14.5x évi    42% DD  94% Sh 0.87
+DASHUSDT SMA50     1.4x évi     5% DD  83% Sh 0.43 | tartás     0.2x évi   -19% DD  96% Sh 0.33
+
+Áttétel (584 $, 10%/év finanszírozás a kölcsönzött részre, napi mélyponton likvidálás):
+20 időzítés t 1.11 2022-től 0.29 piacon 0.51
+30 időzítés t 1.48 2022-től 0.44 piacon 0.51
+50 időzítés t 2.51 2022-től 1.48 piacon 0.52
+100 időzítés t 2.29 2022-től 1.45 piacon 0.52
+200 időzítés t 1.11 2022-től 1.75 piacon 0.52
+15 kriptó kosár    21.8x évi    43% DD  59% Sh 0.99 | tartás     3.6x évi    16% DD  83% Sh 0.58 időzítés t 2.35
+2022-től     1.7x évi    11% DD  43% Sh 0.46 | tartás     0.8x évi    -4% DD  63% Sh 0.25 időzítés t 0.76
+2018-04-01 1:1 vége 16723$ évi 47% DD 58% 
+2018-04-01 1:2 vége 67060$ évi 72% DD 84% 
+2018-04-01 1:3 vége 57653$ évi 69% DD 95% 
+2018-04-01 1:5 vége 0$ évi -95% DD 98% 2019-01-10
+2018-04-01 1:10 vége 0$ évi -95% DD 98% 2018-07-31
+2022-01-01 1:1 vége 1491$ évi 21% DD 51% 
+2022-01-01 1:2 vége 1748$ évi 25% DD 78% 
+2022-01-01 1:3 vége 1202$ évi 16% DD 91% 
+2022-01-01 1:5 vége 0$ évi -100% DD 98% 2022-09-13
+2022-01-01 1:10 vége 0$ évi -100% DD 97% 2022-03-04
+1 éves ablakok SMA50: medián 1.4909813095334716 veszteséges 0.18907563025210083
