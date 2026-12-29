@@ -1,0 +1,770 @@
+{
+ "minden piac | 20 nap": {
+  "piacok": 139,
+  "szabaly": {
+   "evi%": 1.8,
+   "visszaeses%": 23,
+   "sharpe": 0.37
+  },
+  "tartas": {
+   "evi%": 9.0,
+   "visszaeses%": 32,
+   "sharpe": 1.03
+  },
+  "idozites_ev%": -3.4,
+  "idozites_t": -5.0,
+  "jobb_sharpe_piacok%": 7
+ },
+ "minden piac | 30 nap": {
+  "piacok": 139,
+  "szabaly": {
+   "evi%": 1.9,
+   "visszaeses%": 20,
+   "sharpe": 0.41
+  },
+  "tartas": {
+   "evi%": 9.0,
+   "visszaeses%": 32,
+   "sharpe": 1.03
+  },
+  "idozites_ev%": -3.3,
+  "idozites_t": -4.7,
+  "jobb_sharpe_piacok%": 8
+ },
+ "minden piac | 40 nap": {
+  "piacok": 139,
+  "szabaly": {
+   "evi%": 2.1,
+   "visszaeses%": 21,
+   "sharpe": 0.47
+  },
+  "tartas": {
+   "evi%": 9.0,
+   "visszaeses%": 32,
+   "sharpe": 1.03
+  },
+  "idozites_ev%": -3.0,
+  "idozites_t": -4.4,
+  "jobb_sharpe_piacok%": 11
+ },
+ "minden piac | 50 nap": {
+  "piacok": 139,
+  "szabaly": {
+   "evi%": 2.3,
+   "visszaeses%": 20,
+   "sharpe": 0.51
+  },
+  "tartas": {
+   "evi%": 9.1,
+   "visszaeses%": 32,
+   "sharpe": 1.04
+  },
+  "idozites_ev%": -2.9,
+  "idozites_t": -4.1,
+  "jobb_sharpe_piacok%": 10
+ },
+ "minden piac | 60 nap": {
+  "piacok": 139,
+  "szabaly": {
+   "evi%": 2.5,
+   "visszaeses%": 19,
+   "sharpe": 0.55
+  },
+  "tartas": {
+   "evi%": 8.9,
+   "visszaeses%": 32,
+   "sharpe": 1.02
+  },
+  "idozites_ev%": -2.6,
+  "idozites_t": -3.6,
+  "jobb_sharpe_piacok%": 11
+ },
+ "minden piac | 75 nap": {
+  "piacok": 139,
+  "szabaly": {
+   "evi%": 2.7,
+   "visszaeses%": 18,
+   "sharpe": 0.59
+  },
+  "tartas": {
+   "evi%": 8.9,
+   "visszaeses%": 32,
+   "sharpe": 1.03
+  },
+  "idozites_ev%": -2.3,
+  "idozites_t": -3.3,
+  "jobb_sharpe_piacok%": 5
+ },
+ "minden piac | 100 nap": {
+  "piacok": 139,
+  "szabaly": {
+   "evi%": 2.9,
+   "visszaeses%": 15,
+   "sharpe": 0.65
+  },
+  "tartas": {
+   "evi%": 8.9,
+   "visszaeses%": 32,
+   "sharpe": 1.03
+  },
+  "idozites_ev%": -2.2,
+  "idozites_t": -3.1,
+  "jobb_sharpe_piacok%": 11
+ },
+ "minden piac | 200 nap": {
+  "piacok": 139,
+  "szabaly": {
+   "evi%": 3.5,
+   "visszaeses%": 15,
+   "sharpe": 0.74
+  },
+  "tartas": {
+   "evi%": 8.7,
+   "visszaeses%": 32,
+   "sharpe": 1.0
+  },
+  "idozites_ev%": -1.5,
+  "idozites_t": -2.1,
+  "jobb_sharpe_piacok%": 17
+ },
+ "deviza-egzotikus | 20 nap": {
+  "piacok": 55,
+  "szabaly": {
+   "evi%": -2.1,
+   "visszaeses%": 65,
+   "sharpe": -0.2
+  },
+  "tartas": {
+   "evi%": 5.6,
+   "visszaeses%": 44,
+   "sharpe": 0.56
+  },
+  "idozites_ev%": -4.9,
+  "idozites_t": -5.0,
+  "jobb_sharpe_piacok%": 0
+ },
+ "deviza-egzotikus | 30 nap": {
+  "piacok": 55,
+  "szabaly": {
+   "evi%": -1.8,
+   "visszaeses%": 51,
+   "sharpe": -0.21
+  },
+  "tartas": {
+   "evi%": 5.5,
+   "visszaeses%": 44,
+   "sharpe": 0.56
+  },
+  "idozites_ev%": -4.6,
+  "idozites_t": -4.8,
+  "jobb_sharpe_piacok%": 5
+ },
+ "deviza-egzotikus | 40 nap": {
+  "piacok": 55,
+  "szabaly": {
+   "evi%": -1.6,
+   "visszaeses%": 45,
+   "sharpe": -0.22
+  },
+  "tartas": {
+   "evi%": 5.4,
+   "visszaeses%": 44,
+   "sharpe": 0.55
+  },
+  "idozites_ev%": -4.4,
+  "idozites_t": -4.6,
+  "jobb_sharpe_piacok%": 7
+ },
+ "deviza-egzotikus | 50 nap": {
+  "piacok": 55,
+  "szabaly": {
+   "evi%": -1.4,
+   "visszaeses%": 51,
+   "sharpe": -0.19
+  },
+  "tartas": {
+   "evi%": 5.4,
+   "visszaeses%": 45,
+   "sharpe": 0.55
+  },
+  "idozites_ev%": -4.3,
+  "idozites_t": -4.4,
+  "jobb_sharpe_piacok%": 5
+ },
+ "deviza-egzotikus | 60 nap": {
+  "piacok": 55,
+  "szabaly": {
+   "evi%": -1.0,
+   "visszaeses%": 45,
+   "sharpe": -0.13
+  },
+  "tartas": {
+   "evi%": 5.4,
+   "visszaeses%": 45,
+   "sharpe": 0.54
+  },
+  "idozites_ev%": -3.8,
+  "idozites_t": -4.0,
+  "jobb_sharpe_piacok%": 9
+ },
+ "deviza-egzotikus | 75 nap": {
+  "piacok": 55,
+  "szabaly": {
+   "evi%": -0.9,
+   "visszaeses%": 47,
+   "sharpe": -0.11
+  },
+  "tartas": {
+   "evi%": 5.5,
+   "visszaeses%": 45,
+   "sharpe": 0.55
+  },
+  "idozites_ev%": -3.6,
+  "idozites_t": -3.9,
+  "jobb_sharpe_piacok%": 4
+ },
+ "deviza-egzotikus | 100 nap": {
+  "piacok": 55,
+  "szabaly": {
+   "evi%": -1.0,
+   "visszaeses%": 39,
+   "sharpe": -0.16
+  },
+  "tartas": {
+   "evi%": 5.5,
+   "visszaeses%": 46,
+   "sharpe": 0.55
+  },
+  "idozites_ev%": -3.7,
+  "idozites_t": -4.1,
+  "jobb_sharpe_piacok%": 7
+ },
+ "deviza-egzotikus | 200 nap": {
+  "piacok": 55,
+  "szabaly": {
+   "evi%": 0.1,
+   "visszaeses%": 33,
+   "sharpe": 0.04
+  },
+  "tartas": {
+   "evi%": 5.3,
+   "visszaeses%": 49,
+   "sharpe": 0.53
+  },
+  "idozites_ev%": -2.3,
+  "idozites_t": -2.8,
+  "jobb_sharpe_piacok%": 11
+ },
+ "deviza-fo | 20 nap": {
+  "piacok": 28,
+  "szabaly": {
+   "evi%": -1.2,
+   "visszaeses%": 36,
+   "sharpe": -0.41
+  },
+  "tartas": {
+   "evi%": 0.2,
+   "visszaeses%": 20,
+   "sharpe": 0.08
+  },
+  "idozites_ev%": -1.4,
+  "idozites_t": -3.0,
+  "jobb_sharpe_piacok%": 14
+ },
+ "deviza-fo | 30 nap": {
+  "piacok": 28,
+  "szabaly": {
+   "evi%": -1.0,
+   "visszaeses%": 32,
+   "sharpe": -0.35
+  },
+  "tartas": {
+   "evi%": 0.2,
+   "visszaeses%": 20,
+   "sharpe": 0.07
+  },
+  "idozites_ev%": -1.2,
+  "idozites_t": -2.6,
+  "jobb_sharpe_piacok%": 18
+ },
+ "deviza-fo | 40 nap": {
+  "piacok": 28,
+  "szabaly": {
+   "evi%": -0.8,
+   "visszaeses%": 29,
+   "sharpe": -0.28
+  },
+  "tartas": {
+   "evi%": 0.3,
+   "visszaeses%": 20,
+   "sharpe": 0.08
+  },
+  "idozites_ev%": -1.0,
+  "idozites_t": -2.2,
+  "jobb_sharpe_piacok%": 14
+ },
+ "deviza-fo | 50 nap": {
+  "piacok": 28,
+  "szabaly": {
+   "evi%": -1.0,
+   "visszaeses%": 31,
+   "sharpe": -0.33
+  },
+  "tartas": {
+   "evi%": 0.2,
+   "visszaeses%": 19,
+   "sharpe": 0.08
+  },
+  "idozites_ev%": -1.2,
+  "idozites_t": -2.5,
+  "jobb_sharpe_piacok%": 14
+ },
+ "deviza-fo | 60 nap": {
+  "piacok": 28,
+  "szabaly": {
+   "evi%": -1.0,
+   "visszaeses%": 31,
+   "sharpe": -0.33
+  },
+  "tartas": {
+   "evi%": 0.1,
+   "visszaeses%": 20,
+   "sharpe": 0.05
+  },
+  "idozites_ev%": -1.1,
+  "idozites_t": -2.4,
+  "jobb_sharpe_piacok%": 7
+ },
+ "deviza-fo | 75 nap": {
+  "piacok": 28,
+  "szabaly": {
+   "evi%": -0.9,
+   "visszaeses%": 28,
+   "sharpe": -0.29
+  },
+  "tartas": {
+   "evi%": 0.1,
+   "visszaeses%": 21,
+   "sharpe": 0.04
+  },
+  "idozites_ev%": -1.0,
+  "idozites_t": -2.1,
+  "jobb_sharpe_piacok%": 7
+ },
+ "deviza-fo | 100 nap": {
+  "piacok": 28,
+  "szabaly": {
+   "evi%": -0.6,
+   "visszaeses%": 23,
+   "sharpe": -0.21
+  },
+  "tartas": {
+   "evi%": 0.1,
+   "visszaeses%": 20,
+   "sharpe": 0.05
+  },
+  "idozites_ev%": -0.8,
+  "idozites_t": -1.6,
+  "jobb_sharpe_piacok%": 21
+ },
+ "deviza-fo | 200 nap": {
+  "piacok": 28,
+  "szabaly": {
+   "evi%": -0.6,
+   "visszaeses%": 21,
+   "sharpe": -0.18
+  },
+  "tartas": {
+   "evi%": 0.0,
+   "visszaeses%": 19,
+   "sharpe": 0.03
+  },
+  "idozites_ev%": -0.7,
+  "idozites_t": -1.4,
+  "jobb_sharpe_piacok%": 14
+ },
+ "index | 20 nap": {
+  "piacok": 19,
+  "szabaly": {
+   "evi%": 2.9,
+   "visszaeses%": 18,
+   "sharpe": 0.36
+  },
+  "tartas": {
+   "evi%": 6.4,
+   "visszaeses%": 34,
+   "sharpe": 0.46
+  },
+  "idozites_ev%": -1.7,
+  "idozites_t": -0.9,
+  "jobb_sharpe_piacok%": 16
+ },
+ "index | 30 nap": {
+  "piacok": 19,
+  "szabaly": {
+   "evi%": 1.6,
+   "visszaeses%": 18,
+   "sharpe": 0.23
+  },
+  "tartas": {
+   "evi%": 5.6,
+   "visszaeses%": 34,
+   "sharpe": 0.42
+  },
+  "idozites_ev%": -2.7,
+  "idozites_t": -1.4,
+  "jobb_sharpe_piacok%": 5
+ },
+ "index | 40 nap": {
+  "piacok": 19,
+  "szabaly": {
+   "evi%": 1.3,
+   "visszaeses%": 18,
+   "sharpe": 0.19
+  },
+  "tartas": {
+   "evi%": 5.3,
+   "visszaeses%": 34,
+   "sharpe": 0.4
+  },
+  "idozites_ev%": -3.0,
+  "idozites_t": -1.5,
+  "jobb_sharpe_piacok%": 16
+ },
+ "index | 50 nap": {
+  "piacok": 19,
+  "szabaly": {
+   "evi%": 0.3,
+   "visszaeses%": 24,
+   "sharpe": 0.08
+  },
+  "tartas": {
+   "evi%": 5.0,
+   "visszaeses%": 34,
+   "sharpe": 0.39
+  },
+  "idozites_ev%": -3.8,
+  "idozites_t": -2.0,
+  "jobb_sharpe_piacok%": 0
+ },
+ "index | 60 nap": {
+  "piacok": 19,
+  "szabaly": {
+   "evi%": 1.4,
+   "visszaeses%": 19,
+   "sharpe": 0.21
+  },
+  "tartas": {
+   "evi%": 5.8,
+   "visszaeses%": 34,
+   "sharpe": 0.43
+  },
+  "idozites_ev%": -3.2,
+  "idozites_t": -1.7,
+  "jobb_sharpe_piacok%": 5
+ },
+ "index | 75 nap": {
+  "piacok": 19,
+  "szabaly": {
+   "evi%": 0.8,
+   "visszaeses%": 18,
+   "sharpe": 0.13
+  },
+  "tartas": {
+   "evi%": 5.5,
+   "visszaeses%": 34,
+   "sharpe": 0.42
+  },
+  "idozites_ev%": -3.7,
+  "idozites_t": -1.9,
+  "jobb_sharpe_piacok%": 0
+ },
+ "index | 100 nap": {
+  "piacok": 19,
+  "szabaly": {
+   "evi%": 2.2,
+   "visszaeses%": 22,
+   "sharpe": 0.3
+  },
+  "tartas": {
+   "evi%": 6.0,
+   "visszaeses%": 34,
+   "sharpe": 0.45
+  },
+  "idozites_ev%": -2.6,
+  "idozites_t": -1.4,
+  "jobb_sharpe_piacok%": 0
+ },
+ "index | 200 nap": {
+  "piacok": 19,
+  "szabaly": {
+   "evi%": 3.0,
+   "visszaeses%": 21,
+   "sharpe": 0.37
+  },
+  "tartas": {
+   "evi%": 6.0,
+   "visszaeses%": 34,
+   "sharpe": 0.45
+  },
+  "idozites_ev%": -2.0,
+  "idozites_t": -1.1,
+  "jobb_sharpe_piacok%": 21
+ },
+ "nemesfem | 20 nap": {
+  "piacok": 7,
+  "szabaly": {
+   "evi%": 8.0,
+   "visszaeses%": 38,
+   "sharpe": 0.58
+  },
+  "tartas": {
+   "evi%": 10.2,
+   "visszaeses%": 55,
+   "sharpe": 0.55
+  },
+  "idozites_ev%": 1.7,
+  "idozites_t": 0.8,
+  "jobb_sharpe_piacok%": 14
+ },
+ "nemesfem | 30 nap": {
+  "piacok": 7,
+  "szabaly": {
+   "evi%": 5.3,
+   "visszaeses%": 40,
+   "sharpe": 0.41
+  },
+  "tartas": {
+   "evi%": 10.1,
+   "visszaeses%": 55,
+   "sharpe": 0.55
+  },
+  "idozites_ev%": -0.7,
+  "idozites_t": -0.3,
+  "jobb_sharpe_piacok%": 0
+ },
+ "nemesfem | 40 nap": {
+  "piacok": 7,
+  "szabaly": {
+   "evi%": 6.8,
+   "visszaeses%": 35,
+   "sharpe": 0.5
+  },
+  "tartas": {
+   "evi%": 9.9,
+   "visszaeses%": 55,
+   "sharpe": 0.54
+  },
+  "idozites_ev%": 0.9,
+  "idozites_t": 0.4,
+  "jobb_sharpe_piacok%": 14
+ },
+ "nemesfem | 50 nap": {
+  "piacok": 7,
+  "szabaly": {
+   "evi%": 6.9,
+   "visszaeses%": 36,
+   "sharpe": 0.5
+  },
+  "tartas": {
+   "evi%": 9.9,
+   "visszaeses%": 55,
+   "sharpe": 0.54
+  },
+  "idozites_ev%": 1.1,
+  "idozites_t": 0.5,
+  "jobb_sharpe_piacok%": 43
+ },
+ "nemesfem | 60 nap": {
+  "piacok": 7,
+  "szabaly": {
+   "evi%": 6.4,
+   "visszaeses%": 32,
+   "sharpe": 0.47
+  },
+  "tartas": {
+   "evi%": 9.9,
+   "visszaeses%": 55,
+   "sharpe": 0.54
+  },
+  "idozites_ev%": 0.6,
+  "idozites_t": 0.3,
+  "jobb_sharpe_piacok%": 29
+ },
+ "nemesfem | 75 nap": {
+  "piacok": 7,
+  "szabaly": {
+   "evi%": 5.0,
+   "visszaeses%": 37,
+   "sharpe": 0.38
+  },
+  "tartas": {
+   "evi%": 9.7,
+   "visszaeses%": 55,
+   "sharpe": 0.53
+  },
+  "idozites_ev%": -0.7,
+  "idozites_t": -0.3,
+  "jobb_sharpe_piacok%": 0
+ },
+ "nemesfem | 100 nap": {
+  "piacok": 7,
+  "szabaly": {
+   "evi%": 4.8,
+   "visszaeses%": 42,
+   "sharpe": 0.37
+  },
+  "tartas": {
+   "evi%": 9.6,
+   "visszaeses%": 55,
+   "sharpe": 0.53
+  },
+  "idozites_ev%": -1.0,
+  "idozites_t": -0.5,
+  "jobb_sharpe_piacok%": 0
+ },
+ "nemesfem | 200 nap": {
+  "piacok": 7,
+  "szabaly": {
+   "evi%": 8.2,
+   "visszaeses%": 35,
+   "sharpe": 0.55
+  },
+  "tartas": {
+   "evi%": 9.5,
+   "visszaeses%": 55,
+   "sharpe": 0.52
+  },
+  "idozites_ev%": 1.9,
+  "idozites_t": 0.9,
+  "jobb_sharpe_piacok%": 43
+ },
+ "reszveny | 20 nap": {
+  "piacok": 30,
+  "szabaly": {
+   "evi%": 5.0,
+   "visszaeses%": 33,
+   "sharpe": 0.51
+  },
+  "tartas": {
+   "evi%": 16.3,
+   "visszaeses%": 49,
+   "sharpe": 0.84
+  },
+  "idozites_ev%": -5.2,
+  "idozites_t": -3.1,
+  "jobb_sharpe_piacok%": 7
+ },
+ "reszveny | 30 nap": {
+  "piacok": 30,
+  "szabaly": {
+   "evi%": 6.3,
+   "visszaeses%": 30,
+   "sharpe": 0.63
+  },
+  "tartas": {
+   "evi%": 16.3,
+   "visszaeses%": 49,
+   "sharpe": 0.84
+  },
+  "idozites_ev%": -3.9,
+  "idozites_t": -2.3,
+  "jobb_sharpe_piacok%": 7
+ },
+ "reszveny | 40 nap": {
+  "piacok": 30,
+  "szabaly": {
+   "evi%": 6.7,
+   "visszaeses%": 31,
+   "sharpe": 0.66
+  },
+  "tartas": {
+   "evi%": 16.2,
+   "visszaeses%": 49,
+   "sharpe": 0.84
+  },
+  "idozites_ev%": -3.4,
+  "idozites_t": -2.1,
+  "jobb_sharpe_piacok%": 10
+ },
+ "reszveny | 50 nap": {
+  "piacok": 30,
+  "szabaly": {
+   "evi%": 7.0,
+   "visszaeses%": 30,
+   "sharpe": 0.68
+  },
+  "tartas": {
+   "evi%": 16.4,
+   "visszaeses%": 49,
+   "sharpe": 0.85
+  },
+  "idozites_ev%": -3.3,
+  "idozites_t": -2.0,
+  "jobb_sharpe_piacok%": 13
+ },
+ "reszveny | 60 nap": {
+  "piacok": 30,
+  "szabaly": {
+   "evi%": 7.1,
+   "visszaeses%": 27,
+   "sharpe": 0.7
+  },
+  "tartas": {
+   "evi%": 16.2,
+   "visszaeses%": 49,
+   "sharpe": 0.84
+  },
+  "idozites_ev%": -3.1,
+  "idozites_t": -1.8,
+  "jobb_sharpe_piacok%": 17
+ },
+ "reszveny | 75 nap": {
+  "piacok": 30,
+  "szabaly": {
+   "evi%": 7.7,
+   "visszaeses%": 26,
+   "sharpe": 0.74
+  },
+  "tartas": {
+   "evi%": 16.2,
+   "visszaeses%": 49,
+   "sharpe": 0.84
+  },
+  "idozites_ev%": -2.6,
+  "idozites_t": -1.6,
+  "jobb_sharpe_piacok%": 10
+ },
+ "reszveny | 100 nap": {
+  "piacok": 30,
+  "szabaly": {
+   "evi%": 8.1,
+   "visszaeses%": 23,
+   "sharpe": 0.77
+  },
+  "tartas": {
+   "evi%": 16.1,
+   "visszaeses%": 49,
+   "sharpe": 0.83
+  },
+  "idozites_ev%": -2.4,
+  "idozites_t": -1.4,
+  "jobb_sharpe_piacok%": 17
+ },
+ "reszveny | 200 nap": {
+  "piacok": 30,
+  "szabaly": {
+   "evi%": 9.2,
+   "visszaeses%": 21,
+   "sharpe": 0.83
+  },
+  "tartas": {
+   "evi%": 16.1,
+   "visszaeses%": 49,
+   "sharpe": 0.84
+  },
+  "idozites_ev%": -1.8,
+  "idozites_t": -1.0,
+  "jobb_sharpe_piacok%": 23
+ }
+}
