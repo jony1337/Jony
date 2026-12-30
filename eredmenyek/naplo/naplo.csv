@@ -7,3 +7,11 @@ irva_utc,belepes_utc,kilepes_utc,piac,ar,hir,trend,ok
 2026-12-29T11:38:13,2026-12-29T12:00:00,2026-12-30T12:00:00,EUR,45,45,-1,"amerikai kamatemelési várakozás, erős dollár; holnap Fed-jegyzőkönyv"
 2026-12-29T11:38:13,2026-12-29T12:00:00,2026-12-30T12:00:00,NASDAQ,55,52,1,"trend felfelé, de emelkedő hozamok és szigorúbb chipkorlátok Kínának"
 2026-12-29T11:38:13,2026-12-29T12:00:00,2026-12-30T12:00:00,BTC,52,50,1,nincs egyértelmű hír
+2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,XAU,44,45,-1,"erős dollár, 5% fölötti hozam, januári kamatemelést áraznak; ma este Fed-jegyzőkönyv"
+2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,XAG,44,45,-1,"mint az arany, nincs saját hír"
+2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,OLAJ,47,46,-1,nőttek az amerikai készletek; a Hormuzi-szoros támadásai fékezik az esést
+2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,GAZ,46,43,-1,"január közepéig enyhe idő, rekord kitermelés, bő készlet; már sokat esett"
+2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,REZ,46,51,-1,"bányaleállás és alacsony kínai készlet, de gyenge év végi kereslet és erős dollár"
+2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,EUR,44,44,-1,"dollár 22 havi csúcs közelében, kamatemelési várakozás; ma este Fed-jegyzőkönyv"
+2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,NASDAQ,52,50,1,"kis pluszban a határidős piac, de magas hozam és AI-aggodalmak"
+2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,BTC,48,50,-1,"kis visszapattanás, erős dollár; nincs egyértelmű hír"
