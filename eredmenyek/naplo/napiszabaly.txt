@@ -1,1 +1,5 @@
-2026-12-29 óta: még nem volt erős jelzés
+2026-12-29 óta: 1 jelzéses nap
+áttétel | nyerő nap | átlag/nap | t | összesen | véletlen tipikus | jobb a véletlenek ennyi %-ánál
+1:5 | 100% | +25.00 $ | +0.0 | +25 $ | +25 $ | 44%
+1:10 | 0% | -30.00 $ | +0.0 | -30 $ | -2 $ | 0%
+1:100 | 0% | -30.00 $ | +0.0 | -30 $ | -30 $ | 0%

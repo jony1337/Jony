@@ -1,4 +1,4 @@
-Lezárt napok: 0, még nyitott jelzés: 8
+Lezárt napok: 0, még nyitott jelzés: 16
 
 változat | kötés | jó irány | nettó átlag bp | t (naponként)
 hír + ár | 0
