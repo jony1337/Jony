@@ -15,3 +15,11 @@ irva_utc,belepes_utc,kilepes_utc,piac,ar,hir,trend,ok
 2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,EUR,44,44,-1,"dollár 22 havi csúcs közelében, kamatemelési várakozás; ma este Fed-jegyzőkönyv"
 2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,NASDAQ,52,50,1,"kis pluszban a határidős piac, de magas hozam és AI-aggodalmak"
 2026-12-30T11:38:12,2026-12-30T12:00:00,2026-12-31T12:00:00,BTC,48,50,-1,"kis visszapattanás, erős dollár; nincs egyértelmű hír"
+2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,XAU,44,49,-1,szigorú Fed-jegyzőkönyv ellenében visszapattanás az Irán elleni csapás hírére
+2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,XAG,44,48,-1,"mint az arany, nincs saját hír"
+2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,OLAJ,47,55,-1,"hír: Trump új csapást fontolgat Irán ellen, döntés nincs; már 4%-ot ugrott, a készletek nőnek"
+2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,GAZ,45,44,-1,"enyhe idő január közepéig, rekord kitermelés, bő készlet"
+2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,REZ,51,53,1,január 1-jétől 15% amerikai vám a finomított rézre; az ugrás nagy része már megtörtént
+2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,EUR,44,43,-1,"1,06 alatt, 2025 márciusa óta a legalacsonyabb; szigorú Fed, drágább olaj; ünnepi piac"
+2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,NASDAQ,51,47,1,"három napja esik, határidős −0,5%, 5% fölötti hozam, iráni kockázat"
+2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,BTC,53,55,1,"havi csúcs 51 ezer fölött, azonnali vételek, újra beáramlás az alapokba; holnap opciós lejárat"
