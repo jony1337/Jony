@@ -23,3 +23,11 @@ irva_utc,belepes_utc,kilepes_utc,piac,ar,hir,trend,ok
 2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,EUR,44,43,-1,"1,06 alatt, 2025 márciusa óta a legalacsonyabb; szigorú Fed, drágább olaj; ünnepi piac"
 2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,NASDAQ,51,47,1,"három napja esik, határidős −0,5%, 5% fölötti hozam, iráni kockázat"
 2026-12-31T11:38:01,2026-12-31T12:00:00,2027-01-01T12:00:00,BTC,53,55,1,"havi csúcs 51 ezer fölött, azonnali vételek, újra beáramlás az alapokba; holnap opciós lejárat"
+2027-01-01T11:38:13,2027-01-01T12:00:00,2027-01-01T20:00:00,XAU,48,50,-1,"ünnep, zárva a fő piacok; iráni feszültség támasztja, 5,2%-os hozam nyomja"
+2027-01-01T11:38:13,2027-01-01T12:00:00,2027-01-01T20:00:00,XAG,50,50,-1,"ünnep, nincs új hír"
+2027-01-01T11:38:13,2027-01-01T12:00:00,2027-01-01T20:00:00,OLAJ,52,49,1,7%-os ugrás után Trump szerint nincs küszöbön csapás; zárva a határidős piac
+2027-01-01T11:38:13,2027-01-01T12:00:00,2027-01-01T20:00:00,GAZ,45,47,-1,"enyhe idő és bő készlet, de ünnep miatt zárva a piac, este 20 óra UTC-ig kevés mozgás várható"
+2027-01-01T11:38:13,2027-01-01T12:00:00,2027-01-01T20:00:00,REZ,50,49,1,"ma életbe lépett a 15%-os amerikai vám, az ugrás egy része már visszajött"
+2027-01-01T11:38:13,2027-01-01T12:00:00,2027-01-01T20:00:00,EUR,45,47,-1,"erős dollár és drága olaj, de ünnepi, vékony forgalom"
+2027-01-01T11:38:13,2027-01-01T12:00:00,2027-01-01T20:00:00,NASDAQ,49,49,1,"négy napja esik, ma zárva az amerikai tőzsde"
+2027-01-01T11:38:13,2027-01-01T12:00:00,2027-01-01T20:00:00,BTC,51,48,1,"visszaesett 50 ezer alá, magas hozam és iráni kockázat; opciós lejárat már megvolt"
